@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy | Funnel Plane</title>
+<link rel="icon" type="image/png" href="assets/funnel-plane-logo.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://funnelplane.com/privacy-policy" />
+<meta property="og:title" content="Funnel Plane | Privacy Policy" />
+<meta property="og:description" content="Read Funnel Plane's privacy policy to understand how we collect, use, and protect your personal information." />
+<meta property="og:image" content="https://funnelplane.com/assets/funnel-plane-logo.png" />
+<meta name="description" content="Read Funnel Plane's privacy policy to understand how we collect, use, and protect your personal information." />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Funnel Plane" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#478ECE",
+            brandDark: "#0F172A",
+            brandBlue: "#2B6DAE",
+            brandLight: "#F8FBFF",
+          },
+        },
+      },
+    };
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/consolidated.css" />
+
+  <style>
+    /* ─────────────────────────────────────────────
+       BASE
+    ───────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Inter", sans-serif;
+      background: #f8fafc;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+
+    /* ─────────────────────────────────────────────
+       NAVBAR
+    ───────────────────────────────────────────── */
+    .nav-link {
+      font-weight: 600;
+      color: #0F172A;
+      text-decoration: none;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 0.2s;
+    }
+    .nav-link:hover { color: #478ECE; }
+
+    .nav-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #478ECE 0%, #2B6DAE 100%);
+      color: white;
+      padding: 10px 22px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all .3s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 8px 24px rgba(71,142,206,0.3);
+    }
+    .nav-cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(71,142,206,0.4);
+    }
+
+    .dropdown-wrap {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      padding-top: 12px;
+      width: 620px;
+      z-index: 200;
+    }
+    .group:hover .dropdown-wrap { display: block; }
+    .dropdown-panel {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 20px 60px rgba(15,23,42,0.15);
+      border: 1px solid #e8edf5;
+    }
+    .dropdown-panel a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #334155;
+      text-decoration: none;
+      transition: all .2s;
+    }
+    .dropdown-panel a:hover { background: #f0f7ff; color: #478ECE; }
+    .icon-wrap {
+      width: 28px; height: 28px;
+      border-radius: 8px;
+      background: #f0f7ff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; color: #478ECE; flex-shrink: 0;
+    }
+    .dropdown-label {
+      padding: 6px 12px 4px;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: rgba(71,142,206,0.45);
+    }
+
+    #mobile-backdrop {
+      display: none;
+      position: fixed; inset: 0;
+      background: rgba(15,23,42,0.5);
+      z-index: 998;
+      backdrop-filter: blur(4px);
+    }
+    #mobile-backdrop.open { display: block; }
+
+    #mobile-menu {
+      position: fixed; top: 0; right: 0; bottom: 0;
+      width: min(360px, 90vw);
+      background: white;
+      z-index: 999;
+      transform: translateX(110%);
+      transition: transform .4s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex; flex-direction: column;
+      box-shadow: -20px 0 60px rgba(15,23,42,0.2);
+    }
+    #mobile-menu.open { transform: translateX(0); }
+
+    .mobile-link {
+      display: flex; align-items: center;
+      padding: 12px 16px;
+      font-size: 14px; font-weight: 600; color: #0F172A;
+      text-decoration: none;
+      transition: all .2s; cursor: pointer;
+    }
+    .mobile-link:hover { background: #f0f7ff; color: #478ECE; }
+    #mobile-services-list { display: none; }
+    #mobile-services-list.open { display: block; }
+
+    /* ─────────────────────────────────────────────
+       HERO
+    ───────────────────────────────────────────── */
+    .policy-hero {
+      background: linear-gradient(160deg, #0b1220 0%, #0f1e38 45%, #0a1628 100%);
+      padding: clamp(120px, 18vw, 200px) clamp(16px, 5vw, 80px) clamp(70px, 10vw, 110px);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+    .hero-blob-1 {
+      width: clamp(300px, 50vw, 700px);
+      height: clamp(300px, 50vw, 700px);
+      background: radial-gradient(circle, rgba(71,142,206,0.22) 0%, transparent 70%);
+      top: -100px; left: -100px;
+      animation: blobFloat1 8s ease-in-out infinite;
+    }
+    .hero-blob-2 {
+      width: clamp(250px, 40vw, 580px);
+      height: clamp(250px, 40vw, 580px);
+      background: radial-gradient(circle, rgba(43,109,174,0.18) 0%, transparent 70%);
+      bottom: -80px; right: -60px;
+      animation: blobFloat2 10s ease-in-out infinite;
+    }
+    .hero-blob-3 {
+      width: clamp(150px, 25vw, 350px);
+      height: clamp(150px, 25vw, 350px);
+      background: radial-gradient(circle, rgba(100,170,230,0.12) 0%, transparent 70%);
+      top: 40%; left: 50%; transform: translate(-50%, -50%);
+      animation: blobFloat3 12s ease-in-out infinite;
+    }
+
+    @keyframes blobFloat1 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(40px, 30px) scale(1.08); }
+    }
+    @keyframes blobFloat2 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(-35px, -25px) scale(1.06); }
+    }
+    @keyframes blobFloat3 {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      33% { transform: translate(-50%, -54%) scale(1.04); }
+      66% { transform: translate(-48%, -50%) scale(0.97); }
+    }
+
+    .hero-inner { position: relative; z-index: 10; }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 7vw, 6rem);
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.04em;
+      color: #fff;
+      line-height: 1.04;
+      margin-bottom: clamp(14px, 2.5vw, 24px);
+      animation: fadeSlideUp 0.7s ease both;
+      animation-delay: 0.22s;
+    }
+    .hero-title span { color: #478ECE; }
+
+    .hero-subtitle {
+      font-size: clamp(0.9rem, 1.8vw, 1.1rem);
+      color: rgba(255,255,255,0.5);
+      font-weight: 400;
+      max-width: min(580px, 90vw);
+      margin: 0 auto clamp(24px, 4vw, 40px);
+      line-height: 1.75;
+      animation: fadeSlideUp 0.7s ease both;
+      animation-delay: 0.34s;
+    }
+
+    .hero-meta {
+      display: flex; align-items: center; justify-content: center;
+      gap: clamp(14px, 3vw, 32px);
+      flex-wrap: wrap;
+      animation: fadeSlideUp 0.7s ease both;
+      animation-delay: 0.46s;
+    }
+    .hero-meta-item {
+      display: flex; align-items: center; gap: 7px;
+      font-size: clamp(11px, 1.2vw, 13px);
+      color: rgba(255,255,255,0.4);
+      font-weight: 600; letter-spacing: .04em;
+    }
+    .hero-meta-item i { color: #478ECE; font-size: 12px; }
+
+    .hero-divider {
+      width: clamp(40px, 8vw, 80px);
+      height: 3px;
+      background: linear-gradient(90deg, #478ECE, #2B6DAE);
+      border-radius: 10px;
+      margin: 0 auto clamp(18px, 3vw, 28px);
+      animation: fadeSlideUp 0.7s ease both;
+      animation-delay: 0.28s;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ─────────────────────────────────────────────
+       SCROLL REVEAL
+    ───────────────────────────────────────────── */
+    .sr {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .sr.on { opacity: 1; transform: none; }
+
+    /* ─────────────────────────────────────────────
+       LAYOUT
+    ───────────────────────────────────────────── */
+    .policy-layout {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(32px, 5vw, 52px);
+      max-width: min(920px, 96vw);
+      margin: 0 auto;
+      padding: clamp(40px, 7vw, 80px) clamp(16px, 4vw, 32px) clamp(60px, 10vw, 120px);
+    }
+
+    /* ─────────────────────────────────────────────
+       TABLE OF CONTENTS  — FIXED for responsiveness
+    ───────────────────────────────────────────── */
+    .policy-toc {
+      background: #fff;
+      border: 1px solid #e8edf5;
+      border-radius: clamp(14px, 2vw, 22px);
+      padding: clamp(20px, 3vw, 32px);
+      box-shadow: 0 4px 28px rgba(15,23,42,0.06);
+    }
+    .toc-heading {
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: #478ECE;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #e8edf5;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(160px, 42vw), 1fr));
+      gap: 6px;
+      margin-top: 16px;
+    }
+    .toc-item {
+      display: flex; align-items: center; gap: 9px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      font-size: clamp(11px, 1.2vw, 12.5px);
+      font-weight: 600; color: #64748b;
+      text-decoration: none;
+      transition: all .2s;
+      background: #f8fafc;
+      border: 1px solid #f1f5f9;
+      white-space: normal;
+      word-break: break-word;
+      overflow: visible;
+    }
+    .toc-item:hover { background: #f0f7ff; color: #478ECE; border-color: rgba(71,142,206,0.25); }
+    .toc-item.active { background: #f0f7ff; color: #478ECE; border-color: rgba(71,142,206,0.35); }
+    .toc-num {
+      width: 22px; height: 22px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 800; color: #94a3b8;
+      flex-shrink: 0; transition: all .2s;
+    }
+    .toc-item:hover .toc-num,
+    .toc-item.active .toc-num { background: rgba(71,142,206,0.15); color: #478ECE; }
+
+    /* ─────────────────────────────────────────────
+       POLICY CONTENT
+    ───────────────────────────────────────────── */
+    .policy-content section {
+      margin-bottom: clamp(40px, 6vw, 64px);
+      scroll-margin-top: 110px;
+    }
+    .section-header {
+      display: flex; align-items: center; gap: clamp(12px, 2vw, 18px);
+      margin-bottom: clamp(16px, 2.5vw, 26px);
+    }
+    .section-num {
+      width: clamp(38px, 5vw, 46px);
+      height: clamp(38px, 5vw, 46px);
+      border-radius: clamp(10px, 1.5vw, 13px);
+      background: linear-gradient(135deg, #478ECE, #2B6DAE);
+      display: flex; align-items: center; justify-content: center;
+      font-size: clamp(12px, 1.5vw, 14px);
+      font-weight: 900; color: #fff; flex-shrink: 0;
+    }
+    .section-title {
+      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+      font-weight: 800; color: #0F172A; letter-spacing: -0.02em;
+    }
+    .policy-content p {
+      color: #475569;
+      line-height: 1.85;
+      margin-bottom: 1.3rem;
+      font-size: clamp(0.9rem, 1.5vw, 1.02rem);
+    }
+    .policy-content h3 {
+      font-size: clamp(0.9rem, 1.5vw, 1.02rem);
+      font-weight: 700; color: #0F172A;
+      margin: 22px 0 10px;
+    }
+    .policy-content ul { list-style: none; padding: 0; margin-bottom: 1.4rem; }
+    .policy-content ul li {
+      display: flex; align-items: flex-start; gap: 12px;
+      color: #475569; line-height: 1.72;
+      font-size: clamp(0.9rem, 1.5vw, 1rem);
+      padding: 10px 0; border-bottom: 1px solid #f1f5f9;
+    }
+    .policy-content ul li:last-child { border-bottom: none; }
+    .policy-content ul li::before {
+      content: ''; width: 6px; height: 6px;
+      border-radius: 50%; background: #478ECE;
+      margin-top: 8px; flex-shrink: 0;
+    }
+    .policy-content strong { color: #0F172A; font-weight: 700; }
+
+    .callout {
+      border-radius: clamp(12px, 2vw, 18px);
+      padding: clamp(16px, 2.5vw, 24px) clamp(18px, 3vw, 28px);
+      margin-bottom: 1.4rem; border: 1px solid;
+    }
+    .callout-info  { background: #f0f7ff; border-color: rgba(71,142,206,0.2); }
+    .callout-warn  { background: #fffbeb; border-color: rgba(234,179,8,0.25); }
+    .callout-title {
+      font-size: clamp(10px, 1.2vw, 11px);
+      font-weight: 900; letter-spacing: .2em;
+      text-transform: uppercase; margin-bottom: 8px;
+      display: flex; align-items: center; gap: 7px;
+    }
+    .callout-info .callout-title { color: #478ECE; }
+    .callout-warn .callout-title { color: #b45309; }
+    .callout p { margin: 0 !important; font-size: clamp(0.87rem, 1.4vw, 0.95rem) !important; color: #475569 !important; }
+
+    .section-divider {
+      height: 1px; margin-bottom: clamp(40px, 6vw, 64px);
+      background: linear-gradient(90deg, transparent, #e2e8f0 20%, #e2e8f0 80%, transparent);
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #0F172A 0%, #1a2744 100%);
+      border-radius: clamp(16px, 2.5vw, 26px);
+      padding: clamp(28px, 5vw, 44px);
+      color: white; position: relative; overflow: hidden; margin-top: 20px;
+    }
+    .contact-card::before {
+      content: ''; position: absolute; top: -50px; right: -50px;
+      width: 220px; height: 220px; border-radius: 50%;
+      background: rgba(71,142,206,0.13); pointer-events: none;
+    }
+    .contact-card h3 {
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+      font-weight: 800; letter-spacing: -0.02em;
+      margin-bottom: 10px; color: #fff;
+    }
+    .contact-card > p {
+      color: rgba(255,255,255,0.5) !important;
+      font-size: clamp(0.85rem, 1.4vw, 0.93rem) !important;
+      margin-bottom: 22px !important;
+    }
+    .contact-btn-row { display: flex; flex-wrap: wrap; gap: 12px; position: relative; z-index: 1; }
+    .contact-btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: white; padding: clamp(10px, 1.5vw, 13px) clamp(18px, 2.5vw, 26px);
+      border-radius: 12px; font-size: clamp(12px, 1.4vw, 13.5px);
+      font-weight: 700; text-decoration: none; transition: all .25s;
+      white-space: nowrap;
+    }
+    .contact-btn:hover { transform: translateY(-2px); filter: brightness(1.12); }
+    .contact-note {
+      margin-top: 22px !important;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: clamp(10px, 1.1vw, 11.5px) !important;
+      color: rgba(255,255,255,0.28) !important;
+      letter-spacing: .04em; position: relative; z-index: 1;
+    }
+
+    /* ─────────────────────────────────────────────
+       RESPONSIVE
+    ───────────────────────────────────────────── */
+    @media (max-width: 480px) {
+      .hero-meta { gap: 12px; }
+      .contact-btn-row { flex-direction: column; }
+      .contact-btn { justify-content: center; }
+    }
+    @media (min-width: 2560px) {
+      .policy-layout { max-width: 1200px; }
+      body { font-size: 18px; }
+    }
+    @media (min-width: 3840px) {
+      .policy-layout { max-width: 1600px; }
+      body { font-size: 22px; }
+    }
+  </style>
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '909558625234617');
+fbq('track', 'PageView');
+</script>
+<noscript>
+ <img height="1" width="1"
+src="https://www.facebook.com/tr?id=909558625234617&ev=PageView
+&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+</head>
+
+<body class="selection:bg-primary/20 selection:text-primary">
+
+<!-- ═══════════ NAVBAR ═══════════ -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-[100] py-3 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+  <div class="max-w-[1600px] mx-auto px-6 lg:px-14"
+       style="display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;">
+
+    <a href="/" style="display:flex;align-items:center;">
+      <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-11 lg:h-12" />
+    </a>
+
+    <nav class="hidden xl:flex items-center gap-8" style="justify-self:center;">
+      <a href="/" class="nav-link">
+        <i class="fas fa-house" style="color:#478ece;font-size:13px;"></i> Home
+      </a>
+      <div class="group relative" style="padding:6px 0;">
+        <a href="services.html" class="nav-link">
+          <i class="fas fa-layer-group" style="color:#478ece;font-size:13px;"></i> Services
+          <i class="fas fa-chevron-down" style="font-size:9px;margin-left:-2px;"></i>
+        </a>
+        <div class="dropdown-wrap">
+          <div class="dropdown-panel">
+            <div class="grid grid-cols-2 gap-6">
+              <div>
+                <p class="dropdown-label">Performance</p>
+                <a href="google-ads.html"><span class="icon-wrap"><i class="fab fa-google"></i></span>Google Ads</a>
+                <a href="meta-ads.html"><span class="icon-wrap"><i class="fab fa-facebook-f"></i></span>Meta Ads</a>
+                <a href="tiktok-ads.html"><span class="icon-wrap"><i class="fab fa-tiktok"></i></span>TikTok Ads</a>
+                <a href="seo.html"><span class="icon-wrap"><i class="fas fa-arrow-trend-up"></i></span>SEO</a>
+                <p class="dropdown-label" style="margin-top:8px;">Strategic</p>
+                <a href="incubator.html"><span class="icon-wrap"><i class="fas fa-rocket"></i></span>Business Incubator</a>
+                <a href="social-media.html"><span class="icon-wrap"><i class="fas fa-hashtag"></i></span>Social Media MGMT</a>
+              </div>
+              <div>
+                <p class="dropdown-label">Infrastructure</p>
+                <a href="web-services.html"><span class="icon-wrap"><i class="fas fa-code"></i></span>Website Services</a>
+                <a href="ai-voice.html"><span class="icon-wrap"><i class="fas fa-microphone"></i></span>AI Voice Agents</a>
+                <a href="ghl-funnels.html"><span class="icon-wrap"><i class="fas fa-filter"></i></span>GHL Funnels</a>
+                <a href="crm-automation.html"><span class="icon-wrap"><i class="fas fa-robot"></i></span>CRM Automation</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="how-it-works.html" class="nav-link">
+        <i class="fas fa-circle-nodes" style="color:#478ece;font-size:13px;"></i> How It Works
+      </a>
+      <a href="faq.html" class="nav-link">
+        <i class="fas fa-circle-question" style="color:#478ece;font-size:13px;"></i> FAQ
+      </a>
+      <a href="blog.html" class="nav-link">
+        <i class="fas fa-rss" style="color:#478ece;font-size:13px;"></i> Blog
+      </a>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:12px;justify-self:end;">
+      <a href="get-started.html" class="hidden xl:inline-flex nav-cta-btn">
+        Launch <i class="fas fa-rocket" style="font-size:10px;transform:rotate(-45deg);"></i>
+      </a>
+      <button id="menu-btn" class="xl:hidden" aria-label="Open menu" aria-expanded="false"
+        style="width:38px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:9px;border:1.5px solid rgba(15,23,42,0.1);background:rgba(255,255,255,0.6);cursor:pointer;">
+        <i class="fas fa-bars-staggered" style="font-size:16px;color:#0f172a;"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-backdrop" aria-hidden="true"></div>
+
+<div id="mobile-menu" class="xl:hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="flex items-center justify-between px-6 py-5 border-b border-gray-100 flex-shrink-0">
+    <a href="/"><img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-9" /></a>
+    <button id="mobile-close" aria-label="Close menu"
+      class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-200 hover:bg-gray-50 transition-all duration-200">
+      <i class="fas fa-xmark text-base"></i>
+    </button>
+  </div>
+  <nav class="flex-1 px-4 py-4 overflow-y-auto">
+    <a href="/" class="mobile-link rounded-xl mb-1">
+      <i class="fas fa-house text-[#478ECE] text-sm w-5 mr-3"></i>Home
+    </a>
+    <div class="mb-1">
+      <button id="mobile-services-toggle" class="mobile-link w-full rounded-xl flex items-center justify-between" aria-expanded="false"
+        style="border:none;background:none;cursor:pointer;font-family:inherit;">
+        <span class="flex items-center">
+          <i class="fas fa-layer-group text-[#478ECE] text-sm w-5 mr-3"></i>Services
+        </span>
+        <i class="fas fa-chevron-down text-xs text-gray-400"></i>
+      </button>
+      <div id="mobile-services-list" class="pl-8 pr-2">
+        <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Performance</p>
+        <a href="google-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fab fa-google text-[#478ECE] text-xs w-4 mr-2"></i>Google Ads</a>
+        <a href="meta-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fab fa-facebook-f text-[#478ECE] text-xs w-4 mr-2"></i>Meta Ads</a>
+        <a href="tiktok-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fab fa-tiktok text-[#478ECE] text-xs w-4 mr-2"></i>TikTok Ads</a>
+        <a href="seo.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-arrow-trend-up text-[#478ECE] text-xs w-4 mr-2"></i>SEO Engine</a>
+        <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Infrastructure</p>
+        <a href="web-services.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-code text-[#478ECE] text-xs w-4 mr-2"></i>Website Services</a>
+        <a href="ai-voice.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-microphone text-[#478ECE] text-xs w-4 mr-2"></i>AI Voice Agents</a>
+        <a href="ghl-funnels.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-filter text-[#478ECE] text-xs w-4 mr-2"></i>GHL Funnels</a>
+        <a href="crm-automation.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-robot text-[#478ECE] text-xs w-4 mr-2"></i>CRM Automation</a>
+        <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Strategic</p>
+        <a href="incubator.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-rocket text-[#478ECE] text-xs w-4 mr-2"></i>Business Incubator</a>
+        <a href="social-media.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-hashtag text-[#478ECE] text-xs w-4 mr-2"></i>Social Media MGMT</a>
+        <div class="h-3"></div>
+      </div>
+    </div>
+    <a href="how-it-works.html" class="mobile-link rounded-xl mb-1"><i class="fas fa-circle-nodes text-[#478ECE] text-sm w-5 mr-3"></i>How It Works</a>
+    <a href="faq.html" class="mobile-link rounded-xl mb-1"><i class="fas fa-circle-question text-[#478ECE] text-sm w-5 mr-3"></i>FAQ</a>
+    <a href="blog.html" class="mobile-link rounded-xl mb-1"><i class="fas fa-rss text-[#478ECE] text-sm w-5 mr-3"></i>Blog</a>
+  </nav>
+  <div class="px-4 pb-8 pt-4 border-t border-gray-100 flex-shrink-0">
+    <a href="get-started.html"
+      class="flex items-center justify-center gap-3 w-full py-4 rounded-2xl font-bold text-[11px] tracking-[.25em] uppercase text-white"
+      style="background:linear-gradient(135deg,#478ece,#2b6dae);box-shadow:0 12px 32px rgba(71,142,206,.35);">
+      Launch <i class="fas fa-rocket text-xs" style="transform:rotate(-45deg);"></i>
+    </a>
+  </div>
+</div>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="policy-hero">
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="hero-blob hero-blob-3"></div>
+  <div class="hero-inner">
+    <h1 class="hero-title">Privacy <span>Policy</span></h1>
+    <div class="hero-divider"></div>
+    <p class="hero-subtitle">At Funnel Plane, transparency is the foundation of trust. Here's exactly how we handle your data — clearly, honestly, and without the fine print games.</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item"><i class="fas fa-calendar-check"></i> Last Updated: March 12, 2026</div>
+      <div class="hero-meta-item"><i class="fas fa-building"></i> Funnel Plane Inc.</div>
+      <div class="hero-meta-item"><i class="fas fa-globe"></i> funnelplane.com</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ MAIN ═══════════ -->
+<main>
+  <div class="policy-layout">
+
+    <!-- TOC -->
+    <aside class="policy-toc sr">
+      <p class="toc-heading"><i class="fas fa-list-ul"></i> Table of Contents</p>
+      <div class="toc-grid">
+        <a class="toc-item active" href="#intro"><span class="toc-num">1</span>Introduction</a>
+        <a class="toc-item" href="#information"><span class="toc-num">2</span>Information We Collect</a>
+        <a class="toc-item" href="#cookies"><span class="toc-num">3</span>Cookies &amp; Tech</a>
+        <a class="toc-item" href="#how-we-use"><span class="toc-num">4</span>How We Use Data</a>
+        <a class="toc-item" href="#sharing"><span class="toc-num">5</span>Sharing Your Data</a>
+        <a class="toc-item" href="#communications"><span class="toc-num">6</span>Communications</a>
+        <a class="toc-item" href="#security"><span class="toc-num">7</span>Data Security</a>
+        <a class="toc-item" href="#links"><span class="toc-num">8</span>External Links</a>
+        <a class="toc-item" href="#public"><span class="toc-num">9</span>Public Discussions</a>
+        <a class="toc-item" href="#access"><span class="toc-num">10</span>Your Rights</a>
+        <a class="toc-item" href="#children"><span class="toc-num">11</span>Children's Privacy</a>
+        <a class="toc-item" href="#disclaimer"><span class="toc-num">12</span>Disclaimer</a>
+        <a class="toc-item" href="#results"><span class="toc-num">13</span>Results Disclaimer</a>
+        <a class="toc-item" href="#changes"><span class="toc-num">14</span>Policy Changes</a>
+        <a class="toc-item" href="#contact"><span class="toc-num">15</span>Contact Us</a>
+      </div>
+    </aside>
+
+    <!-- CONTENT -->
+    <div class="policy-content">
+
+      <section id="intro" class="sr">
+        <div class="section-header"><div class="section-num">1</div><h2 class="section-title">Introduction</h2></div>
+        <p>Funnel Plane Inc. ("Funnel Plane," "we," "our," or "us") understands that your privacy matters. We are committed to protecting the personally identifiable information you share with us while using this website. This Privacy Policy explains how we collect, protect, and use the information we gather from you.</p>
+        <p>By using this website, you consent to the terms outlined in the most current version of this Privacy Policy. We also encourage you to review our Terms of Use, which governs the general rules of using this website and any additional terms that may apply when you access specific services or areas of our platform. References to "you," "your," "visitor," or "user" mean the individual accessing this website.</p>
+        <div class="callout callout-info">
+          <p class="callout-title"><i class="fas fa-info-circle"></i> Quick Note</p>
+          <p>This policy covers only information collected by Funnel Plane on this website. It does not apply to third-party websites linked from our pages — those are governed by their own privacy policies.</p>
+        </div>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="information" class="sr">
+        <div class="section-header"><div class="section-num">2</div><h2 class="section-title">Information We Collect</h2></div>
+        <h3>Non-Personal Information</h3>
+        <p>Non-personal information is data that cannot be used to identify you as an individual. When you browse our website, we may collect certain non-personal information about your device and browser. Because this type of data cannot be linked back to you, we are free to use or share it in any way that helps us improve our services.</p>
+        <h3>Personal Information</h3>
+        <p>Personal information refers to any data that identifies you as an individual. We may collect personal information in the following ways:</p>
+        <ul>
+          <li>When you submit an inquiry, application, or form on our website</li>
+          <li>When you complete a transaction with Funnel Plane or our affiliated partners</li>
+          <li>When we collect information in connection with a transaction, such as billing or payment details</li>
+          <li>When you voluntarily provide it by registering, purchasing a service, or participating in an activity on our platform</li>
+        </ul>
+        <p>The types of personal information we may collect include your name, mailing address, email address, telephone number, and payment information.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="cookies" class="sr">
+        <div class="section-header"><div class="section-num">3</div><h2 class="section-title">Cookies &amp; Tracking Technologies</h2></div>
+        <p>Yes — Funnel Plane uses cookies and related technologies such as web beacons to enhance your experience on our website.</p>
+        <h3>Cookies</h3>
+        <p>A cookie is a small text file stored on your device by a web server. Cookies cannot run programs or introduce viruses. They are uniquely assigned to you and can only be read by the web server that issued them. We use cookies to remember your preferences so you don't have to re-enter details every visit — streamlining your experience with our platform.</p>
+        <h3>Web Beacons</h3>
+        <p>A web beacon is a small, often invisible graphic embedded in web pages or emails that allows us to monitor activity — such as how many users visited a page, how they navigated, or whether they opened an email we sent. We may use web beacons to measure the effectiveness of our campaigns and improve how we serve content.</p>
+        <h3>Third-Party Cookies</h3>
+        <p>We may partner with third-party vendors who place cookies on our website to collect anonymous usage statistics and improve the visitor experience. Any data these vendors collect on our behalf is used solely for Funnel Plane's purposes and is shared externally only in anonymous, aggregated form.</p>
+        <div class="callout callout-warn">
+          <p class="callout-title"><i class="fas fa-triangle-exclamation"></i> Your Cookie Control</p>
+          <p>You can accept or decline cookies through your browser settings. Note that disabling cookies may affect certain features and functionality on our website.</p>
+        </div>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="how-we-use" class="sr">
+        <div class="section-header"><div class="section-num">4</div><h2 class="section-title">How We Use Your Data</h2></div>
+        <p>Funnel Plane uses the personal information we collect to operate and grow our business responsibly. Specifically, we may use your data to:</p>
+        <ul>
+          <li>Provide you with access to our website, services, and platform features</li>
+          <li>Respond to your inquiries and support requests</li>
+          <li>Process payments for products or services you purchase</li>
+          <li>Deliver ongoing customer support and account management</li>
+          <li>Send you relevant communications about Funnel Plane services, partner offerings, or industry updates we think may interest you</li>
+          <li>Conduct internal analytics, research, and development to improve our programs and content</li>
+          <li>Combine online data with information you may have provided through other channels</li>
+          <li>Protect our rights and property, ensure user safety, and comply with applicable laws or legal processes</li>
+        </ul>
+        <p>We may also de-identify your personal data — removing all identifiers such as name and email — so it can no longer be associated with you as an individual. Once de-identified, that information is treated the same as non-personal data.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="sharing" class="sr">
+        <div class="section-header"><div class="section-num">5</div><h2 class="section-title">Sharing Your Data</h2></div>
+        <p>Funnel Plane will not sell, share, or disclose your personal information to unrelated third parties without your permission, except as described in this Privacy Policy.</p>
+        <p>In the normal course of operating our business, we may share certain personal information with trusted service providers who perform functions on our behalf — such as email delivery, payment processing, analytics, or customer support. In all such cases, we do not authorize these providers to retain, disclose, or use your information beyond the specific purpose for which it was shared.</p>
+        <p>Other circumstances in which we may share your information include:</p>
+        <ul>
+          <li><strong>Business transactions:</strong> In the event of a corporate sale, merger, acquisition, or dissolution, your information may be transferred as part of that transaction.</li>
+          <li><strong>Financial service providers:</strong> Third-party vendors such as payment processors or banks may collect information directly from you to facilitate a transaction.</li>
+          <li><strong>Legal compliance:</strong> We may be required to disclose your personal information in response to a court order, subpoena, search warrant, or applicable law or regulation.</li>
+          <li><strong>Safety and security:</strong> We may disclose information if we believe it is necessary to protect our rights, the safety of our users, or to prevent fraud or abuse.</li>
+          <li><strong>Third-party advertisers:</strong> If you engage with third-party ads on our website, those advertisers operate under their own privacy policies.</li>
+        </ul>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="communications" class="sr">
+        <div class="section-header"><div class="section-num">6</div><h2 class="section-title">Communications</h2></div>
+        <p>Funnel Plane may contact you periodically by email, mail, or phone to share information about our services, partner programs, content updates, or opportunities we believe may benefit you. We may also use email to respond to inquiries you submit through our website contact forms.</p>
+        <p>Please be aware that while we take reasonable precautions, we cannot guarantee that email communications will be fully protected from unauthorized interception. If you have concerns about the sensitivity of information, we recommend reaching out directly by phone.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="security" class="sr">
+        <div class="section-header"><div class="section-num">7</div><h2 class="section-title">Data Security</h2></div>
+        <p>Funnel Plane employs industry-standard technical and operational safeguards to protect your personally identifiable information from loss, unauthorized access, misuse, alteration, or destruction. Access to your data is restricted to authorized personnel and vetted third-party service providers, all of whom are required to handle your information with strict confidentiality.</p>
+        <div class="callout callout-warn">
+          <p class="callout-title"><i class="fas fa-triangle-exclamation"></i> Important</p>
+          <p>Despite our best efforts, no internet-based system can be guaranteed 100% secure. We cannot fully eliminate the risk that unauthorized parties may obtain access to your information, and we encourage you to take precautions with the data you share online.</p>
+        </div>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="links" class="sr">
+        <div class="section-header"><div class="section-num">8</div><h2 class="section-title">External Links</h2></div>
+        <p>Our website may contain links to third-party websites and resources that we find valuable or relevant to our audience. Funnel Plane is not responsible for the privacy practices or the content of these external websites. We encourage you to review the privacy policies of any website you visit via links on our platform.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="public" class="sr">
+        <div class="section-header"><div class="section-num">9</div><h2 class="section-title">Public Discussions</h2></div>
+        <p>Funnel Plane may host public forums, comment sections, or discussion boards related to marketing, business growth, and digital strategy topics. Please be aware that any information you post in these areas becomes publicly visible and may be collected or used by others.</p>
+        <p>We are not responsible for how third parties may use information you choose to disclose publicly. Funnel Plane does not endorse or take positions on content posted in public discussion areas. All public postings must comply with our published Terms of Use and community guidelines.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="access" class="sr">
+        <div class="section-header"><div class="section-num">10</div><h2 class="section-title">Your Rights &amp; Data Access</h2></div>
+        <p>You have the right to access, review, update, correct, and delete any personally identifiable information that you have submitted to Funnel Plane. You may also unsubscribe from our mailing lists or deregister from any account or service at any time.</p>
+        <p>To exercise these rights, please follow the instructions provided on the relevant page of our website, or contact us directly using the information in the Contact section below. We are committed to responding to your requests promptly.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="children" class="sr">
+        <div class="section-header"><div class="section-num">11</div><h2 class="section-title">Children's Privacy</h2></div>
+        <p>Funnel Plane does not knowingly or intentionally collect personal information from children under the age of 13. Our website and services are designed for business owners, marketers, and professionals — not minors.</p>
+        <p>If you believe we may have inadvertently collected personal information from a child under 13, please contact us immediately and we will take prompt steps to delete that information from our records.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="disclaimer" class="sr">
+        <div class="section-header"><div class="section-num">12</div><h2 class="section-title">Legal &amp; Professional Disclaimer</h2></div>
+        <div class="callout callout-warn">
+          <p class="callout-title"><i class="fas fa-gavel"></i> We Are Not Lawyers</p>
+          <p>The information on this website is provided for general informational purposes only and does not constitute legal advice. You should always consult a qualified attorney in your jurisdiction before making any decisions based on information found here.</p>
+        </div>
+        <p>No attorney-client relationship is created by your use of this website. The content is provided "as is" and Funnel Plane makes no representations that it is error-free or fully up to date. Use of this website or reliance on its content is entirely at your own risk. All liability related to actions taken or not taken based on this content is expressly disclaimed.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="results" class="sr">
+        <div class="section-header"><div class="section-num">13</div><h2 class="section-title">Results Disclaimer</h2></div>
+        <p>Funnel Plane does not guarantee specific business outcomes, revenue results, or growth milestones for any client or user. Any testimonials, case studies, or success stories featured on this website represent exceptional results achieved under specific circumstances — they are not indicative of typical outcomes and should not be interpreted as a promise that you will experience the same or similar results.</p>
+        <p>Individual results will vary based on a wide range of factors including your industry, investment level, market conditions, execution quality, and your own effort and commitment. Our services are designed to give you the best possible foundation for growth — but success is ultimately a collaborative outcome.</p>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="changes" class="sr">
+        <div class="section-header"><div class="section-num">14</div><h2 class="section-title">Policy Changes</h2></div>
+        <p>Funnel Plane reserves the right to modify this Privacy Policy at any time. Any updates will be reflected in this document, and the "Last Updated" date at the top of this page will be revised accordingly. For material changes that significantly affect how we handle your data, we will post a prominent notice on our homepage for a reasonable period of time.</p>
+        <p>We encourage you to review this page periodically to stay informed. Continued use of our website after any modifications constitutes your acceptance of the updated policy.</p>
+        <div class="callout callout-info">
+          <p class="callout-title"><i class="fas fa-bell"></i> Stay Informed</p>
+          <p>Bookmark this page or check back periodically. We'll always keep the "Last Updated" date current so you know when something has changed.</p>
+        </div>
+      </section>
+      <div class="section-divider"></div>
+
+      <section id="contact" class="sr">
+        <div class="section-header"><div class="section-num">15</div><h2 class="section-title">Contact Us</h2></div>
+        <p>If you have any questions, concerns, or requests related to this Privacy Policy or the way Funnel Plane handles your personal information, please don't hesitate to reach out. We're committed to responding promptly and transparently.</p>
+        <div class="contact-card">
+          <h3>Get in Touch</h3>
+          <p>Our team is ready to address any privacy-related questions or data requests you may have.</p>
+          <div class="contact-btn-row">
+            <a href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com" target="_blank" class="contact-btn" style="background:#478ECE;">
+              <i class="fas fa-envelope"></i> sales@funnelplane.com
+            </a>
+            <a href="tel:+17703631301" class="contact-btn" style="background:#1e3a5f;">
+              <i class="fas fa-phone"></i>  +1 (770) 363-1301
+            </a>
+          </div>
+          <p class="contact-note">
+            Funnel Plane Inc. &nbsp;·&nbsp; funnelplane.com &nbsp;·&nbsp;
+            This site is not a part of Facebook or endorsed by Meta Platforms, Inc.
+            FACEBOOK is a trademark of Meta Platforms, Inc.
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="bg-[#0A0D10] pt-16 pb-8 text-white font-sans relative">
+  <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.5fr_1.5fr] gap-8 mb-12">
+
+      <div class="flex flex-col gap-8">
+        <div class="flex flex-col items-start gap-4">
+          <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-12">
+          <p class="text-[9px] font-bold tracking-[0.4em] uppercase text-gray-300 ml-1">Funnel Plane</p>
+        </div>
+        <div class="flex gap-3">
+          <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]">
+            <div class="text-[#3c4043] font-sans font-medium text-[11px] leading-tight flex flex-col items-start w-full">
+              <span class="flex items-center gap-1 font-bold text-[#4285F4] text-[13px]">Google</span>
+              <span>Partner</span>
+            </div>
+          </div>
+          <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]">
+            <div class="text-[#3c4043] font-sans font-medium text-[10px] leading-tight flex flex-col items-start w-full">
+              <span class="flex items-center gap-1 font-bold text-[#0668E1] text-[15px]"><i class="fab fa-meta text-[#0668E1]"></i> Meta</span>
+              <span>Business Partner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Architecture</h4>
+        <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+          <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
+          <li><a href="how-it-works.html" class="hover:text-white transition-colors">How It Works</a></li>
+          <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+          <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+          <li><a href="get-started.html" class="hover:text-white transition-colors">Get Started</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Performance</h4>
+        <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+          <li><a href="google-ads.html" class="hover:text-white transition-colors">Google Ads</a></li>
+          <li><a href="meta-ads.html" class="hover:text-white transition-colors">Meta Ads</a></li>
+          <li><a href="tiktok-ads.html" class="hover:text-white transition-colors">TikTok Ads</a></li>
+          <li><a href="seo.html" class="hover:text-white transition-colors">SEO Engine</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Infrastructure</h4>
+        <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+          <li><a href="web-services.html" class="hover:text-white transition-colors">Website Services</a></li>
+          <li><a href="ai-voice.html" class="hover:text-white transition-colors">AI Voice Agents</a></li>
+          <li><a href="ghl-funnels.html" class="hover:text-white transition-colors">GHL Funnels</a></li>
+          <li><a href="crm-automation.html" class="hover:text-white transition-colors">CRM Automation</a></li>
+          <li><a href="incubator.html" class="hover:text-white transition-colors">Business Incubator</a></li>
+          <li><a href="social-media.html" class="hover:text-white transition-colors">Social Media Management</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Global Command</h4>
+        <ul class="space-y-4 text-[13.5px] text-[#f2f2f2] font-medium tracking-wide">
+          <li><a href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com" target="_blank" class="hover:text-[#478ECE] transition-colors">sales@funnelplane.com</a></li>
+          <li><a href="tel:+17703631301" class="hover:text-[#478ECE] transition-colors"> +1 (770) 363-1301</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="h-px w-full bg-[#478ECE]/30 mb-8"></div>
+
+    <div class="flex justify-end gap-5 mb-8 text-2xl text-white">
+      <a href="https://www.instagram.com/funnel.plane/" target="_blank" class="hover:text-[#478ECE] transition-colors"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/funnelplane" target="_blank" class="hover:text-[#478ECE] transition-colors"><i class="fab fa-linkedin"></i></a>
+      <a href="https://twitter.com/funnelplane" target="_blank" class="hover:text-[#478ECE] transition-colors"><i class="fab fa-x-twitter"></i></a>
+    </div>
+
+    <div class="h-px w-full bg-[#478ECE]/30 mb-6"></div>
+
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <p class="text-gray-400 text-[12.5px] font-medium tracking-wide">© 2026 Funnel Plane Inc. Engineered for Domination</p>
+      <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12.5px] text-gray-400 font-medium tracking-wide">
+        <a href="/" class="hover:text-white transition">Home</a>
+        <a href="services.html" class="hover:text-white transition">Services</a>
+        <a href="how-it-works.html" class="hover:text-white transition">How It Works</a>
+        <a href="blog.html" class="hover:text-white transition">Blog</a>
+        <a href="faq.html" class="hover:text-white transition">FAQ</a>
+        <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════ SCRIPTS ═══════════ -->
+<script>
+  /* Scroll reveal */
+  const srObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('on'); });
+  }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.sr').forEach(el => srObs.observe(el));
+  setTimeout(() => document.querySelectorAll('.sr').forEach(el => el.classList.add('on')), 500);
+
+  /* Mobile menu */
+  const menuBtn    = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const backdrop   = document.getElementById('mobile-backdrop');
+  const closeBtn   = document.getElementById('mobile-close');
+
+  const openMenu  = () => { mobileMenu.classList.add('open'); backdrop.classList.add('open'); document.body.style.overflow = 'hidden'; };
+  const closeMenu = () => { mobileMenu.classList.remove('open'); backdrop.classList.remove('open'); document.body.style.overflow = ''; };
+
+  menuBtn.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  backdrop.addEventListener('click', closeMenu);
+
+  /* Mobile services accordion */
+  const svcToggle = document.getElementById('mobile-services-toggle');
+  const svcList   = document.getElementById('mobile-services-list');
+  svcToggle.addEventListener('click', () => {
+    const isOpen = svcList.classList.toggle('open');
+    svcToggle.setAttribute('aria-expanded', isOpen);
+  });
+
+  /* TOC active on scroll */
+  const sections = document.querySelectorAll('section[id]');
+  const tocLinks = document.querySelectorAll('.toc-item');
+  const tocObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        tocLinks.forEach(l => l.classList.remove('active'));
+        const active = document.querySelector(`.toc-item[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-15% 0px -75% 0px' });
+  sections.forEach(s => tocObs.observe(s));
+</script>
+
+<script src="js/consolidated.js"></script>
+</body>
+</html>

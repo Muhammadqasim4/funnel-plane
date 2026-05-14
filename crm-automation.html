@@ -1,0 +1,2093 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CRM Automation | Funnel Plane</title>
+<link rel="icon" type="image/png" href="/assets/funnel-plane-logo.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://funnelplane.com/crm-automation" />
+<meta property="og:title" content="Funnel Plane | CRM Automation" />
+<meta property="og:description" content="Automated CRM pipelines that follow up, nurture, and close leads — turning every prospect into revenue without manual effort from your team." />
+<meta property="og:image" content="https://funnelplane.com/assets/funnel-plane-logo.png" />
+<meta property="og:site_name" content="Funnel Plane" />
+<meta name="description" content="Automated CRM pipelines that follow up, nurture, and close leads — turning every prospect into revenue without manual effort from your team." />
+<meta name="keywords" content="CRM automation, lead nurturing, automated pipelines, sales automation, GoHighLevel CRM, Salesforce automation">
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Funnel Plane" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#478ECE",
+            brandDark: "#0F172A",
+            brandBlue: "#2B6DAE",
+            brandLight: "#F8FBFF",
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=DM+Sans:wght@400;500;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      font-family: "DM Sans", sans-serif;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    .font-display {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.02em;
+      line-height: 0.88;
+    }
+
+    /* ── KEYFRAMES ── */
+    @keyframes lineH {
+      from {
+        transform: scaleX(0);
+      }
+
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: 200% center;
+      }
+
+      100% {
+        background-position: -200% center;
+      }
+    }
+
+    @keyframes pulseRing {
+      0% {
+        box-shadow: 0 0 0 0 rgba(71, 142, 206, 0.55);
+      }
+
+      70% {
+        box-shadow: 0 0 0 12px rgba(71, 142, 206, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(71, 142, 206, 0);
+      }
+    }
+
+    @keyframes floatY {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes ticker {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* Pipeline beam scan — vertical light traveling down the connector */
+    @keyframes beamDrop {
+      0% {
+        top: 0%;
+        opacity: 0;
+      }
+
+      15% {
+        opacity: 1;
+      }
+
+      85% {
+        opacity: 1;
+      }
+
+      100% {
+        top: 100%;
+        opacity: 0;
+      }
+    }
+
+    /* Node entrance stagger */
+    @keyframes nodeIn {
+      from {
+        opacity: 0;
+        transform: translateX(-18px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* Blinking dot */
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.2;
+      }
+    }
+
+    /* Gentle pulse on active pipeline node */
+    @keyframes softPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(71, 142, 206, 0.4);
+      }
+
+      50% {
+        box-shadow: 0 0 0 10px rgba(71, 142, 206, 0);
+      }
+    }
+
+    /* Card glow sweep */
+    @keyframes glowSweep {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .sr {
+      opacity: 0;
+      transform: translateY(44px);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sr-l {
+      opacity: 0;
+      transform: translateX(-44px);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sr-r {
+      opacity: 0;
+      transform: translateX(44px);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sr.on,
+    .sr-l.on,
+    .sr-r.on {
+      opacity: 1;
+      transform: none;
+    }
+
+    .shimmer-h-w {
+      background: linear-gradient(115deg,
+          #fff 15%,
+          #478ece 35%,
+          #fff 50%,
+          #8bc3e8 70%,
+          #fff 85%);
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+
+    .shimmer-h {
+      background: linear-gradient(115deg,
+          #0f172a 15%,
+          #478ece 35%,
+          #0f172a 50%,
+          #478ece 70%,
+          #0f172a 85%);
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+
+    /* ── LAYOUT ── */
+    .sp {
+      padding-top: clamp(64px, 9vw, 160px);
+      padding-bottom: clamp(64px, 9vw, 160px);
+    }
+
+    .sp-md {
+      padding-top: clamp(48px, 7vw, 120px);
+      padding-bottom: clamp(48px, 7vw, 120px);
+    }
+
+    .wrap {
+      max-width: 1600px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: clamp(20px, 5vw, 80px);
+      padding-right: clamp(20px, 5vw, 80px);
+    }
+
+    /* ── CTA SHINE ── */
+    .cta-btn {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-btn .shine {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(105deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.15) 50%,
+          transparent 70%);
+      transform: translateX(-110%);
+      transition: transform 0.65s ease;
+    }
+
+    .cta-btn:hover .shine {
+      transform: translateX(110%);
+    }
+
+    /* ══════════════════════════════
+       HERO PIPELINE VISUAL
+    ══════════════════════════════ */
+    .pipe-visual {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* Individual pipeline stage card */
+    .pipe-stage {
+      display: flex;
+      align-items: center;
+      gap: clamp(10px, 1.5vw, 18px);
+      padding: clamp(12px, 1.8vw, 18px) clamp(14px, 2vw, 22px);
+      border-radius: 18px;
+      border: 1px solid rgba(71, 142, 206, 0.22);
+      background: rgba(255, 255, 255, 0.04);
+      transition:
+        border-color 0.3s,
+        background 0.3s,
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: default;
+      animation: nodeIn 0.6s ease both;
+    }
+
+    .pipe-stage:hover {
+      border-color: rgba(71, 142, 206, 0.5);
+      background: rgba(71, 142, 206, 0.07);
+      transform: translateX(8px);
+    }
+
+    .pipe-stage.active-stage {
+      border-color: rgba(71, 142, 206, 0.55);
+      background: rgba(71, 142, 206, 0.1);
+      animation:
+        softPulse 2.5s ease-in-out infinite,
+        nodeIn 0.6s ease both;
+    }
+
+    .pipe-icon {
+      width: clamp(36px, 4.5vw, 46px);
+      height: clamp(36px, 4.5vw, 46px);
+      border-radius: 12px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(13px, 1.5vw, 16px);
+    }
+
+    /* Connector line between stages */
+    .pipe-line {
+      width: 2px;
+      height: clamp(18px, 2.5vw, 28px);
+      background: linear-gradient(to bottom,
+          rgba(71, 142, 206, 0.4),
+          rgba(71, 142, 206, 0.1));
+      margin-left: clamp(17px, 2.2vw, 22px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pipe-line::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 2px;
+      height: 40%;
+      background: #478ece;
+      border-radius: 2px;
+      animation: beamDrop 2s ease-in-out infinite;
+    }
+
+    /* Status dot */
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .status-dot.live {
+      background: #34d399;
+      animation: blink 1.8s ease-in-out infinite;
+    }
+
+    .status-dot.done {
+      background: #34d399;
+    }
+
+    .status-dot.idle {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Platform badge pill */
+    .plat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px clamp(12px, 1.5vw, 18px);
+      border-radius: 100px;
+      font-size: clamp(9px, 0.7vw, 10px);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.28em;
+      border: 1px solid;
+      text-decoration: none;
+      animation: floatY var(--dur, 4.5s) ease-in-out var(--delay, 0s) infinite;
+    }
+
+    /* ── SERVICE CARDS (glow on hover) ── */
+    .svc-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .svc-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%),
+          rgba(71, 142, 206, 0.14),
+          transparent 55%);
+      opacity: 0;
+      transition: opacity 0.4s;
+      pointer-events: none;
+    }
+
+    .svc-card:hover::before {
+      opacity: 1;
+    }
+
+    .svc-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* ── PROCESS STEP ── */
+    .proc-num {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: clamp(64px, 8vw, 120px);
+      line-height: 1;
+      color: rgba(71, 142, 206, 0.07);
+      position: absolute;
+      top: -10px;
+      right: 16px;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    /* ── PLATFORM SPLIT CARDS ── */
+    .plat-card {
+      border-radius: 28px;
+      overflow: hidden;
+      transition:
+        transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.4s;
+    }
+
+    .plat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Feature check row */
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .check-row:last-child {
+      border-bottom: none;
+    }
+
+    /* ── TICKER ── */
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: ticker 26s linear infinite;
+    }
+
+    .ticker-track:hover {
+      animation-play-state: paused;
+    }
+
+    /* ── TRUST CARD (dark section) ── */
+    .trust-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 28px 24px;
+      transition:
+        border-color 0.3s,
+        background 0.3s;
+    }
+
+    .trust-card:hover {
+      border-color: rgba(71, 142, 206, 0.3);
+      background: rgba(71, 142, 206, 0.05);
+    }
+
+    /* ── INTEGRATION ROW (logo marquee) ── */
+    @keyframes marqR {
+      from {
+        transform: translateX(-50%);
+      }
+
+      to {
+        transform: translateX(0);
+      }
+    }
+
+    .int-track {
+      display: flex;
+      width: max-content;
+      animation: marqR 30s linear infinite;
+    }
+
+    .int-track:hover {
+      animation-play-state: paused;
+    }
+
+    .int-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 14px 24px;
+      margin: 0 8px;
+      white-space: nowrap;
+      font-size: clamp(10px, 0.8vw, 12px);
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.4);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      gap: 10px;
+      transition:
+        border-color 0.3s,
+        color 0.3s;
+    }
+
+    .int-logo:hover {
+      border-color: rgba(71, 142, 206, 0.3);
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* ── FINAL CTA CORNER MARKS ── */
+    .corner-mark {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      border-color: rgba(71, 142, 206, 0.18);
+      border-style: solid;
+    }
+
+    @media (min-width: 2560px) {
+      .wrap {
+        max-width: 2200px;
+      }
+    }
+
+    @media (max-width: 639px) {
+      .pipe-visual {
+        max-width: 320px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="css/consolidated.css" />
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '909558625234617');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" src="https://www.facebook.com/tr?id=909558625234617&ev=PageView
+&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+
+<body class="bg-white text-brandDark selection:bg-primary/20 selection:text-primary">
+  <!-- Global Header -->
+  <header id="navbar"
+    class="fixed top-0 left-0 w-full z-[100] py-3 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+    <!-- 3-column grid: [logo] [nav-center] [cta+burger] -->
+    <div class="max-w-[1600px] mx-auto px-6 lg:px-14" style="
+          display: grid;
+          grid-template-columns: auto 1fr auto;
+          align-items: center;
+          gap: 12px;
+        ">
+      <!-- Col 1: Logo -->
+      <a href="/" style="display: flex; align-items: center">
+        <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-11 lg:h-12" />
+      </a>
+
+      <!-- Col 2: Nav (centered via justify-self:center) -->
+      <nav class="hidden xl:flex items-center gap-8" style="justify-self: center">
+        <!-- Home -->
+        <a href="/" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-house" style="color: #478ece; font-size: 13px"></i>
+          Home
+        </a>
+
+        <!-- Services dropdown -->
+        <div class="group relative" style="padding: 6px 0">
+          <a href="services.html" class="nav-link" style="
+                font-size: 15px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+              ">
+            <i class="fas fa-layer-group" style="color: #478ece; font-size: 13px"></i>
+            Services
+            <i class="fas fa-chevron-down" style="font-size: 9px; margin-left: -2px"></i>
+          </a>
+          <div class="absolute top-full w-[620px] dropdown-wrap pt-3" style="left: 50%">
+            <div class="dropdown-panel">
+              <div class="grid grid-cols-2 gap-6">
+                <div>
+                  <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Performance
+                  </p>
+                  <a href="google-ads.html"><span class="icon-wrap"><i class="fab fa-google"></i></span>
+                    Google Ads</a>
+                  <a href="meta-ads.html"><span class="icon-wrap"><i class="fab fa-facebook-f"></i></span>Meta Ads</a>
+                  <a href="tiktok-ads.html"><span class="icon-wrap"><i class="fab fa-tiktok"></i></span>TikTok Ads</a>
+                  <a href="seo.html"><span class="icon-wrap"><i class="fas fa-arrow-trend-up"></i></span>SEO</a>
+                  <p class="mt-3 px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Strategic
+                  </p>
+                  <!-- <a href="incubator.html"><span class="icon-wrap"><i class="fas fa-rocket"></i></span>
+                    Business Incubator</a> -->
+                  <a href="social-media.html"><span class="icon-wrap"><i class="fas fa-hashtag"></i></span>
+                    Social Media MGMT</a>
+                </div>
+                <div>
+                  <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Infrastructure
+                  </p>
+                  <a href="web-services.html"><span class="icon-wrap"><i class="fas fa-code"></i></span>Website
+                    Services</a>
+                  <a href="ai-voice.html"><span class="icon-wrap"><i class="fas fa-microphone"></i></span>
+                    AI Voice Agents</a>
+                  <a href="ghl-funnels.html"><span class="icon-wrap"><i class="fas fa-filter"></i></span>
+                    GHL Funnels</a>
+                  <a href="crm-automation.html"><span class="icon-wrap"><i class="fas fa-robot"></i></span>
+                    CRM Automation</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- How It Works -->
+        <a href="how-it-works.html" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-circle-nodes" style="color: #478ece; font-size: 13px"></i>
+          How It Works
+        </a>
+
+        <!-- FAQ -->
+        <a href="faq.html" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-circle-question" style="color: #478ece; font-size: 13px"></i>
+          FAQ
+        </a>
+
+        <!-- Blog -->
+        <a href="blog.html" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-rss" style="color: #478ece; font-size: 13px"></i>
+          Blog
+        </a>
+      </nav>
+
+      <!-- Col 3: CTA + Mobile toggle -->
+      <div style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            justify-self: end;
+          ">
+        <!-- Desktop CTA -->
+        <a href="get-started.html" class="hidden xl:inline-flex nav-cta-btn">
+          Launch
+          <i class="fas fa-rocket" style="font-size: 10px; transform: rotate(-45deg)"></i>
+        </a>
+
+        <!-- Mobile burger (hidden on xl+) -->
+        <button id="menu-btn" class="xl:hidden" aria-label="Open menu" aria-expanded="false" style="
+              width: 38px;
+              height: 38px;
+              align-items: center;
+              justify-content: center;
+              border-radius: 9px;
+              border: 1.5px solid rgba(15, 23, 42, 0.1);
+              background: rgba(255, 255, 255, 0.6);
+              cursor: pointer;
+            ">
+          <i class="fas fa-bars-staggered" id="menu-icon" style="font-size: 16px; color: #0f172a"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop -->
+  <div id="mobile-backdrop" aria-hidden="true"></div>
+
+  <!-- Mobile Menu Slide-in Panel -->
+  <div id="mobile-menu" class="xl:hidden" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Navigation menu">
+    <!-- Panel Header -->
+    <div class="flex items-center justify-between px-6 py-5 border-b border-gray-100 flex-shrink-0">
+      <a href="/" class="flex-shrink-0">
+        <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-9" />
+      </a>
+      <button id="mobile-close" aria-label="Close menu"
+        class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-200 text-brandDark hover:bg-gray-50 hover:border-gray-300 transition-all duration-200">
+        <i class="fas fa-xmark text-base"></i>
+      </button>
+    </div>
+
+    <!-- Nav Links List -->
+    <nav class="flex-1 px-4 py-4 overflow-y-auto">
+      <a href="/" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-house text-[#478ECE] text-sm w-5 mr-3"></i> Home
+      </a>
+
+      <!-- Services Accordion -->
+      <div class="mobile-nav-link mb-1">
+        <button id="mobile-services-toggle" class="mobile-link w-full rounded-xl flex items-center justify-between"
+          aria-expanded="false">
+          <span class="flex items-center">
+            <i class="fas fa-layer-group text-[#478ECE] text-sm w-5 mr-3"></i>
+            Services
+          </span>
+          <i class="fas fa-chevron-down text-xs text-gray-400 chevron-icon"></i>
+        </button>
+        <div id="mobile-services-list" class="pl-8 pr-2">
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">
+            Performance
+          </p>
+          <a href="google-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-google text-[#478ECE] text-xs w-4 mr-2"></i>
+            Google Ads</a>
+          <a href="meta-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-facebook-f text-[#478ECE] text-xs w-4 mr-2"></i>
+            Meta Ads</a>
+          <a href="tiktok-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-tiktok text-[#478ECE] text-xs w-4 mr-2"></i>
+            TikTok Ads</a>
+          <a href="seo.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-arrow-trend-up text-[#478ECE] text-xs w-4 mr-2"></i>
+            SEO Engine</a>
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">
+            Infrastructure
+          </p>
+          <a href="web-services.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-pen-nib text-[#478ECE] text-xs w-4 mr-2"></i>
+            Website Services</a>
+          <a href="ai-voice.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-microphone text-[#478ECE] text-xs w-4 mr-2"></i>
+            AI Voice Agents</a>
+          <a href="ghl-funnels.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-filter text-[#478ECE] text-xs w-4 mr-2"></i> GHL
+            Funnels</a>
+          <a href="crm-automation.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-robot text-[#478ECE] text-xs w-4 mr-2"></i> CRM
+            Automation</a>
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">
+            Strategic
+          </p>
+          <!-- <a href="incubator.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-rocket text-[#478ECE] text-xs w-4 mr-2"></i>
+            Business Incubator</a> -->
+          <a href="social-media.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-hashtag text-[#478ECE] text-xs w-4 mr-2"></i>
+            Social Media MGMT</a>
+          <div class="h-3"></div>
+        </div>
+      </div>
+
+      <a href="how-it-works.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-circle-nodes text-[#478ECE] text-sm w-5 mr-3"></i>
+        How It Works
+      </a>
+      <a href="faq.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-circle-question text-[#478ECE] text-sm w-5 mr-3"></i>
+        FAQ
+      </a>
+      <a href="blog.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-rss text-[#478ECE] text-sm w-5 mr-3"></i> Blog
+      </a>
+    </nav>
+
+    <!-- CTA at bottom -->
+    <div class="px-4 pb-8 pt-4 border-t border-gray-100 flex-shrink-0 mobile-nav-link">
+      <a href="get-started.html"
+        class="flex items-center justify-center gap-3 w-full py-4 rounded-2xl font-bold text-[11px] tracking-[.25em] uppercase text-white"
+        style="
+            background: linear-gradient(135deg, #478ece 0%, #2b6dae 100%);
+            box-shadow: 0 12px 32px rgba(71, 142, 206, 0.35);
+            transition:
+              transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s;
+          " onmouseover="
+            this.style.transform = 'translateY(-2px)';
+            this.style.boxShadow = '0 18px 40px rgba(71,142,206,.45)';
+          " onmouseout="
+            this.style.transform = '';
+            this.style.boxShadow = '0 12px 32px rgba(71,142,206,.35)';
+          ">
+        Launch <i class="fas fa-rocket text-xs -rotate-45"></i>
+      </a>
+    </div>
+  </div>
+  <!-- ══════════════════════════════════════════════════════════
+     MAIN CONTENT
+══════════════════════════════════════════════════════════ -->
+  <main class="pt-[72px] sm:pt-[80px]">
+    <!-- ══════════════════════════════════════
+     1. HERO — dark bg, pipeline visual right
+══════════════════════════════════════ -->
+    <section class="relative bg-brandDark overflow-hidden sp">
+      <!-- Dot grid -->
+      <div class="absolute inset-0 pointer-events-none" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.12) 1px,
+              transparent 1px
+            );
+            background-size: 28px 28px;
+            opacity: 0.45;
+          "></div>
+      <!-- Glow blobs -->
+      <div
+        class="absolute -top-40 -right-20 w-[clamp(280px,44vw,640px)] h-[clamp(280px,44vw,640px)] rounded-full bg-primary/[.06] blur-[110px] pointer-events-none">
+      </div>
+      <div
+        class="absolute bottom-0 -left-16 w-[clamp(200px,30vw,440px)] h-[clamp(200px,30vw,440px)] rounded-full bg-primary/[.04] blur-[80px] pointer-events-none">
+      </div>
+      <!-- Top line -->
+      <div
+        class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent origin-left"
+        style="animation: lineH 0.9s ease 0.3s both"></div>
+
+      <div class="wrap relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <!-- TEXT -->
+          <div>
+            <h1 class="sr font-display shimmer-h-w text-[clamp(52px,8vw,122px)] mb-8 sm:mb-10"
+              style="transition-delay: 0.08s">
+              CRM<br />AUTOMATION.
+            </h1>
+
+            <p class="sr text-white/45 text-base sm:text-lg leading-relaxed max-w-xl mb-10 sm:mb-12"
+              style="transition-delay: 0.16s">
+              Specialized pipeline architecture and workflow engineering for
+              Salesforce and GoHighLevel. We eliminate manual chaos, automate
+              follow-up, and make your sales machine run without friction —
+              24/7.
+            </p>
+
+            <!-- Platform badges -->
+            <div class="sr flex flex-wrap gap-3 mb-10 sm:mb-14" style="transition-delay: 0.22s">
+              <span class="plat-pill" style="
+                    background: rgba(0, 161, 224, 0.08);
+                    border-color: rgba(0, 161, 224, 0.3);
+                    color: #00a1e0;
+                    --dur: 4.5s;
+                    --delay: 0s;
+                  ">
+                <i class="fab fa-salesforce text-base"></i> Salesforce
+              </span>
+              <span class="plat-pill" style="
+                    background: rgba(71, 142, 206, 0.1);
+                    border-color: rgba(71, 142, 206, 0.3);
+                    color: #478ece;
+                    --dur: 5.2s;
+                    --delay: 0.8s;
+                  ">
+                <i class="fas fa-rocket text-sm"></i> GoHighLevel
+              </span>
+              <span class="plat-pill" style="
+                    background: rgba(255, 255, 255, 0.04);
+                    border-color: rgba(255, 255, 255, 0.12);
+                    color: rgba(255, 255, 255, 0.45);
+                    --dur: 4s;
+                    --delay: 1.6s;
+                  ">
+                <i class="fas fa-plug text-sm"></i> + Any CRM
+              </span>
+            </div>
+
+            <div class="sr flex flex-col sm:flex-row gap-4" style="transition-delay: 0.28s">
+              <a href="get-started.html"
+                class="cta-btn inline-flex items-center justify-center gap-3 bg-primary text-white px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:bg-brandBlue hover:shadow-xl hover:shadow-primary/30 hover:scale-105 transition-all duration-400">
+                <span class="shine"></span>
+                <span class="relative">Automate My CRM</span>
+                <i class="fas fa-arrow-right relative -rotate-45 text-[9px]"></i>
+              </a>
+              <a href="#process"
+                class="inline-flex items-center justify-center gap-3 border border-white/15 text-white/60 px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:border-white/35 hover:text-white transition-all duration-300">
+                See How It Works
+              </a>
+            </div>
+          </div>
+
+          <!-- PIPELINE VISUAL -->
+          <div class="sr-r" style="transition-delay: 0.18s">
+            <div class="pipe-visual">
+              <!-- Top label -->
+              <div class="flex justify-center mb-3">
+                <span
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[.05] border border-white/10 text-[9px] font-black uppercase tracking-[.3em] text-white/35">
+                  <i class="fas fa-arrow-down-to-bracket text-primary text-xs"></i>
+                  Lead Enters System
+                </span>
+              </div>
+
+              <!-- Stage 1 -->
+              <div class="pipe-line"></div>
+              <div class="pipe-stage" style="animation-delay: 0.1s">
+                <div class="pipe-icon bg-primary/15 border border-primary/25 text-primary">
+                  <i class="fas fa-filter"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/30 mb-1">
+                    Stage 01
+                  </div>
+                  <div class="font-display text-[clamp(18px,2.2vw,24px)] text-white">
+                    Lead Capture & Score
+                  </div>
+                </div>
+                <div class="status-dot done"></div>
+              </div>
+
+              <!-- Stage 2 -->
+              <div class="pipe-line"></div>
+              <div class="pipe-stage" style="animation-delay: 0.25s">
+                <div class="pipe-icon bg-primary/15 border border-primary/25 text-primary">
+                  <i class="fas fa-user-check"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/30 mb-1">
+                    Stage 02
+                  </div>
+                  <div class="font-display text-[clamp(18px,2.2vw,24px)] text-white">
+                    Auto Assignment
+                  </div>
+                </div>
+                <div class="status-dot done"></div>
+              </div>
+
+              <!-- Stage 3 — ACTIVE -->
+              <div class="pipe-line"></div>
+              <div class="pipe-stage active-stage" style="animation-delay: 0.4s">
+                <div class="pipe-icon text-primary" style="
+                      background: rgba(71, 142, 206, 0.22);
+                      border: 1px solid rgba(71, 142, 206, 0.5);
+                    ">
+                  <i class="fas fa-paper-plane"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-[9px] font-black uppercase tracking-[.3em] text-primary/60 mb-1">
+                    Stage 03 · Live
+                  </div>
+                  <div class="font-display text-[clamp(18px,2.2vw,24px)] text-primary">
+                    Follow-Up Sequence
+                  </div>
+                </div>
+                <div class="status-dot live"></div>
+              </div>
+
+              <!-- Stage 4 -->
+              <div class="pipe-line"></div>
+              <div class="pipe-stage" style="animation-delay: 0.55s">
+                <div class="pipe-icon bg-primary/15 border border-primary/25 text-primary">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/30 mb-1">
+                    Stage 04
+                  </div>
+                  <div class="font-display text-[clamp(18px,2.2vw,24px)] text-white">
+                    Pipeline Progression
+                  </div>
+                </div>
+                <div class="status-dot idle"></div>
+              </div>
+
+              <!-- Stage 5 -->
+              <div class="pipe-line"></div>
+              <div class="pipe-stage" style="animation-delay: 0.7s">
+                <div class="pipe-icon bg-primary/15 border border-primary/25 text-primary">
+                  <i class="fas fa-handshake"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/30 mb-1">
+                    Stage 05
+                  </div>
+                  <div class="font-display text-[clamp(18px,2.2vw,24px)] text-white">
+                    Deal Closed
+                  </div>
+                </div>
+                <div class="status-dot idle"></div>
+              </div>
+
+              <!-- Bottom label -->
+              <div class="pipe-line"></div>
+              <div class="flex justify-center mt-1">
+                <span
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-emerald-400/25 bg-emerald-400/[.07] text-[9px] font-black uppercase tracking-[.3em] text-emerald-400/75">
+                  <i class="fas fa-circle-check text-xs"></i> Revenue Realised
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-white/[.02] to-transparent pointer-events-none">
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     3. WHAT WE BUILD — 6 service cards (white)
+══════════════════════════════════════ -->
+    <section class="sp bg-white relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.04) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+          "></div>
+      <div class="wrap relative z-10">
+        <div class="text-center mb-14 sm:mb-20 sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Our
+            Specialisations</span>
+          <h2 class="font-display text-[clamp(38px,6vw,88px)] text-brandDark">
+            WHAT WE <span class="text-primary">BUILD.</span>
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="svc-card sr bg-brandLight border border-primary/10 p-7 sm:p-9 cursor-default"
+            onmousemove="setGlow(event, this)" onmouseleave="clearGlow(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-6">
+              <i class="fas fa-diagram-project text-primary text-lg"></i>
+            </div>
+            <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+              Pipeline Architecture
+            </h3>
+            <p class="text-brandDark/45 text-sm leading-relaxed">
+              Custom sales stages built around your exact customer journey —
+              every lead tracked, scored, and advanced without gaps or manual
+              effort.
+            </p>
+          </div>
+
+          <div class="svc-card sr bg-brandLight border border-primary/10 p-7 sm:p-9 cursor-default"
+            style="transition-delay: 0.06s" onmousemove="setGlow(event, this)" onmouseleave="clearGlow(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-6">
+              <i class="fas fa-robot text-primary text-lg"></i>
+            </div>
+            <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+              Workflow Engineering
+            </h3>
+            <p class="text-brandDark/45 text-sm leading-relaxed">
+              Automated lead assignment, task generation, and follow-up
+              sequences that keep your team focused exclusively on closing —
+              never admin.
+            </p>
+          </div>
+
+          <div class="svc-card sr bg-brandLight border border-primary/10 p-7 sm:p-9 cursor-default"
+            style="transition-delay: 0.12s" onmousemove="setGlow(event, this)" onmouseleave="clearGlow(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-6">
+              <i class="fas fa-envelope-open-text text-primary text-lg"></i>
+            </div>
+            <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+              Drip Sequences
+            </h3>
+            <p class="text-brandDark/45 text-sm leading-relaxed">
+              Multi-touch email and SMS nurture campaigns triggered by
+              behaviour — the right message at exactly the right stage of the
+              funnel.
+            </p>
+          </div>
+
+          <div class="svc-card sr bg-brandLight border border-primary/10 p-7 sm:p-9 cursor-default"
+            style="transition-delay: 0.18s" onmousemove="setGlow(event, this)" onmouseleave="clearGlow(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-6">
+              <i class="fas fa-database text-primary text-lg"></i>
+            </div>
+            <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+              Data Hygiene & Integrity
+            </h3>
+            <p class="text-brandDark/45 text-sm leading-relaxed">
+              Duplicate removal, field standardisation, and data validation
+              rules that keep your CRM clean, trustworthy, and report-ready at
+              all times.
+            </p>
+          </div>
+
+          <div class="svc-card sr bg-brandLight border border-primary/10 p-7 sm:p-9 cursor-default"
+            style="transition-delay: 0.24s" onmousemove="setGlow(event, this)" onmouseleave="clearGlow(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-6">
+              <i class="fas fa-plug text-primary text-lg"></i>
+            </div>
+            <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+              Third-Party Integrations
+            </h3>
+            <p class="text-brandDark/45 text-sm leading-relaxed">
+              Zapier, Make, native APIs — we wire your CRM into your entire
+              stack: ads platforms, calendars, Slack, billing, and beyond.
+            </p>
+          </div>
+
+          <div class="svc-card sr bg-brandDark p-7 sm:p-9 cursor-default" style="transition-delay: 0.3s"
+            onmousemove="setGlow(event, this)" onmouseleave="clearGlow(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-6">
+              <i class="fas fa-chart-pie text-primary text-lg"></i>
+            </div>
+            <h3 class="font-black text-sm uppercase tracking-[.18em] text-white mb-3">
+              Reporting & Dashboards
+            </h3>
+            <p class="text-white/40 text-sm leading-relaxed">
+              Live dashboards that surface pipeline velocity, conversion
+              rates, and revenue forecasts — giving leadership real-time
+              clarity without digging through data.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     4. PLATFORM DEEP-DIVE — dark, 2-col split
+══════════════════════════════════════ -->
+    <section class="sp-md bg-brandDark relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.09) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+            opacity: 0.6;
+          "></div>
+      <div
+        class="absolute top-0 left-0 w-[clamp(250px,40vw,550px)] h-[clamp(250px,40vw,550px)] rounded-full bg-primary/[.05] blur-[90px] pointer-events-none">
+      </div>
+
+      <div class="wrap relative z-10">
+        <div class="text-center mb-14 sm:mb-20 sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Platform
+            Mastery</span>
+          <h2 class="font-display text-[clamp(38px,6vw,88px)] text-white">
+            TWO PLATFORMS. <span class="text-primary">ONE TEAM.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Salesforce card -->
+          <div class="plat-card sr-l bg-white/[.04] border border-white/[.08] p-8 sm:p-10">
+            <div class="flex items-center gap-4 mb-8">
+              <div class="w-14 h-14 rounded-2xl flex items-center justify-center" style="
+                    background: rgba(0, 161, 224, 0.12);
+                    border: 1px solid rgba(0, 161, 224, 0.25);
+                  ">
+                <i class="fab fa-salesforce text-2xl" style="color: #00a1e0"></i>
+              </div>
+              <div>
+                <div class="text-[9px] font-black uppercase tracking-[.4em] text-white/30 mb-1">
+                  Platform 01
+                </div>
+                <h3 class="font-display text-[clamp(28px,3.5vw,44px)] text-white">
+                  Salesforce
+                </h3>
+              </div>
+            </div>
+            <p class="text-white/40 text-sm leading-relaxed mb-8">
+              From Sales Cloud configuration to custom object builds, Einstein
+              automation, and Apex triggers — we architect Salesforce
+              environments that scale without breaking down.
+            </p>
+            <div class="space-y-0">
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Sales Cloud & Service Cloud setup</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Custom objects, flows & Process Builder</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Einstein Analytics & reporting</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Data migration & legacy cleanup</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Third-party API integrations</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- GoHighLevel card -->
+          <div class="plat-card sr-r bg-white/[.04] border border-white/[.08] p-8 sm:p-10"
+            style="transition-delay: 0.12s">
+            <div class="flex items-center gap-4 mb-8">
+              <div
+                class="w-14 h-14 rounded-2xl flex items-center justify-center bg-primary/15 border border-primary/25">
+                <i class="fas fa-rocket text-primary text-2xl"></i>
+              </div>
+              <div>
+                <div class="text-[9px] font-black uppercase tracking-[.4em] text-white/30 mb-1">
+                  Platform 02
+                </div>
+                <h3 class="font-display text-[clamp(28px,3.5vw,44px)] text-primary">
+                  GoHighLevel
+                </h3>
+              </div>
+            </div>
+            <p class="text-white/40 text-sm leading-relaxed mb-8">
+              Full GHL build-outs for businesses of all sizes — pipelines, contact management, automations, and custom setups ready to run on day one.
+            </p>
+            <div class="space-y-0">
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Pipeline & sub-account configuration</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Smart list & contact segmentation</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Workflow builder & trigger automation</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Snapshot creation & deployment</span>
+              </div>
+              <div class="check-row">
+                <div
+                  class="w-6 h-6 rounded-lg bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-check text-primary text-[9px]"></i>
+                </div>
+                <span class="text-white/55 text-sm">Automated follow-up workflows for every lead</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     5. HOW WE DO IT — 6-step process (white)
+══════════════════════════════════════ -->
+    <section id="process" class="sp bg-white relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.04) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+          "></div>
+      <div class="wrap relative z-10">
+        <div class="text-center mb-14 sm:mb-20 sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Our
+            Methodology</span>
+          <h2 class="font-display text-[clamp(38px,6vw,88px)] text-brandDark">
+            THE SIX <span class="text-primary">PHASES.</span>
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="sr relative bg-brandLight border border-primary/10 rounded-[24px] p-7 sm:p-9 overflow-hidden">
+            <div class="proc-num">01</div>
+            <div class="relative z-10">
+              <div
+                class="w-11 h-11 rounded-full bg-primary/10 border border-primary/25 flex items-center justify-center mb-5">
+                <span class="text-primary text-[11px] font-black">01</span>
+              </div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+                Discovery & Audit
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                We map your existing CRM state, identify bottlenecks, dead
+                leads, and automation gaps before a single workflow is
+                touched.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr relative bg-brandLight border border-primary/10 rounded-[24px] p-7 sm:p-9 overflow-hidden"
+            style="transition-delay: 0.07s">
+            <div class="proc-num">02</div>
+            <div class="relative z-10">
+              <div
+                class="w-11 h-11 rounded-full bg-primary/10 border border-primary/25 flex items-center justify-center mb-5">
+                <span class="text-primary text-[11px] font-black">02</span>
+              </div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+                Architecture Blueprint
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                A full pipeline and workflow design document — presented and
+                approved by your team before we write a single automation
+                rule.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr relative bg-brandLight border border-primary/10 rounded-[24px] p-7 sm:p-9 overflow-hidden"
+            style="transition-delay: 0.14s">
+            <div class="proc-num">03</div>
+            <div class="relative z-10">
+              <div
+                class="w-11 h-11 rounded-full bg-primary/10 border border-primary/25 flex items-center justify-center mb-5">
+                <span class="text-primary text-[11px] font-black">03</span>
+              </div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+                Build & Configure
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                We build pipelines, workflows, sequences, and integrations in
+                a staging environment — tested against real data scenarios
+                before go-live.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr relative bg-brandDark rounded-[24px] p-7 sm:p-9 overflow-hidden"
+            style="transition-delay: 0.21s">
+            <div class="proc-num" style="color: rgba(71, 142, 206, 0.1)">
+              04
+            </div>
+            <div class="relative z-10">
+              <div
+                class="w-11 h-11 rounded-full bg-primary/15 border border-primary/30 flex items-center justify-center mb-5">
+                <span class="text-primary text-[11px] font-black">04</span>
+              </div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-white mb-3">
+                Data Migration
+              </h3>
+              <p class="text-white/40 text-sm leading-relaxed">
+                Clean, map, and migrate your existing contacts and deal
+                history with zero data loss — including duplicate resolution
+                and field normalisation.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr relative bg-brandDark rounded-[24px] p-7 sm:p-9 overflow-hidden"
+            style="transition-delay: 0.28s">
+            <div class="proc-num" style="color: rgba(71, 142, 206, 0.1)">
+              05
+            </div>
+            <div class="relative z-10">
+              <div
+                class="w-11 h-11 rounded-full bg-primary/15 border border-primary/30 flex items-center justify-center mb-5">
+                <span class="text-primary text-[11px] font-black">05</span>
+              </div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-white mb-3">
+                Launch & Training
+              </h3>
+              <p class="text-white/40 text-sm leading-relaxed">
+                Go-live with full team onboarding — recorded walkthroughs,
+                SOPs, and live Q&A so your team actually uses the system as
+                designed.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr relative bg-primary/10 border border-primary/20 rounded-[24px] p-7 sm:p-9 overflow-hidden"
+            style="transition-delay: 0.35s">
+            <div class="proc-num" style="color: rgba(71, 142, 206, 0.12)">
+              06
+            </div>
+            <div class="relative z-10">
+              <div
+                class="w-11 h-11 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center mb-5">
+                <span class="text-primary text-[11px] font-black">06</span>
+              </div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-3">
+                Ongoing Optimisation
+              </h3>
+              <p class="text-brandDark/50 text-sm leading-relaxed">
+                Monthly audits, workflow refinements, and feature additions as
+                your business evolves — your CRM grows with you, never behind
+                you.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     6. WHY IT MATTERS — dark 2-col
+══════════════════════════════════════ -->
+    <section class="sp-md bg-brandDark relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.09) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+            opacity: 0.5;
+          "></div>
+      <div
+        class="absolute bottom-0 right-0 w-[clamp(250px,40vw,580px)] h-[clamp(250px,40vw,580px)] rounded-full bg-primary/[.05] blur-[100px] pointer-events-none">
+      </div>
+
+      <div class="wrap relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+          <div class="sr-l">
+            <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">The Real
+              Problem</span>
+            <h2 class="font-display text-[clamp(38px,5.5vw,80px)] text-white mb-8">
+              LEAKING LEADS.<br /><span class="text-primary">ZERO MERCY.</span>
+            </h2>
+            <p class="text-white/40 text-base sm:text-lg leading-relaxed mb-6">
+              Most businesses are haemorrhaging revenue through CRM neglect —
+              leads that go cold, deals stuck in limbo, follow-ups that never
+              fire. The pipeline exists. The automation doesn't.
+            </p>
+            <p class="text-white/40 text-base leading-relaxed mb-10">
+              A properly engineered CRM doesn't just organise your data. It
+              becomes a revenue-generating machine that runs around the clock
+              without your team lifting a finger on admin.
+            </p>
+            <a href="get-started.html"
+              class="cta-btn inline-flex items-center gap-3 bg-primary text-white px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:bg-brandBlue hover:shadow-xl hover:shadow-primary/30 hover:scale-105 transition-all duration-400">
+              <span class="shine"></span>
+              <span class="relative">Fix My Pipeline</span>
+              <i class="fas fa-arrow-right relative -rotate-45 text-[9px]"></i>
+            </a>
+          </div>
+
+          <div class="sr-r grid grid-cols-1 gap-4" style="transition-delay: 0.12s">
+            <div class="trust-card flex items-start gap-5">
+              <div
+                class="w-12 h-12 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i class="fas fa-user-slash text-primary"></i>
+              </div>
+              <div>
+                <h4 class="font-black text-xs uppercase tracking-[.2em] text-white mb-2">
+                  Leads Going Cold
+                </h4>
+                <p class="text-white/30 text-sm leading-relaxed">
+                  Manual follow-up means 80% of leads never get a second
+                  touch. Automation ends this permanently.
+                </p>
+              </div>
+            </div>
+            <div class="trust-card flex items-start gap-5">
+              <div
+                class="w-12 h-12 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i class="fas fa-clock-rotate-left text-primary"></i>
+              </div>
+              <div>
+                <h4 class="font-black text-xs uppercase tracking-[.2em] text-white mb-2">
+                  Sales Admin Overload
+                </h4>
+                <p class="text-white/30 text-sm leading-relaxed">
+                  Reps spending time logging calls and updating fields instead
+                  of selling. We automate the grunt work.
+                </p>
+              </div>
+            </div>
+            <div class="trust-card flex items-start gap-5">
+              <div
+                class="w-12 h-12 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i class="fas fa-triangle-exclamation text-primary"></i>
+              </div>
+              <div>
+                <h4 class="font-black text-xs uppercase tracking-[.2em] text-white mb-2">
+                  Dirty Data
+                </h4>
+                <p class="text-white/30 text-sm leading-relaxed">
+                  Duplicate contacts, missing fields, and bad segmentation
+                  that make every campaign and report unreliable.
+                </p>
+              </div>
+            </div>
+            <div class="trust-card flex items-start gap-5">
+              <div
+                class="w-12 h-12 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i class="fas fa-eye-slash text-primary"></i>
+              </div>
+              <div>
+                <h4 class="font-black text-xs uppercase tracking-[.2em] text-white mb-2">
+                  No Pipeline Visibility
+                </h4>
+                <p class="text-white/30 text-sm leading-relaxed">
+                  Deals progressing blindly with no forecasting, velocity
+                  tracking, or stage-conversion data to act on.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     7. INTEGRATIONS — dark scrolling row
+══════════════════════════════════════ -->
+    <section class="py-16 sm:py-20 bg-brandDark border-t border-white/[.05] overflow-hidden">
+      <div class="wrap relative z-10 mb-10 sm:mb-12">
+        <div class="text-center sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Connected
+            Stack</span>
+          <h2 class="font-display text-[clamp(32px,5vw,72px)] text-white">
+            EVERYTHING <span class="text-primary">CONNECTED.</span>
+          </h2>
+        </div>
+      </div>
+      <!-- Row 1 — left scroll -->
+      <div class="overflow-hidden mb-4">
+        <div class="int-track">
+          <div class="int-logo">
+            <i class="fab fa-google text-primary"></i> Google Ads
+          </div>
+          <div class="int-logo">
+            <i class="fab fa-facebook text-primary"></i> Meta Ads
+          </div>
+          <div class="int-logo">
+            <i class="fab fa-slack text-primary"></i> Slack
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-calendar-check text-primary"></i> Calendly
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-envelope text-primary"></i> Mailchimp
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-bolt text-primary"></i> Zapier
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-gears text-primary"></i> Make.com
+          </div>
+          <div class="int-logo">
+            <i class="fab fa-stripe text-primary"></i> Stripe
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-headset text-primary"></i> Zendesk
+          </div>
+          <!-- duplicate for seamless loop -->
+          <div class="int-logo">
+            <i class="fab fa-google text-primary"></i> Google Ads
+          </div>
+          <div class="int-logo">
+            <i class="fab fa-facebook text-primary"></i> Meta Ads
+          </div>
+          <div class="int-logo">
+            <i class="fab fa-slack text-primary"></i> Slack
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-calendar-check text-primary"></i> Calendly
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-envelope text-primary"></i> Mailchimp
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-bolt text-primary"></i> Zapier
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-gears text-primary"></i> Make.com
+          </div>
+          <div class="int-logo">
+            <i class="fab fa-stripe text-primary"></i> Stripe
+          </div>
+          <div class="int-logo">
+            <i class="fas fa-headset text-primary"></i> Zendesk
+          </div>
+        </div>
+      </div>
+      <!-- Row 2 — right scroll -->
+      <div class="overflow-hidden mb-4">
+        <div class="int-track">
+          <div class="int-logo" style="direction: ltr">
+            <i class="fab fa-hubspot text-primary"></i> HubSpot
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-phone text-primary"></i> Twilio SMS
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fab fa-google text-primary"></i> Google Sheets
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-chart-bar text-primary"></i> Google Analytics
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fab fa-whatsapp text-primary"></i> WhatsApp API
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-file-invoice text-primary"></i> QuickBooks
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-video text-primary"></i> Zoom
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-comments text-primary"></i> Intercom
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fab fa-hubspot text-primary"></i> HubSpot
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-phone text-primary"></i> Twilio SMS
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fab fa-google text-primary"></i> Google Sheets
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-chart-bar text-primary"></i> Google Analytics
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fab fa-whatsapp text-primary"></i> WhatsApp API
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-file-invoice text-primary"></i> QuickBooks
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-video text-primary"></i> Zoom
+          </div>
+          <div class="int-logo" style="direction: ltr">
+            <i class="fas fa-comments text-primary"></i> Intercom
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     8. WHO WE SERVE — 4-card (light bg)
+══════════════════════════════════════ -->
+    <section class="sp bg-brandLight/40 relative overflow-hidden">
+      <div class="wrap relative z-10">
+        <div class="text-center mb-14 sm:mb-20 sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Built For</span>
+          <h2 class="font-display text-[clamp(38px,6vw,88px)] text-brandDark">
+            WHO WE <span class="text-primary">SERVE.</span>
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div
+            class="sr bg-white border border-primary/10 rounded-[24px] p-7 text-center hover:border-primary/30 hover:shadow-lg transition-all duration-400">
+            <div
+              class="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mx-auto mb-5">
+              <i class="fas fa-building text-primary text-xl"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.2em] text-brandDark mb-3">
+              Sales Teams
+            </h4>
+            <p class="text-brandDark/45 text-xs leading-relaxed">
+              B2C sales orgs that need clean pipelines,
+              auto-assignment, and follow-up that never misses.
+            </p>
+          </div>
+
+          <div
+            class="sr bg-white border border-primary/10 rounded-[24px] p-7 text-center hover:border-primary/30 hover:shadow-lg transition-all duration-400"
+            style="transition-delay: 0.07s">
+            <div
+              class="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mx-auto mb-5">
+              <i class="fas fa-layer-group text-primary text-xl"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.2em] text-brandDark mb-3">
+              Startups & Growing Businesses
+            </h4>
+            <p class="text-brandDark/45 text-xs leading-relaxed">
+               Early-stage companies that need a clean CRM foundation built right from day one to support rapid growth.
+            </p>
+          </div>
+
+          <div
+            class="sr bg-white border border-primary/10 rounded-[24px] p-7 text-center hover:border-primary/30 hover:shadow-lg transition-all duration-400"
+            style="transition-delay: 0.14s">
+            <div
+              class="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center mx-auto mb-5">
+              <i class="fas fa-rocket text-primary text-xl"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.2em] text-brandDark mb-3">
+              Scale-Ups
+            </h4>
+            <p class="text-brandDark/45 text-xs leading-relaxed">
+              Growth-stage companies whose basic CRM setup can no longer
+              handle the volume, complexity, or speed required.
+            </p>
+          </div>
+
+          <div class="sr bg-brandDark rounded-[24px] p-7 text-center" style="transition-delay: 0.21s">
+            <div
+              class="w-14 h-14 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mx-auto mb-5">
+              <i class="fas fa-house-chimney text-primary text-xl"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.2em] text-white mb-3">
+              Local Businesses
+            </h4>
+            <p class="text-white/35 text-xs leading-relaxed">
+              Service businesses needing an automated follow-up system that
+              turns enquiries into booked appointments on autopilot.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     9. FINAL CTA (white)
+══════════════════════════════════════ -->
+    <section class="sp bg-white overflow-hidden relative text-center">
+      <div class="absolute inset-0 pointer-events-none" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.055) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+          "></div>
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div class="w-[clamp(300px,60vw,800px)] h-[clamp(300px,60vw,800px)] rounded-full bg-primary/[.03] blur-[100px]">
+        </div>
+      </div>
+
+      <!-- Corner marks -->
+      <div class="corner-mark hidden sm:block" style="
+            top: 32px;
+            left: 32px;
+            border-top-width: 2px;
+            border-left-width: 2px;
+          "></div>
+      <div class="corner-mark hidden sm:block" style="
+            top: 32px;
+            right: 32px;
+            border-top-width: 2px;
+            border-right-width: 2px;
+          "></div>
+      <div class="corner-mark hidden sm:block" style="
+            bottom: 32px;
+            left: 32px;
+            border-bottom-width: 2px;
+            border-left-width: 2px;
+          "></div>
+      <div class="corner-mark hidden sm:block" style="
+            bottom: 32px;
+            right: 32px;
+            border-bottom-width: 2px;
+            border-right-width: 2px;
+          "></div>
+
+      <div class="wrap relative z-10">
+        <div class="max-w-5xl mx-auto">
+          <div class="sr flex items-center justify-center gap-3 mb-8 sm:mb-14">
+            <div class="w-10 h-px bg-primary/30"></div>
+            <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60">Ready to Build</span>
+            <div class="w-10 h-px bg-primary/30"></div>
+          </div>
+          <h2 class="sr font-display shimmer-h text-[clamp(44px,8.5vw,120px)] mb-8 sm:mb-12"
+            style="transition-delay: 0.1s">
+            MASTER THE<br /><span class="text-primary" style="-webkit-text-fill-color: #478ece">PIPELINE.</span>
+          </h2>
+          <p class="sr text-brandDark/40 text-base sm:text-lg font-medium italic max-w-lg mx-auto mb-12 sm:mb-16"
+            style="transition-delay: 0.2s">
+            We build. You close. Your CRM works harder than your hardest rep.
+          </p>
+          <div class="sr flex flex-col sm:flex-row gap-4 items-center justify-center" style="transition-delay: 0.3s">
+            <a href="get-started.html"
+              class="cta-btn w-full sm:w-auto inline-flex items-center justify-center gap-4 bg-brandDark text-white px-10 sm:px-14 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:bg-primary hover:shadow-2xl hover:shadow-primary/25 hover:scale-105 transition-all duration-500">
+              <span class="shine"></span><span class="relative">Start Your Build</span><i
+                class="fas fa-arrow-right relative -rotate-45"></i>
+            </a>
+            <a href="how-it-works.html"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-3 border border-brandDark/15 text-brandDark/55 px-10 sm:px-12 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:border-primary hover:text-primary transition-all duration-300">
+              How It Works
+            </a>
+          </div>
+          <div class="sr mt-12 sm:mt-16 flex flex-wrap items-center justify-center gap-5 sm:gap-10"
+            style="transition-delay: 0.4s">
+            <div class="flex items-center gap-2">
+              <i class="fas fa-bolt text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">Fast Delivery</span>
+            </div>
+            <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+            <div class="flex items-center gap-2">
+              <i class="fab fa-salesforce text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">Salesforce Expert</span>
+            </div>
+            <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-rocket text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">GHL Certified</span>
+            </div>
+            <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-lock text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">No Lock-In</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+  <footer class="bg-[#0A0D10] pt-16 pb-8 text-white" style="font-family: &quot;DM Sans&quot;, sans-serif">
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.5fr_1.5fr] gap-8 mb-12">
+        <!-- Logo & Badges -->
+        <div class="flex flex-col gap-8">
+          <div class="flex flex-col items-start gap-4">
+            <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-12" />
+            <p class="text-[9px] font-bold tracking-[0.4em] uppercase text-gray-300 ml-1">
+              Funnel Plane
+            </p>
+          </div>
+          <div class="flex gap-3">
+            <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]">
+              <div class="text-[#3c4043] font-medium text-[11px] leading-tight flex flex-col items-start w-full">
+                <span class="flex items-center gap-1 font-bold text-[#4285F4] text-[13px]">Google</span>
+                <span>Partner</span>
+              </div>
+            </div>
+            <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]">
+              <div class="text-[#3c4043] font-medium text-[10px] leading-tight flex flex-col items-start w-full">
+                <span class="flex items-center gap-1 font-bold text-[#0668E1] text-[15px]"><i
+                    class="fab fa-meta text-[#0668E1]"></i> Meta</span>
+                <span>Business Partner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architecture -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">
+            Architecture
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li>
+              <a href="/" class="hover:text-white transition-colors">Home</a>
+            </li>
+            <li>
+              <a href="how-it-works.html" class="hover:text-white transition-colors">How It Works</a>
+            </li>
+            <li>
+              <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
+            </li>
+            <li>
+              <a href="faq.html" class="hover:text-white transition-colors">FAQ</a>
+            </li>
+            <li>
+              <a href="get-started.html" class="hover:text-white transition-colors">Get Started</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Performance -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">
+            Performance
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li>
+              <a href="google-ads.html" class="hover:text-white transition-colors">Google Ads</a>
+            </li>
+            <li>
+              <a href="meta-ads.html" class="hover:text-white transition-colors">Meta Ads</a>
+            </li>
+            <li>
+              <a href="tiktok-ads.html" class="hover:text-white transition-colors">TikTok Ads</a>
+            </li>
+            <li>
+              <a href="seo.html" class="hover:text-white transition-colors">SEO Engine</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Infrastructure -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">
+            Infrastructure
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li>
+              <a href="web-services.html" class="hover:text-white transition-colors">Website Services</a>
+            </li>
+            <li>
+              <a href="ai-voice.html" class="hover:text-white transition-colors">AI Voice Agents</a>
+            </li>
+            <li>
+              <a href="ghl-funnels.html" class="hover:text-white transition-colors">GHL Funnels</a>
+            </li>
+            <li>
+              <a href="crm-automation.html" class="text-primary font-bold">CRM Automation</a>
+            </li>
+            <!-- <li>
+              <a href="incubator.html" class="hover:text-white transition-colors">Business Incubator</a>
+            </li> -->
+            <li>
+              <a href="social-media.html" class="hover:text-white transition-colors">Social Media Management</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">
+            Global Command
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-[#f2f2f2] font-medium tracking-wide">
+            <li>
+              <a href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com" target="_blank"
+                class="hover:text-[#478ECE] transition-colors">sales@funnelplane.com</a>
+            </li>
+            <li>
+              <a href="tel:+17703631301" class="hover:text-primary transition-colors"> +1 (770) 363-1301</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="h-px w-full bg-primary/30 mb-8"></div>
+
+      <div class="flex justify-end gap-5 mb-8 text-2xl text-white">
+        <a href="https://www.instagram.com/funnel.plane/" target="_blank"
+          class="hover:text-[#478ECE] transition-colors"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/funnel-plane" target="_blank"
+          class="hover:text-[#478ECE] transition-colors"><i class="fab fa-linkedin"></i></a>
+        <a href="https://twitter.com/funnelplane" target="_blank" class="hover:text-[#478ECE] transition-colors"><i
+            class="fab fa-x-twitter"></i></a>
+      </div>
+
+      <div class="h-px w-full bg-primary/30 mb-6"></div>
+
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="text-gray-400 text-[12.5px] font-medium tracking-wide">
+          © <span id="yr"></span> Funnel Plane Inc. Engineered for Domination
+        </p>
+        <div
+          class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12.5px] text-gray-400 font-medium tracking-wide">
+          <a href="/" class="hover:text-white transition">Home</a>
+          <a href="services.html" class="hover:text-white transition">Services</a>
+          <a href="how-it-works.html" class="hover:text-white transition">How It Works</a>
+          <a href="blog.html" class="hover:text-white transition">Blog</a>
+          <a href="faq.html" class="hover:text-white transition">FAQ</a>
+          <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+          <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ── Year ── */
+      document.getElementById("yr").textContent = new Date().getFullYear();
+
+      /* ── Scroll reveal ── */
+      const revObs = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("on");
+              obs.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.08 },
+      );
+      document
+        .querySelectorAll(".sr, .sr-l, .sr-r")
+        .forEach((el) => revObs.observe(el));
+
+      /* ── Card glow ── */
+      window.setGlow = function (e, card) {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty(
+          "--mx",
+          (((e.clientX - r.left) / r.width) * 100).toFixed(1) + "%",
+        );
+        card.style.setProperty(
+          "--my",
+          (((e.clientY - r.top) / r.height) * 100).toFixed(1) + "%",
+        );
+      };
+      window.clearGlow = function (card) {
+        card.style.setProperty("--mx", "50%");
+        card.style.setProperty("--my", "50%");
+      };
+
+      /* ── Smooth scroll ── */
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", (e) => {
+          const t = document.querySelector(a.getAttribute("href"));
+          if (t) {
+            e.preventDefault();
+            t.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+    })();
+  </script>
+  <script src="js/consolidated.js"></script>
+</body>
+
+</html>

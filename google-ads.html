@@ -1,0 +1,3230 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+   <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Google Ads Management | Funnel Plane</title>
+<link rel="icon" type="image/png" href="/assets/funnel-plane-logo.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://funnelplane.com/google-ads" />
+<meta property="og:title" content="Funnel Plane | Google Ads Management" />
+<meta property="og:description" content="Data-driven Google Ads campaigns focused on maximum ROAS. We manage every bid, creative, and keyword to grow your business revenue." />
+<meta property="og:image" content="https://funnelplane.com/assets/funnel-plane-logo.png" />
+<meta property="og:site_name" content="Funnel Plane" />
+<meta name="description" content="Data-driven Google Ads campaigns focused on maximum ROAS. We manage every bid, creative, and keyword to grow your business revenue." />
+<meta name="keywords" content="google ads management, PPC management, search ads, display ads, google ads for business">
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Funnel Plane" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#478ECE",
+              brandDark: "#0F172A",
+              brandBlue: "#2B6DAE",
+              brandLight: "#F8FBFF",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/consolidated.css" />
+
+    <style>
+      /* ─── Base ─── */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        font-family: "Inter", sans-serif;
+        overflow-x: hidden;
+        max-width: 100%;
+      }
+      .font-display {
+        font-weight: 900;
+        font-style: italic;
+        letter-spacing: -0.04em;
+        line-height: 0.88;
+      }
+
+      /* ─── Keyframes ─── */
+      @keyframes lineH {
+        from {
+          transform: scaleX(0);
+        }
+        to {
+          transform: scaleX(1);
+        }
+      }
+      @keyframes floatY {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-14px);
+        }
+      }
+      @keyframes floatSm {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(71, 142, 206, 0.55);
+        }
+        70% {
+          box-shadow: 0 0 0 12px rgba(71, 142, 206, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(71, 142, 206, 0);
+        }
+      }
+      @keyframes shimmer {
+        0% {
+          background-position: 200% center;
+        }
+        100% {
+          background-position: -200% center;
+        }
+      }
+      @keyframes marqL {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      @keyframes spinSlow {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @keyframes blink {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0;
+        }
+      }
+
+      /* ─── Scroll reveal ─── */
+      .sr {
+        opacity: 0;
+        transform: translateY(44px);
+        transition:
+          opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .sr-l {
+        opacity: 0;
+        transform: translateX(-50px);
+        transition:
+          opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .sr-r {
+        opacity: 0;
+        transform: translateX(50px);
+        transition:
+          opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .sr.on,
+      .sr-l.on,
+      .sr-r.on {
+        opacity: 1;
+        transform: none;
+      }
+
+      /* ─── Shimmer text ─── */
+      .shimmer-w {
+        background: linear-gradient(
+          115deg,
+          #fff 15%,
+          #478ece 35%,
+          #fff 50%,
+          #8bc3e8 70%,
+          #fff 85%
+        );
+        background-size: 300% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shimmer 7s linear infinite;
+      }
+      .shimmer-d {
+        background: linear-gradient(
+          115deg,
+          #0f172a 15%,
+          #478ece 35%,
+          #0f172a 50%,
+          #478ece 70%,
+          #0f172a 85%
+        );
+        background-size: 300% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shimmer 7s linear infinite;
+      }
+
+      /* ─── Navbar ─── */
+      .btn-luxury {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #0f172a;
+        color: #fff;
+        padding: 11px 22px;
+        border-radius: 100px;
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        transition:
+          background 0.3s,
+          box-shadow 0.3s;
+      }
+      .btn-luxury:hover {
+        background: #478ece;
+        box-shadow: 0 12px 32px rgba(71, 142, 206, 0.4);
+      }
+      .mobile-link {
+        display: block;
+        font-size: 26px;
+        font-weight: 700;
+        color: #0f172a;
+        padding: 18px 0;
+        border-bottom: 1px solid #f1f5f9;
+        width: 100%;
+      }
+
+      /* ─── Cards ─── */
+      .gcard {
+        position: relative;
+        overflow: hidden;
+        transition:
+          transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.5s,
+          border-color 0.4s;
+      }
+      .gcard::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: radial-gradient(
+          circle at var(--mx, 50%) var(--my, 50%),
+          rgba(71, 142, 206, 0.13),
+          transparent 55%
+        );
+        opacity: 0;
+        transition: opacity 0.4s;
+        pointer-events: none;
+      }
+      .gcard:hover::before {
+        opacity: 1;
+      }
+      .gcard:hover {
+        transform: translateY(-6px);
+      }
+
+      /* ─── Process step hover ─── */
+      .pstep {
+        transition:
+          background 0.35s,
+          border-color 0.35s,
+          transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        cursor: default;
+      }
+      .pstep:hover {
+        background: rgba(71, 142, 206, 0.04);
+        border-color: rgba(71, 142, 206, 0.3);
+        transform: translateX(6px);
+      }
+
+      /* ─── FAQ ─── */
+      .faq-body {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .faq-body.open {
+        max-height: 400px;
+      }
+      .faq-icon {
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .faq-icon.open {
+        transform: rotate(45deg);
+      }
+
+      /* ─── Comparison ─── */
+      .crow {
+        transition: background 0.25s;
+      }
+      .crow:hover {
+        background: rgba(71, 142, 206, 0.04);
+      }
+
+      /* ─── CTA button shine ─── */
+      .cta-b {
+        position: relative;
+        overflow: hidden;
+      }
+      .cta-b .shine {
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: linear-gradient(
+          105deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.15) 50%,
+          transparent 70%
+        );
+        transform: translateX(-110%);
+        transition: transform 0.65s ease;
+      }
+      .cta-b:hover .shine {
+        transform: translateX(110%);
+      }
+
+      /* ─── Orbit decoration ─── */
+      .orbit {
+        animation: spinSlow 22s linear infinite;
+      }
+      .orbit-r {
+        animation: spinSlow 15s linear infinite reverse;
+      }
+
+      /* ─── Float badges ─── */
+      .fl1 {
+        animation: floatY 5s ease-in-out infinite;
+      }
+      .fl2 {
+        animation: floatSm 4s ease-in-out 1.3s infinite;
+      }
+
+      /* ─── Section spacing + wrap ─── */
+      .sp {
+        padding-top: clamp(64px, 9vw, 160px);
+        padding-bottom: clamp(64px, 9vw, 160px);
+      }
+      .sp-md {
+        padding-top: clamp(48px, 7vw, 120px);
+        padding-bottom: clamp(48px, 7vw, 120px);
+      }
+      .sp-sm {
+        padding-top: clamp(32px, 5vw, 80px);
+        padding-bottom: clamp(32px, 5vw, 80px);
+      }
+      .wrap {
+        max-width: 1600px;
+        margin: 0 auto;
+        padding-left: clamp(20px, 5vw, 80px);
+        padding-right: clamp(20px, 5vw, 80px);
+      }
+
+      /* ─── Code cursor blink ─── */
+      .cursor {
+        display: inline-block;
+        width: 2px;
+        height: 1em;
+        background: #478ece;
+        margin-left: 2px;
+        vertical-align: text-bottom;
+        animation: blink 1.1s step-end infinite;
+      }
+
+      @media (min-width: 2560px) {
+        .wrap {
+          max-width: 2000px;
+        }
+      }
+
+      /* ─── Hero dashboard badge floats ─── */
+      @keyframes heroBadge1 {
+        0%,
+        100% {
+          transform: translateY(0) rotate(-2deg);
+        }
+        50% {
+          transform: translateY(-10px) rotate(1deg);
+        }
+      }
+      @keyframes heroBadge2 {
+        0%,
+        100% {
+          transform: translateY(0) rotate(1deg);
+        }
+        50% {
+          transform: translateY(-7px) rotate(-2deg);
+        }
+      }
+      @keyframes heroBadge3 {
+        0%,
+        100% {
+          transform: translateY(0) rotate(2deg);
+        }
+        50% {
+          transform: translateY(-12px) rotate(-1deg);
+        }
+      }
+      .hero-badge-1 {
+        animation: heroBadge1 5s ease-in-out infinite;
+      }
+      .hero-badge-2 {
+        animation: heroBadge2 6.5s ease-in-out 0.8s infinite;
+      }
+      .hero-badge-3 {
+        animation: heroBadge3 4.5s ease-in-out 1.5s infinite;
+      }
+
+      /* ─── Proof pills drift ─── */
+      @keyframes driftA {
+        0%,
+        100% {
+          transform: translate(0, 0);
+        }
+        33% {
+          transform: translate(6px, -8px);
+        }
+        66% {
+          transform: translate(-4px, 5px);
+        }
+      }
+      @keyframes driftB {
+        0%,
+        100% {
+          transform: translate(0, 0);
+        }
+        33% {
+          transform: translate(-7px, 6px);
+        }
+        66% {
+          transform: translate(5px, -4px);
+        }
+      }
+      @keyframes driftC {
+        0%,
+        100% {
+          transform: translate(0, 0);
+        }
+        33% {
+          transform: translate(5px, 7px);
+        }
+        66% {
+          transform: translate(-6px, -5px);
+        }
+      }
+      @keyframes driftD {
+        0%,
+        100% {
+          transform: translate(0, 0);
+        }
+        33% {
+          transform: translate(-5px, -7px);
+        }
+        66% {
+          transform: translate(7px, 4px);
+        }
+      }
+      .proof-pill {
+        animation: driftA 7s ease-in-out infinite;
+      }
+      .proof-pill-2 {
+        animation: driftB 9s ease-in-out 1s infinite;
+      }
+      .proof-pill-3 {
+        animation: driftC 8s ease-in-out 2s infinite;
+      }
+      .proof-pill-4 {
+        animation: driftD 6.5s ease-in-out 0.5s infinite;
+      }
+
+      /* ─── Proof pulse rings ─── */
+      @keyframes ringPulse {
+        0% {
+          transform: scale(1);
+          opacity: 0.7;
+        }
+        100% {
+          transform: scale(1.5);
+          opacity: 0;
+        }
+      }
+      .proof-pulse-1 {
+        animation: ringPulse 3s ease-out infinite;
+      }
+      .proof-pulse-2 {
+        animation: ringPulse 3s ease-out 1s infinite;
+      }
+      .proof-pulse-3 {
+        animation: ringPulse 3s ease-out 2s infinite;
+      }
+    </style>
+    <link rel="stylesheet" href="css/consolidated.css" />
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '909558625234617');
+fbq('track', 'PageView');
+</script>
+<noscript>
+ <img height="1" width="1"
+src="https://www.facebook.com/tr?id=909558625234617&ev=PageView
+&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+  </head>
+
+  <body
+    class="bg-white text-brandDark selection:bg-primary/20 selection:text-primary"
+  >
+    <!-- Global Header -->
+    <header
+      id="navbar"
+      class="fixed top-0 left-0 w-full z-[100] py-3 bg-white/90 backdrop-blur-sm border-b border-gray-100"
+    >
+      <!-- 3-column grid: [logo] [nav-center] [cta+burger] -->
+      <div
+        class="max-w-[1600px] mx-auto px-6 lg:px-14"
+        style="
+          display: grid;
+          grid-template-columns: auto 1fr auto;
+          align-items: center;
+          gap: 12px;
+        "
+      >
+        <!-- Col 1: Logo -->
+        <a href="/" style="display: flex; align-items: center">
+          <img
+            src="assets/funnel-plane-logo.png"
+            alt="Funnel Plane"
+            class="h-10 sm:h-11 lg:h-12"
+          />
+        </a>
+
+        <!-- Col 2: Nav (centered via justify-self:center) -->
+        <nav
+          class="hidden xl:flex items-center gap-8"
+          style="justify-self: center"
+        >
+          <!-- Home -->
+          <a
+            href="/"
+            class="nav-link"
+            style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            "
+          >
+            <i class="fas fa-house" style="color: #478ece; font-size: 13px"></i>
+            Home
+          </a>
+
+          <!-- Services dropdown -->
+          <div class="group relative" style="padding: 6px 0">
+            <a
+              href="services.html"
+              class="nav-link"
+              style="
+                font-size: 15px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+              "
+            >
+              <i
+                class="fas fa-layer-group"
+                style="color: #478ece; font-size: 13px"
+              ></i>
+              Services
+              <i
+                class="fas fa-chevron-down"
+                style="font-size: 9px; margin-left: -2px"
+              ></i>
+            </a>
+            <div
+              class="absolute top-full w-[620px] dropdown-wrap pt-3"
+              style="left: 50%"
+            >
+              <div class="dropdown-panel">
+                <div class="grid grid-cols-2 gap-6">
+                  <div>
+                    <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                      Performance
+                    </p>
+                    <a href="google-ads.html"><span class="icon-wrap"><i class="fab fa-google"></i></span>Google Ads</a>
+                    <a href="meta-ads.html"><span class="icon-wrap"><i class="fab fa-facebook-f"></i></span>Meta Ads</a>
+                    <a href="tiktok-ads.html"><span class="icon-wrap"><i class="fab fa-tiktok"></i></span>TikTok Ads</a>
+                    <a href="seo.html"><span class="icon-wrap"><i class="fas fa-arrow-trend-up"></i></span>SEO</a>
+                    <p class="mt-3 px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                      Strategic
+                    </p>
+                    <!-- <a href="incubator.html"><span class="icon-wrap"><i class="fas fa-rocket"></i></span>Business Incubator</a> -->
+                    <a href="social-media.html"><span class="icon-wrap"><i class="fas fa-hashtag"></i></span>Social Media MGMT</a>
+                  </div>
+                  <div>
+                    <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                      Infrastructure
+                    </p>
+                    <a href="web-services.html"><span class="icon-wrap"><i class="fas fa-code"></i></span>Website Services</a>
+                    <a href="ai-voice.html"><span class="icon-wrap"><i class="fas fa-microphone"></i></span>AI Voice Agents</a>
+                    <a href="ghl-funnels.html"><span class="icon-wrap"><i class="fas fa-filter"></i></span>GHL Funnels</a>
+                    <a href="crm-automation.html"><span class="icon-wrap"><i class="fas fa-robot"></i></span>CRM Automation</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- How It Works -->
+          <a href="how-it-works.html" class="nav-link" style="font-size: 15px;display: flex;align-items: center;gap: 8px;">
+            <i class="fas fa-circle-nodes" style="color: #478ece; font-size: 13px"></i>How It Works
+          </a>
+
+          <!-- FAQ -->
+          <a  href="faq.html" class="nav-link" style="font-size: 15px;display: flex;align-items: center;gap: 8px;">
+            <i class="fas fa-circle-question" style="color: #478ece; font-size: 13px"></i>FAQ
+          </a>
+
+          <!-- Blog -->
+          <a href="blog.html" class="nav-link" style="font-size: 15px;display: flex;align-items: center;gap: 8px;">
+            <i class="fas fa-rss" style="color: #478ece; font-size: 13px"></i>Blog
+          </a>
+        </nav>
+
+        <!-- Col 3: CTA + Mobile toggle -->
+        <div style="display: flex;align-items: center;gap: 12px;justify-self: end;">
+          <!-- Desktop CTA -->
+          <a href="get-started.html" class="hidden xl:inline-flex nav-cta-btn">Launch
+            <i class="fas fa-rocket" style="font-size: 10px; transform: rotate(-45deg)"></i>
+          </a>
+
+          <!-- Mobile burger (hidden on xl+) -->
+          <button
+            id="menu-btn"
+            class="xl:hidden"
+            aria-label="Open menu"
+            aria-expanded="false"
+            style="
+              width: 38px;
+              height: 38px;
+              align-items: center;
+              justify-content: center;
+              border-radius: 9px;
+              border: 1.5px solid rgba(15, 23, 42, 0.1);
+              background: rgba(255, 255, 255, 0.6);
+              cursor: pointer;
+            "
+          >
+            <i
+              class="fas fa-bars-staggered"
+              id="menu-icon"
+              style="font-size: 16px; color: #0f172a"
+            ></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Backdrop -->
+    <div id="mobile-backdrop" aria-hidden="true"></div>
+
+    <!-- Mobile Menu Slide-in Panel -->
+    <div
+      id="mobile-menu"
+      class="xl:hidden"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Navigation menu"
+    >
+      <!-- Panel Header -->
+      <div
+        class="flex items-center justify-between px-6 py-5 border-b border-gray-100 flex-shrink-0"
+      >
+        <a href="/" class="flex-shrink-0">
+          <img
+            src="assets/funnel-plane-logo.png"
+            alt="Funnel Plane"
+            class="h-9"
+          />
+        </a>
+        <button
+          id="mobile-close"
+          aria-label="Close menu"
+          class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-200 text-brandDark hover:bg-gray-50 hover:border-gray-300 transition-all duration-200"
+        >
+          <i class="fas fa-xmark text-base"></i>
+        </button>
+      </div>
+
+      <!-- Nav Links List -->
+      <nav class="flex-1 px-4 py-4 overflow-y-auto">
+        <a href="/" class="mobile-link mobile-nav-link rounded-xl mb-1">
+          <i class="fas fa-house text-[#478ECE] text-sm w-5 mr-3"></i> Home
+        </a>
+
+        <!-- Services Accordion -->
+        <div class="mobile-nav-link mb-1">
+          <button
+            id="mobile-services-toggle"
+            class="mobile-link w-full rounded-xl flex items-center justify-between"
+            aria-expanded="false"
+          >
+            <span class="flex items-center">
+              <i class="fas fa-layer-group text-[#478ECE] text-sm w-5 mr-3"></i>
+              Services
+            </span>
+            <i
+              class="fas fa-chevron-down text-xs text-gray-400 chevron-icon"
+            ></i>
+          </button>
+          <div id="mobile-services-list" class="pl-8 pr-2">
+            <p
+              class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2"
+            >
+              Performance
+            </p>
+            <a
+              href="google-ads.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fab fa-google text-[#478ECE] text-xs w-4 mr-2"></i>
+              Google Ads</a
+            >
+            <a
+              href="meta-ads.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fab fa-facebook-f text-[#478ECE] text-xs w-4 mr-2"></i>
+              Meta Ads</a
+            >
+            <a
+              href="tiktok-ads.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fab fa-tiktok text-[#478ECE] text-xs w-4 mr-2"></i>
+              TikTok Ads</a
+            >
+            <a
+              href="seo.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i
+                class="fas fa-arrow-trend-up text-[#478ECE] text-xs w-4 mr-2"
+              ></i>
+              SEO Engine</a
+            >
+            <p
+              class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2"
+            >
+              Infrastructure
+            </p>
+            <a
+              href="web-services.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fas fa-pen-nib text-[#478ECE] text-xs w-4 mr-2"></i>
+              Website Services</a
+            >
+            <a
+              href="ai-voice.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fas fa-microphone text-[#478ECE] text-xs w-4 mr-2"></i>
+              AI Voice Agents</a
+            >
+            <a
+              href="ghl-funnels.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fas fa-filter text-[#478ECE] text-xs w-4 mr-2"></i> GHL
+              Funnels</a
+            >
+            <a
+              href="crm-automation.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fas fa-robot text-[#478ECE] text-xs w-4 mr-2"></i> CRM
+              Automation</a
+            >
+            <p
+              class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2"
+            >
+              Strategic
+            </p>
+            <!-- <a
+              href="incubator.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fas fa-rocket text-[#478ECE] text-xs w-4 mr-2"></i>
+              Business Incubator</a
+            > -->
+            <a
+              href="social-media.html"
+              class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"
+              ><i class="fas fa-hashtag text-[#478ECE] text-xs w-4 mr-2"></i>
+              Social Media MGMT</a
+            >
+            <div class="h-3"></div>
+          </div>
+        </div>
+
+        <a
+          href="how-it-works.html"
+          class="mobile-link mobile-nav-link rounded-xl mb-1"
+        >
+          <i class="fas fa-circle-nodes text-[#478ECE] text-sm w-5 mr-3"></i>
+          How It Works
+        </a>
+        <a href="faq.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+          <i class="fas fa-circle-question text-[#478ECE] text-sm w-5 mr-3"></i>
+          FAQ
+        </a>
+        <a href="blog.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+          <i class="fas fa-rss text-[#478ECE] text-sm w-5 mr-3"></i> Blog
+        </a>
+      </nav>
+
+      <!-- CTA at bottom -->
+      <div
+        class="px-4 pb-8 pt-4 border-t border-gray-100 flex-shrink-0 mobile-nav-link"
+      >
+        <a
+          href="get-started.html"
+          class="flex items-center justify-center gap-3 w-full py-4 rounded-2xl font-bold text-[11px] tracking-[.25em] uppercase text-white"
+          style="
+            background: linear-gradient(135deg, #478ece 0%, #2b6dae 100%);
+            box-shadow: 0 12px 32px rgba(71, 142, 206, 0.35);
+            transition:
+              transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s;
+          "
+          onmouseover="
+            this.style.transform = 'translateY(-2px)';
+            this.style.boxShadow = '0 18px 40px rgba(71,142,206,.45)';
+          "
+          onmouseout="
+            this.style.transform = '';
+            this.style.boxShadow = '0 12px 32px rgba(71,142,206,.35)';
+          "
+        >
+          Launch <i class="fas fa-rocket text-xs -rotate-45"></i>
+        </a>
+      </div>
+    </div>
+
+    <main class="pt-16 sm:pt-[72px]">
+      <!-- ═══════════════════════════════════════
+     HERO
+═══════════════════════════════════════ -->
+      <section class="relative bg-brandDark overflow-hidden sp">
+        <!-- dot grid -->
+        <div
+          class="absolute inset-0 pointer-events-none opacity-40"
+          style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.14) 1px,
+              transparent 1px
+            );
+            background-size: 28px 28px;
+          "
+        ></div>
+
+        <!-- glow blobs -->
+        <div
+          class="absolute -top-48 -right-48 rounded-full bg-primary/[.07] blur-[130px] pointer-events-none"
+          style="
+            width: clamp(300px, 55vw, 700px);
+            height: clamp(300px, 55vw, 700px);
+          "
+        ></div>
+        <div
+          class="absolute -bottom-32 -left-24 rounded-full bg-primary/[.04] blur-[80px] pointer-events-none"
+          style="
+            width: clamp(200px, 35vw, 450px);
+            height: clamp(200px, 35vw, 450px);
+          "
+        ></div>
+
+        <!-- orbit rings (desktop) -->
+        <div
+          class="orbit absolute top-1/2 right-[10%] -translate-y-1/2 rounded-full border border-primary/10 pointer-events-none hidden lg:block"
+          style="
+            width: clamp(180px, 26vw, 380px);
+            height: clamp(180px, 26vw, 380px);
+          "
+        ></div>
+        <div
+          class="orbit-r absolute top-1/2 right-[10%] -translate-y-1/2 rounded-full border border-primary/[.06] pointer-events-none hidden lg:block"
+          style="
+            width: clamp(110px, 16vw, 240px);
+            height: clamp(110px, 16vw, 240px);
+          "
+        ></div>
+
+        <!-- top accent line -->
+        <div
+          class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent origin-left"
+          style="animation: lineH 0.9s ease 0.3s both"
+        ></div>
+
+        <div class="wrap relative z-10">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 xl:gap-24 items-center"
+          >
+            <!-- LEFT copy -->
+            <div>
+              <h1
+                class="sr font-display shimmer-w text-[clamp(44px,7vw,85px)] mb-8 sm:mb-10"
+                style="transition-delay: 0.08s"
+              >
+                SCALE YOUR BUSINESS.<br />DOMINATE<br />SEARCH.
+              </h1>
+              <div
+                class="sr flex flex-col sm:flex-row gap-4 mb-10 sm:mb-14"
+                style="transition-delay: 0.24s"
+              >
+                <a
+                  href="get-started.html"
+                  class="cta-b inline-flex items-center justify-center gap-3 bg-primary text-white px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:bg-brandBlue hover:shadow-xl hover:shadow-primary/30 hover:scale-105 transition-all duration-400"
+                >
+                  <span class="shine"></span>
+                  <span class="relative">Book a Call</span>
+                  <i
+                    class="fas fa-arrow-right relative text-[9px] -rotate-45"
+                  ></i>
+                </a>
+                <a
+                  href="#process"
+                  class="inline-flex items-center justify-center gap-3 border border-white/15 text-white/60 px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:border-white/35 hover:text-white transition-all duration-300"
+                >
+                  See the Process
+                </a>
+              </div>
+            </div>
+
+            <!-- RIGHT: Animated Google Ads Live Dashboard -->
+            <div class="sr-r relative" style="transition-delay: 0.2s">
+              <!-- Outer glow container -->
+              <div class="relative">
+                <!-- Floating pill badges -->
+                <div
+                  class="absolute -top-4 -left-4 sm:-top-6 sm:-left-6 z-20 hero-badge-1"
+                >
+                  <div
+                    class="bg-emerald-400/95 text-brandDark px-3 py-1.5 rounded-full flex items-center gap-2 shadow-xl shadow-emerald-400/30 backdrop-blur"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full bg-brandDark/50 animate-ping"
+                    ></span>
+                    <span
+                      class="text-[9px] font-black uppercase tracking-widest whitespace-nowrap"
+                      >Live Campaign</span
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="absolute -top-4 right-4 sm:-top-5 sm:right-0 z-20 hero-badge-2"
+                >
+                  <div
+                    class="bg-white/10 backdrop-blur border border-white/20 text-white px-3 py-1.5 rounded-full flex items-center gap-2 shadow-xl"
+                  >
+                    <i class="fab fa-google text-primary text-xs"></i>
+                    <span
+                      class="text-[9px] font-black uppercase tracking-widest whitespace-nowrap"
+                      >Google Certified</span
+                    >
+                  </div>
+                </div>
+
+                <!-- Main dashboard card -->
+                <div
+                  class="bg-white/[.06] border border-white/10 rounded-[28px] sm:rounded-[36px] overflow-hidden backdrop-blur-sm"
+                >
+                  <!-- Dashboard top bar -->
+                  <div
+                    class="flex items-center justify-between px-5 sm:px-7 py-4 border-b border-white/[.07] bg-white/[.03]"
+                  >
+                    <div class="flex items-center gap-3">
+                      <div
+                        class="w-6 h-6 rounded-lg bg-primary/20 border border-primary/30 flex items-center justify-center"
+                      >
+                        <i class="fab fa-google text-primary text-[9px]"></i>
+                      </div>
+                      <span
+                        class="text-[10px] font-black uppercase tracking-widest text-white/50"
+                        >Ads Performance</span
+                      >
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <span
+                        class="w-1.5 h-1.5 rounded-full bg-emerald-400"
+                        style="animation: pulse 2s ease-out infinite"
+                      ></span>
+                      <span
+                        class="text-[9px] font-bold text-white/30 uppercase tracking-widest"
+                        >Live</span
+                      >
+                    </div>
+                  </div>
+
+                  <!-- Chart area -->
+                  <div class="px-5 sm:px-7 pt-5 pb-2">
+                    <div class="flex items-end justify-between mb-1">
+                      <span
+                        class="text-[9px] font-black uppercase tracking-widest text-white/25"
+                        >ROAS This Month</span
+                      >
+                      <span
+                        class="font-display text-[clamp(28px,3.5vw,44px)] text-primary hero-roas-counter"
+                        >0×</span
+                      >
+                    </div>
+                    <!-- SVG animated chart -->
+                    <div
+                      class="relative h-[clamp(90px,12vw,140px)] w-full mt-3 mb-4"
+                    >
+                      <svg
+                        id="hero-chart"
+                        class="w-full h-full"
+                        viewBox="0 0 400 120"
+                        preserveAspectRatio="none"
+                      >
+                        <!-- Grid lines -->
+                        <line
+                          x1="0"
+                          y1="30"
+                          x2="400"
+                          y2="30"
+                          stroke="rgba(71,142,206,.08)"
+                          stroke-width="1"
+                        />
+                        <line
+                          x1="0"
+                          y1="60"
+                          x2="400"
+                          y2="60"
+                          stroke="rgba(71,142,206,.08)"
+                          stroke-width="1"
+                        />
+                        <line
+                          x1="0"
+                          y1="90"
+                          x2="400"
+                          y2="90"
+                          stroke="rgba(71,142,206,.08)"
+                          stroke-width="1"
+                        />
+                        <!-- Gradient fill -->
+                        <defs>
+                          <linearGradient
+                            id="chartGrad"
+                            x1="0"
+                            y1="0"
+                            x2="0"
+                            y2="1"
+                          >
+                            <stop
+                              offset="0%"
+                              stop-color="#478ECE"
+                              stop-opacity="0.25"
+                            />
+                            <stop
+                              offset="100%"
+                              stop-color="#478ECE"
+                              stop-opacity="0"
+                            />
+                          </linearGradient>
+                        </defs>
+                        <!-- Area path - animated -->
+                        <path
+                          id="chart-area"
+                          d="M0,110 L0,110 L400,110 Z"
+                          fill="url(#chartGrad)"
+                        />
+                        <!-- Line path - animated -->
+                        <path
+                          id="chart-line"
+                          d="M0,110"
+                          fill="none"
+                          stroke="#478ECE"
+                          stroke-width="2.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <!-- Dot that travels along path -->
+                        <circle
+                          id="chart-dot"
+                          cx="0"
+                          cy="110"
+                          r="4"
+                          fill="#478ECE"
+                        />
+                        <circle
+                          id="chart-dot-ring"
+                          cx="0"
+                          cy="110"
+                          r="7"
+                          fill="none"
+                          stroke="#478ECE"
+                          stroke-width="1.5"
+                          opacity="0.4"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <!-- Animated metric rows -->
+                  <div class="px-5 sm:px-7 pb-5 space-y-3">
+                    <!-- Row 1 -->
+                    <div class="flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-2.5 min-w-0">
+                        <div
+                          class="w-6 h-6 rounded-lg bg-primary/15 flex items-center justify-center flex-shrink-0"
+                        >
+                          <i
+                            class="fas fa-mouse-pointer text-primary text-[8px]"
+                          ></i>
+                        </div>
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/40 truncate"
+                          >CTR</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-2 flex-shrink-0">
+                        <div
+                          class="h-1 w-[clamp(60px,10vw,120px)] bg-white/[.07] rounded-full overflow-hidden"
+                        >
+                          <div
+                            class="h-full bg-primary rounded-full hero-bar"
+                            style="
+                              width: 0%;
+                              transition: width 1.8s
+                                cubic-bezier(0.22, 1, 0.36, 1);
+                            "
+                            data-w="84"
+                          ></div>
+                        </div>
+                        <span
+                          class="text-[10px] font-black text-primary w-10 text-right"
+                          >8.4%</span
+                        >
+                      </div>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-2.5 min-w-0">
+                        <div
+                          class="w-6 h-6 rounded-lg bg-primary/15 flex items-center justify-center flex-shrink-0"
+                        >
+                          <i
+                            class="fas fa-bullseye text-primary text-[8px]"
+                          ></i>
+                        </div>
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/40 truncate"
+                          >Conv Rate</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-2 flex-shrink-0">
+                        <div
+                          class="h-1 w-[clamp(60px,10vw,120px)] bg-white/[.07] rounded-full overflow-hidden"
+                        >
+                          <div
+                            class="h-full bg-primary rounded-full hero-bar"
+                            style="
+                              width: 0%;
+                              transition: width 2s
+                                cubic-bezier(0.22, 1, 0.36, 1);
+                            "
+                            data-w="67"
+                          ></div>
+                        </div>
+                        <span
+                          class="text-[10px] font-black text-primary w-10 text-right"
+                          >6.7%</span
+                        >
+                      </div>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-2.5 min-w-0">
+                        <div
+                          class="w-6 h-6 rounded-lg bg-emerald-400/15 flex items-center justify-center flex-shrink-0"
+                        >
+                          <i
+                            class="fas fa-star text-emerald-400 text-[8px]"
+                          ></i>
+                        </div>
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/40 truncate"
+                          >Quality Score</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-2 flex-shrink-0">
+                        <div
+                          class="h-1 w-[clamp(60px,10vw,120px)] bg-white/[.07] rounded-full overflow-hidden"
+                        >
+                          <div
+                            class="h-full bg-emerald-400 rounded-full hero-bar"
+                            style="
+                              width: 0%;
+                              transition: width 2.2s
+                                cubic-bezier(0.22, 1, 0.36, 1);
+                            "
+                            data-w="90"
+                          ></div>
+                        </div>
+                        <span
+                          class="text-[10px] font-black text-emerald-400 w-10 text-right"
+                          >9/10</span
+                        >
+                      </div>
+                    </div>
+
+                    <!-- Row 4 — CPA -->
+                    <div class="flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-2.5 min-w-0">
+                        <div
+                          class="w-6 h-6 rounded-lg bg-yellow-400/10 flex items-center justify-center flex-shrink-0"
+                        >
+                          <i
+                            class="fas fa-arrow-trend-down text-yellow-400/70 text-[8px]"
+                          ></i>
+                        </div>
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/40 truncate"
+                          >CPA Drop</span
+                        >
+                      </div>
+                      <div class="flex items-center gap-2 flex-shrink-0">
+                        <div
+                          class="h-1 w-[clamp(60px,10vw,120px)] bg-white/[.07] rounded-full overflow-hidden"
+                        >
+                          <div
+                            class="h-full bg-yellow-400/60 rounded-full hero-bar"
+                            style="
+                              width: 0%;
+                              transition: width 2.4s
+                                cubic-bezier(0.22, 1, 0.36, 1);
+                            "
+                            data-w="52"
+                          ></div>
+                        </div>
+                        <span
+                          class="text-[10px] font-black text-yellow-400/70 w-10 text-right"
+                          >−52%</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Bottom strip -->
+                  <div
+                    class="border-t border-white/[.07] px-5 sm:px-7 py-3 flex items-center justify-between bg-white/[.02]"
+                  >
+                    <div class="flex items-center gap-2">
+                      <span
+                        class="w-1.5 h-1.5 rounded-full bg-emerald-400"
+                        style="animation: pulse 2.5s ease-out infinite"
+                      ></span>
+                      <span
+                        class="text-[9px] font-black uppercase tracking-widest text-white/25"
+                        >All Above Benchmark</span
+                      >
+                    </div>
+                    <span
+                      class="text-[9px] font-black uppercase tracking-widest text-primary/50"
+                      >$30M+ Managed</span
+                    >
+                  </div>
+                </div>
+
+                <!-- Floating bottom badge -->
+                <div
+                  class="absolute -bottom-4 right-6 sm:-bottom-5 sm:right-8 z-20 hero-badge-3"
+                >
+                  <div
+                    class="bg-brandDark border border-primary/30 text-white px-4 py-2 rounded-2xl flex items-center gap-3 shadow-2xl shadow-primary/20"
+                  >
+                    <div
+                      class="w-8 h-8 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0"
+                    >
+                      <i class="fas fa-bolt text-primary text-xs"></i>
+                    </div>
+                    <div>
+                      <div
+                        class="text-[8px] font-black uppercase tracking-widest text-white/30"
+                      >
+                        Launch Time
+                      </div>
+                      <div
+                        class="font-display text-lg text-primary leading-none"
+                      >
+                        &lt;24h
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-white/[.02] to-transparent pointer-events-none"
+        ></div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     DONE FOR YOU — two-col split
+═══════════════════════════════════════ -->
+      <section class="sp bg-white overflow-hidden">
+        <div class="wrap">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 xl:gap-32 items-center mb-20 sm:mb-28 lg:mb-36"
+          >
+            <div class="sr-l">
+              <span
+                class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+                >Done For You</span
+              >
+              <h2
+                class="font-display text-[clamp(36px,5vw,76px)] text-brandDark mb-6"
+              >
+                GOOGLE ADS<br />MANAGEMENT.
+              </h2>
+              <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-8">
+              We help you drive ROI with a dedicated Google Ads team managing every campaign end-to-end. We'll drive qualified leads straight to your website — so you see the growth, and your business takes the results.
+              </p>
+              <a href="get-started.html" class="btn-luxury inline-flex"
+                >Book a Call
+                <i class="fas fa-arrow-right text-[10px] -rotate-45"></i
+              ></a>
+            </div>
+
+            <div class="sr-r">
+              <!-- visual card: stat + code style hybrid -->
+              <div
+                class="gcard bg-brandDark rounded-[32px] p-7 sm:p-10 relative overflow-hidden cursor-default"
+                onmousemove="glow(event, this)"
+                onmouseleave="glowOff(this)"
+              >
+                <div
+                  class="absolute inset-0 opacity-30 pointer-events-none"
+                  style="
+                    background-image: radial-gradient(
+                      rgba(71, 142, 206, 0.12) 1px,
+                      transparent 1px
+                    );
+                    background-size: 18px 18px;
+                  "
+                ></div>
+
+                <div class="relative z-10">
+                  <!-- top bar -->
+                  <div class="flex items-center gap-2 mb-6">
+                    <div class="w-3 h-3 rounded-full bg-red-400/60"></div>
+                    <div class="w-3 h-3 rounded-full bg-yellow-400/60"></div>
+                    <div class="w-3 h-3 rounded-full bg-green-400/60"></div>
+                    <span
+                      class="text-white/20 text-[10px] ml-2 tracking-wider font-mono"
+                      >campaign.config</span
+                    >
+                  </div>
+
+                  <!-- mock code -->
+                  <div
+                    class="font-mono space-y-1.5 text-[11px] sm:text-xs mb-7"
+                  >
+                    <div>
+                      <span class="text-primary/70">const</span>
+                      <span class="text-white/80">campaign</span>
+                      <span class="text-white/30">=</span>
+                      <span class="text-emerald-400/80">FunnelPlane</span
+                      ><span class="text-white/30">.google()</span>
+                    </div>
+                    <div class="pl-4">
+                      <span class="text-primary/70">.target</span
+                      ><span class="text-white/30">({'{'}</span>
+                    </div>
+                    <div class="pl-8">
+                      <span class="text-yellow-300/70">intent</span
+                      ><span class="text-white/30">:</span>
+                      <span class="text-emerald-400/70">'high'</span
+                      ><span class="text-white/30">,</span>
+                    </div>
+                    <div class="pl-8">
+                      <span class="text-yellow-300/70">brand</span
+                      ><span class="text-white/30">:</span>
+                      <span class="text-emerald-400/70">'your-business'</span
+                      ><span class="text-white/30">,</span>
+                    </div>
+                    <div class="pl-8">
+                      <span class="text-yellow-300/70">roas</span
+                      ><span class="text-white/30">:</span>
+                      <span class="text-emerald-400/70">'maximize'</span>
+                    </div>
+                    <div class="pl-4">
+                      <span class="text-white/30">{'}'})</span>
+                    </div>
+                    <div class="pl-4">
+                      <span class="text-primary/70">.launch()</span
+                      ><span class="cursor ml-1"></span>
+                    </div>
+                  </div>
+
+                  <!-- status row -->
+                  <div
+                    class="flex items-center justify-between pt-5 border-t border-white/[.08]"
+                  >
+                    <div class="flex items-center gap-2">
+                      <span
+                        class="w-2 h-2 rounded-full bg-emerald-400/80"
+                        style="animation: pulse 2s ease-out infinite"
+                      ></span>
+                      <span
+                        class="text-emerald-400/70 text-[10px] font-bold uppercase tracking-wider"
+                        >Campaign Live</span
+                      >
+                    </div>
+                    <div
+                      class="text-primary/60 text-[10px] font-black uppercase tracking-widest"
+                    >
+                      ROAS 9.6×
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Built For Digital Agencies — reversed -->
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 xl:gap-32 items-center"
+          >
+            <div class="sr-l order-2 lg:order-1">
+              <!-- visual: stat cards mini-grid -->
+              <div
+                class="gcard bg-gradient-to-br from-brandLight to-white border border-gray-100 rounded-[32px] p-7 sm:p-10 cursor-default"
+                onmousemove="glow(event, this)"
+                onmouseleave="glowOff(this)"
+              >
+                <div
+                  class="text-[9px] font-black uppercase tracking-[.35em] text-brandDark/30 mb-4"
+                >
+                  Performance Dashboard
+                </div>
+                <div class="grid grid-cols-2 gap-3 mb-5">
+                  <div
+                    class="bg-white border border-gray-100 rounded-2xl p-4 shadow-sm"
+                  >
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-brandDark/30 mb-1.5"
+                    >
+                      Active Campaigns
+                    </div>
+                    <div
+                      class="font-display text-[clamp(22px,3vw,36px)] text-brandDark"
+                    >
+                      47
+                    </div>
+                  </div>
+                  <div
+                    class="bg-white border border-gray-100 rounded-2xl p-4 shadow-sm"
+                  >
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-brandDark/30 mb-1.5"
+                    >
+                      Avg ROAS
+                    </div>
+                    <div
+                      class="font-display text-[clamp(22px,3vw,36px)] text-primary"
+                    >
+                      10.4×
+                    </div>
+                  </div>
+                  <div class="bg-brandDark rounded-2xl p-4">
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-white/30 mb-1.5"
+                    >
+                      Leads This Month
+                    </div>
+                    <div
+                      class="font-display text-[clamp(22px,3vw,36px)] text-white"
+                    >
+                      4,821
+                    </div>
+                  </div>
+                  <div
+                    class="bg-primary/15 border border-primary/25 rounded-2xl p-4"
+                  >
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-primary/50 mb-1.5"
+                    >
+                      Campaign Health
+                    </div>
+                    <div
+                      class="font-display text-[clamp(22px,3vw,36px)] text-primary"
+                    >
+                      100%
+                    </div>
+                    <!-- <div class="text-[8px] text-primary/40 font-bold mt-0.5">
+                      We stay hidden
+                    </div> -->
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span
+                    class="w-2 h-2 rounded-full bg-primary flex-shrink-0"
+                    style="animation: pulse 2.5s ease-out infinite"
+                  ></span>
+                  <span
+                    class="text-[10px] font-black uppercase tracking-widest text-brandDark/35"
+                    >All Dedicated To Your Growth</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="sr-r order-1 lg:order-2"
+              style="transition-delay: 0.12s"
+            >
+              <span
+                class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+                >Built For Your Business</span
+              >
+              <h2
+                class="font-display text-[clamp(36px,5vw,76px)] text-brandDark mb-6"
+              >
+                YOU RUN<br />YOUR BUSINESS.<br />WE DO THE REST.
+              </h2>
+              <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-8">
+                Ready to scale your revenue with Google Ads? Our team handles everything end-to-end. Take advantage of our expertise and decades of Google Ads management. You focus on your business — we execute everything else, with full transparency and accountability.
+              </p>
+              <a href="get-started.html" class="btn-luxury inline-flex"
+                >Book a Call
+                <i class="fas fa-arrow-right text-[10px] -rotate-45"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     WHAT MAKES US DIFFERENT — dark 6-card
+═══════════════════════════════════════ -->
+      <section class="sp-md bg-brandDark overflow-hidden relative">
+        <div
+          class="absolute inset-0 pointer-events-none opacity-35"
+          style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.11) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+          "
+        ></div>
+        <div
+          class="absolute -top-40 right-0 rounded-full bg-primary/[.06] blur-[100px] pointer-events-none"
+          style="
+            width: clamp(250px, 40vw, 550px);
+            height: clamp(250px, 40vw, 550px);
+          "
+        ></div>
+
+        <div class="wrap relative z-10">
+          <div class="text-center mb-14 sm:mb-20 sr">
+            <span
+              class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+              >What Makes Us Different</span
+            >
+            <h2 class="font-display text-[clamp(36px,6vw,84px)] text-white">
+              WHY OUR GOOGLE<br /><span class="text-primary"
+                >ADS WORK.</span
+              >
+            </h2>
+            <p class="text-white/35 text-sm sm:text-base max-w-2xl mx-auto mt-6 leading-relaxed"
+            >We work directly with businesses of all kinds to optimise their Google-based SEM and PPC campaigns. Here's what sets us apart.
+            </p>
+          </div>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"
+          >
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-9 group hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div
+                class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-400"
+              >
+                <i class="fas fa-trophy text-primary text-sm"></i>
+              </div>
+              <h3
+                class="font-black text-sm uppercase tracking-[.18em] text-white mb-3"
+              >
+                Proven Results
+              </h3>
+              <p class="text-white/35 text-sm leading-relaxed">
+                We use cutting-edge technology and software platforms to manage
+                and optimise campaigns — designed to save time and consistently
+                deliver better outcomes across hundreds of businesses.
+              </p>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-9 group hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500"
+              style="transition-delay: 0.07s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div
+                class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-400"
+              >
+                <i class="fas fa-graduation-cap text-primary text-sm"></i>
+              </div>
+              <h3
+                class="font-black text-sm uppercase tracking-[.18em] text-white mb-3"
+              >
+                Latest Knowledge
+              </h3>
+              <p class="text-white/35 text-sm leading-relaxed">
+                Our team's expertise and experience is the primary driver of
+                results. We stay ahead of every Google algorithm update, bidding
+                change, and industry shift so your business never falls behind.
+              </p>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-9 group hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500"
+              style="transition-delay: 0.14s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div
+                class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-400"
+              >
+                <i class="fas fa-database text-primary text-sm"></i>
+              </div>
+              <h3
+                class="font-black text-sm uppercase tracking-[.18em] text-white mb-3"
+              >
+                Power in Data
+              </h3>
+              <p class="text-white/35 text-sm leading-relaxed">
+                We firmly believe that to improve, you first must measure. Total
+                transparency and real-time reporting means you always know exactly what's working and why.
+              </p>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-9 group hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500"
+              style="transition-delay: 0.21s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div
+                class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-400"
+              >
+                <i class="fas fa-hands-holding text-primary text-sm"></i>
+              </div>
+              <h3
+                class="font-black text-sm uppercase tracking-[.18em] text-white mb-3"
+              >
+                100% Hands-Off
+              </h3>
+              <p class="text-white/35 text-sm leading-relaxed">
+                You run your business. We handle every detail — audits, setup, copy, landing pages, optimisation, and reporting. Zero stress. Zero internal resources consumed.
+              </p>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-9 group hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500"
+              style="transition-delay: 0.28s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div
+                class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-400"
+              >
+                <i class="fab fa-slack text-primary text-sm"></i>
+              </div>
+              <h3
+                class="font-black text-sm uppercase tracking-[.18em] text-white mb-3"
+              >
+                Open Communication
+              </h3>
+              <p class="text-white/35 text-sm leading-relaxed">
+                We communicate directly via Slack. No emails, no tickets, no
+                waiting. Real-time collaboration — we operate exactly like a
+                dedicated in-house member of your team.
+              </p>
+            </div>
+
+            <div
+              class="sr gcard bg-primary/20 border border-primary/30 rounded-3xl p-7 sm:p-9 group hover:bg-primary/25 transition-all duration-500 relative overflow-hidden"
+              style="transition-delay: 0.35s"
+            >
+              <div
+                class="absolute inset-0 pointer-events-none opacity-40"
+                style="
+                  background-image: radial-gradient(
+                    rgba(71, 142, 206, 0.12) 1px,
+                    transparent 1px
+                  );
+                  background-size: 18px 18px;
+                "
+              ></div>
+              <div
+                class="w-12 h-12 rounded-2xl bg-primary/25 border border-primary/40 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-400 relative z-10"
+              >
+                <i class="fas fa-chart-line text-primary text-sm"></i>
+              </div>
+              <h3
+                class="font-black text-sm uppercase tracking-[.18em] text-primary mb-3 relative z-10"
+              >
+                Growth-Minded Approach
+              </h3>
+              <p class="text-primary/60 text-sm leading-relaxed relative z-10">
+                Our services are custom-tailored to your specific wants and
+                needs — targeted, personalised, and built to maximise every
+                dollar. A dedicated team working behind the scenes every step of
+                the way.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     GENERATE RESULTS — split content (white)
+═══════════════════════════════════════ -->
+      <section class="sp bg-white overflow-hidden">
+        <div class="wrap">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 xl:gap-32 items-center"
+          >
+            <div class="sr-l">
+              <span
+                class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+                >What We Do</span
+              >
+              <h2
+                class="font-display text-[clamp(36px,5vw,76px)] text-brandDark mb-6"
+              >
+                WE GENERATE<br />RESULTS THROUGH<br /><span class="text-primary"
+                  >GOOGLE ADS.</span
+                >
+              </h2>
+              <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-6"
+              >As your dedicated Google Ads team, we work as an extension of your business. You will never have to worry about managing campaigns again — or miss out on the revenue a winning Google Ads strategy can deliver.</p>
+              <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-10"
+              >
+                Our Google Certified pros manage Search, Remarketing, Display,
+                Shopping, and YouTube ads — covering lead generation,
+                e-commerce, and SaaS businesses. Dependable performance,
+                accountability and measurable growth.
+              </p>
+              <a href="get-started.html" class="btn-luxury inline-flex"
+                >Get Started
+                <i class="fas fa-arrow-right text-[10px] -rotate-45"></i
+              ></a>
+            </div>
+
+            <!-- Right: results stats visual -->
+            <div
+              class="sr-r grid grid-cols-2 gap-3 sm:gap-4"
+              style="transition-delay: 0.15s"
+            >
+              <div
+                class="fl2 col-span-2 bg-brandDark rounded-3xl p-6 sm:p-8 flex items-center gap-5"
+              >
+                <div
+                  class="w-14 h-14 rounded-2xl bg-primary/20 border border-primary/30 flex items-center justify-center flex-shrink-0"
+                >
+                  <i class="fas fa-shield-halved text-primary text-xl"></i>
+                </div>
+                <div>
+                  <div class="font-black text-sm text-white mb-1">
+                    Google Certified Partners
+                  </div>
+                  <div class="text-white/35 text-sm leading-relaxed">
+                    Our team holds active Google certifications across Search,
+                    Display, Shopping, and YouTube.
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="bg-brandLight border border-gray-100 rounded-2xl sm:rounded-3xl p-5 sm:p-6 text-center"
+              >
+                <div
+                  class="font-display text-[clamp(30px,4vw,52px)] text-primary mb-1"
+                >
+                  500+
+                </div>
+                <div
+                  class="text-[9px] font-black uppercase tracking-widest text-brandDark/35"
+                >
+                  Clients Served
+                </div>
+              </div>
+
+              <div
+                class="bg-brandLight border border-gray-100 rounded-2xl sm:rounded-3xl p-5 sm:p-6 text-center"
+              >
+                <div
+                  class="font-display text-[clamp(30px,4vw,52px)] text-brandDark mb-1"
+                >
+                  52%
+                </div>
+                <div
+                  class="text-[9px] font-black uppercase tracking-widest text-brandDark/35"
+                >
+                  Avg CPL Drop
+                </div>
+              </div>
+
+              <div
+                class="col-span-2 bg-primary/10 border border-primary/20 rounded-2xl sm:rounded-3xl p-5 sm:p-6 text-center"
+              >
+                <div
+                  class="text-[9px] font-black uppercase tracking-widest text-primary/60 mb-2"
+                >
+                  There's nothing secret about what we do
+                </div>
+                <div class="font-black text-sm text-brandDark">
+                  You'll see every strategy we use to generate massive ROI
+                  through our constant, transparent reporting.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     PROCESS — 6 STEPS (dark)
+═══════════════════════════════════════ -->
+      <section id="process" class="sp-md bg-brandDark relative overflow-hidden">
+        <div
+          class="absolute inset-0 pointer-events-none opacity-30"
+          style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.11) 1px,
+              transparent 1px
+            );
+            background-size: 24px 24px;
+          "
+        ></div>
+
+        <div class="wrap relative z-10">
+          <div class="text-center mb-14 sm:mb-20 sr">
+            <span
+              class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+              >Google Ads Process</span
+            >
+            <h2 class="font-display text-[clamp(36px,6vw,84px)] text-white">
+              WE PLAN. WE OPTIMISE.<br /><span class="text-primary"
+                >WE SCALE.</span
+              >
+            </h2>
+            <p class="text-white/35 text-sm sm:text-base max-w-xl mx-auto mt-6 leading-relaxed"
+            >Everything we do is based on constant improvements. Watch your campaign results grow week over week.
+            </p>
+          </div>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"
+          >
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-8 hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500 flex flex-col gap-5"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0"
+                >
+                  <span class="text-primary text-[10px] font-black">01</span>
+                </div>
+                <span
+                  class="font-display text-[64px] text-white/[.04] leading-none select-none"
+                  >01</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="font-black text-sm uppercase tracking-[.18em] text-white mb-2"
+                >
+                  Google Ads Audits
+                </h3>
+                <p class="text-white/35 text-sm leading-relaxed">
+                  We analyse exactly what's wrong with your current Google Ads and show you precisely where budget is being wasted — and how to fix it.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-8 hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500 flex flex-col gap-5"
+              style="transition-delay: 0.07s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0"
+                >
+                  <span class="text-primary text-[10px] font-black">02</span>
+                </div>
+                <span
+                  class="font-display text-[64px] text-white/[.04] leading-none select-none"
+                  >02</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="font-black text-sm uppercase tracking-[.18em] text-white mb-2"
+                >
+                  Campaign Planning
+                </h3>
+                <p class="text-white/35 text-sm leading-relaxed">
+                  We create the perfect plan and present it to you. A clear strategy built around your goals and designed to increase your revenue.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-8 hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500 flex flex-col gap-5"
+              style="transition-delay: 0.14s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0"
+                >
+                  <span class="text-primary text-[10px] font-black">03</span>
+                </div>
+                <span
+                  class="font-display text-[64px] text-white/[.04] leading-none select-none"
+                  >03</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="font-black text-sm uppercase tracking-[.18em] text-white mb-2"
+                >
+                  Copywriting
+                </h3>
+                <p class="text-white/35 text-sm leading-relaxed">
+                  Once your ads are in front of your customers, it's the copy that converts them. We make sure that what they read leads to a click.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-8 hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500 flex flex-col gap-5"
+              style="transition-delay: 0.21s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0"
+                >
+                  <span class="text-primary text-[10px] font-black">04</span>
+                </div>
+                <span
+                  class="font-display text-[64px] text-white/[.04] leading-none select-none"
+                  >04</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="font-black text-sm uppercase tracking-[.18em] text-white mb-2"
+                >
+                  Landing Pages
+                </h3>
+                <p class="text-white/35 text-sm leading-relaxed">
+                  We've got them to click — now we've got to convert them. We
+                  build the perfect landing page engineered to raise conversions
+                  and reduce bounce rate.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="sr gcard bg-white/[.04] border border-white/[.07] rounded-3xl p-7 sm:p-8 hover:border-primary/35 hover:bg-white/[.06] transition-all duration-500 flex flex-col gap-5"
+              style="transition-delay: 0.28s"
+              onmousemove="glow(event, this)"
+              onmouseleave="glowOff(this)"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0"
+                >
+                  <span class="text-primary text-[10px] font-black">05</span>
+                </div>
+                <span
+                  class="font-display text-[64px] text-white/[.04] leading-none select-none"
+                  >05</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="font-black text-sm uppercase tracking-[.18em] text-white mb-2"
+                >
+                  Optimisation
+                </h3>
+                <p class="text-white/35 text-sm leading-relaxed">
+                  We constantly monitor targeting, conversion rate, keywords,
+                  and more. We use this data to make changes that will
+                  consistently raise ROI, week over week.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="sr gcard bg-primary/20 border border-primary/30 rounded-3xl p-7 sm:p-8 hover:bg-primary/25 transition-all duration-500 flex flex-col gap-5"
+              style="transition-delay: 0.35s"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="w-10 h-10 rounded-xl bg-primary/25 border border-primary/40 flex items-center justify-center flex-shrink-0"
+                >
+                  <span class="text-primary text-[10px] font-black">06</span>
+                </div>
+                <span
+                  class="font-display text-[64px] text-primary/[.1] leading-none select-none"
+                  >06</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="font-black text-sm uppercase tracking-[.18em] text-primary mb-2"
+                >
+                  Reporting
+                </h3>
+                <p class="text-primary/60 text-sm leading-relaxed">
+                  We show you exactly what results your investment is generating — clear, transparent reporting that proves the ROI, month after month.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     IN-HOUSE TEAM + DATA DRIVEN (white)
+═══════════════════════════════════════ -->
+      <section class="sp bg-white overflow-hidden">
+        <div class="wrap">
+          <!-- We Work As Your In-House Team -->
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 xl:gap-32 items-center mb-20 sm:mb-28 lg:mb-36"
+          >
+            <div class="sr-l">
+              <span
+                class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+                >More Than a Service</span
+              >
+              <h2
+                class="font-display text-[clamp(36px,5vw,76px)] text-brandDark mb-6"
+              >
+                WE WORK AS<br />YOUR IN-HOUSE<br /><span class="text-primary"
+                  >TEAM.</span
+                >
+              </h2>
+              <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-6"
+              >We communicate with our clients directly through Slack. No more sending emails and waiting for a response. Real-time collaboration, instant answers, and a team that feels like it's sitting right next to you.
+              </p>
+              <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-10"
+              >Google Ads takes significant time and effort to manage well. Our dedicated service solves that completely — no in-house hires, no training, no overhead. Just results.
+              </p>
+              <a href="get-started.html" class="btn-luxury inline-flex"
+                >Book a Call
+                <i class="fas fa-arrow-right text-[10px] -rotate-45"></i
+              ></a>
+            </div>
+
+            <!-- Slack-style visual card -->
+            <div class="sr-r" style="transition-delay: 0.15s">
+              <div
+                class="gcard bg-brandLight border border-gray-100 rounded-[32px] p-7 sm:p-9 cursor-default"
+                onmousemove="glow(event, this)"
+                onmouseleave="glowOff(this)"
+              >
+                <!-- mock Slack messages -->
+                <div
+                  class="flex items-center gap-3 mb-6 pb-4 border-b border-gray-100"
+                >
+                  <div
+                    class="w-7 h-7 rounded-lg bg-primary/15 flex items-center justify-center flex-shrink-0"
+                  >
+                    <i class="fab fa-slack text-primary text-xs"></i>
+                  </div>
+                  <div>
+                    <div class="text-[10px] font-black text-brandDark">
+                      #funnel-plane-ads
+                    </div>
+                    <div
+                      class="text-[9px] text-brandDark/35 uppercase tracking-wider"
+                    >
+                      Direct channel
+                    </div>
+                  </div>
+                  <div class="ml-auto flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    <span class="text-[9px] text-brandDark/35 font-bold"
+                      >Online</span
+                    >
+                  </div>
+                </div>
+
+                <div class="space-y-4">
+                  <div class="flex gap-3">
+                    <div
+                      class="w-7 h-7 rounded-full bg-primary/15 border border-primary/20 flex items-center justify-center flex-shrink-0 text-[9px] font-black text-primary mt-0.5"
+                    >
+                      FP
+                    </div>
+                    <div class="flex-1">
+                      <div class="text-[9px] font-black text-brandDark mb-1">
+                        Funnel Plane Team
+                        <span class="text-brandDark/30 font-medium"
+                          >9:14 AM</span
+                        >
+                      </div>
+                      <div
+                        class="bg-white rounded-xl rounded-tl-none px-3.5 py-2.5 border border-gray-100 shadow-sm text-xs text-brandDark/70 leading-relaxed"
+                      >
+                        Campaign is live ✅ ROAS sitting at 9.2× after 48h.
+                        Increasing budget on ad group 3 — strong intent signals.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="flex gap-3 flex-row-reverse">
+                    <div
+                      class="w-7 h-7 rounded-full bg-brandDark flex items-center justify-center flex-shrink-0 text-[9px] font-black text-white mt-0.5"
+                    >
+                      YB
+                    </div>
+                    <div class="flex-1">
+                      <div
+                        class="text-[9px] font-black text-brandDark mb-1 text-right"
+                      >
+                        Your Business
+                        <span class="text-brandDark/30 font-medium"
+                          >9:17 AM</span
+                        >
+                      </div>
+                      <div
+                        class="bg-primary text-white rounded-xl rounded-tr-none px-3.5 py-2.5 shadow-sm text-xs leading-relaxed ml-auto max-w-xs"
+                      >Results look amazing! Can we get a performance report by Friday?
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="flex gap-3">
+                    <div
+                      class="w-7 h-7 rounded-full bg-primary/15 border border-primary/20 flex items-center justify-center flex-shrink-0 text-[9px] font-black text-primary mt-0.5"
+                    >
+                      FP
+                    </div>
+                    <div class="flex-1">
+                      <div class="text-[9px] font-black text-brandDark mb-1">
+                        Funnel Plane Team
+                        <span class="text-brandDark/30 font-medium"
+                          >9:18 AM</span
+                        >
+                      </div>
+                      <div
+                        class="bg-white rounded-xl rounded-tl-none px-3.5 py-2.5 border border-gray-100 shadow-sm text-xs text-brandDark/70 leading-relaxed"
+                      >Done 👍 Sending full performance report Thursday EOD — your results, your data, complete breakdown.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data-Driven Decisions -->
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 xl:gap-32 items-center"
+          >
+            <!-- visual: metrics -->
+            <div class="sr-l">
+              <div
+                class="gcard bg-brandDark rounded-[32px] p-7 sm:p-10 cursor-default relative overflow-hidden"
+                onmousemove="glow(event, this)"
+                onmouseleave="glowOff(this)"
+              >
+                <div
+                  class="absolute inset-0 opacity-30 pointer-events-none"
+                  style="
+                    background-image: radial-gradient(
+                      rgba(71, 142, 206, 0.12) 1px,
+                      transparent 1px
+                    );
+                    background-size: 18px 18px;
+                  "
+                ></div>
+                <div class="relative z-10">
+                  <div
+                    class="text-[9px] font-black uppercase tracking-[.35em] text-white/30 mb-5"
+                  >
+                    Campaign Performance · Live
+                  </div>
+                  <!-- metric bars -->
+                  <div class="space-y-4">
+                    <div>
+                      <div class="flex justify-between items-center mb-1.5">
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/50"
+                          >CTR</span
+                        >
+                        <span class="text-[10px] font-black text-primary"
+                          >8.4%</span
+                        >
+                      </div>
+                      <div
+                        class="h-1.5 bg-white/[.07] rounded-full overflow-hidden"
+                      >
+                        <div
+                          class="h-full bg-primary rounded-full"
+                          style="
+                            width: 84%;
+                            transition: width 2s cubic-bezier(0.22, 1, 0.36, 1);
+                          "
+                          data-metric
+                        ></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="flex justify-between items-center mb-1.5">
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/50"
+                          >Conv. Rate</span
+                        >
+                        <span class="text-[10px] font-black text-primary"
+                          >6.7%</span
+                        >
+                      </div>
+                      <div
+                        class="h-1.5 bg-white/[.07] rounded-full overflow-hidden"
+                      >
+                        <div
+                          class="h-full bg-primary rounded-full"
+                          style="
+                            width: 67%;
+                            transition: width 2.2s
+                              cubic-bezier(0.22, 1, 0.36, 1);
+                          "
+                          data-metric
+                        ></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="flex justify-between items-center mb-1.5">
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/50"
+                          >Quality Score</span
+                        >
+                        <span class="text-[10px] font-black text-primary"
+                          >9/10</span
+                        >
+                      </div>
+                      <div
+                        class="h-1.5 bg-white/[.07] rounded-full overflow-hidden"
+                      >
+                        <div
+                          class="h-full bg-primary rounded-full"
+                          style="
+                            width: 90%;
+                            transition: width 2.4s
+                              cubic-bezier(0.22, 1, 0.36, 1);
+                          "
+                          data-metric
+                        ></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="flex justify-between items-center mb-1.5">
+                        <span
+                          class="text-[10px] font-black uppercase tracking-widest text-white/50"
+                          >ROAS</span
+                        >
+                        <span class="text-[10px] font-black text-primary"
+                          >11.3×</span
+                        >
+                      </div>
+                      <div
+                        class="h-1.5 bg-white/[.07] rounded-full overflow-hidden"
+                      >
+                        <div
+                          class="h-full bg-gradient-to-r from-primary to-primary/70 rounded-full"
+                          style="
+                            width: 95%;
+                            transition: width 2.6s
+                              cubic-bezier(0.22, 1, 0.36, 1);
+                          "
+                          data-metric
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="mt-6 flex items-center gap-2 pt-5 border-t border-white/[.08]"
+                  >
+                    <span
+                      class="w-2 h-2 rounded-full bg-emerald-400"
+                      style="animation: pulse 2s ease-out infinite"
+                    ></span>
+                    <span
+                      class="text-[10px] font-black uppercase tracking-widest text-emerald-400/70"
+                      >All metrics above benchmark</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sr-r" style="transition-delay: 0.15s">
+              <span
+                class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+                >Smart Strategies</span
+              >
+              <h2
+                class="font-display text-[clamp(36px,5vw,76px)] text-brandDark mb-6"
+              >
+                DATA-DRIVEN<br /><span class="text-primary">DECISIONS.</span>
+              </h2>
+              <p
+                class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-6"
+              >We firmly believe that in order to improve, you first must measure. This principle applies to every Google Ads campaign we run — nothing is guesswork, everything is verified.
+              </p>
+              <p
+                class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-10"
+              >
+                CTR, Quality Score, conversion rate, ROAS, CPA — every metric is
+                tracked, interpreted, and actioned. Week over week, we make
+                data-backed improvements that compound into exceptional results.
+              </p>
+              <a href="get-started.html" class="btn-luxury inline-flex"
+                >Book a Discovery Call
+                <i class="fas fa-arrow-right text-[10px] -rotate-45"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     PROOF STATS (dark)
+═══════════════════════════════════════ -->
+      <section class="sp-md bg-brandDark relative overflow-hidden">
+        <div
+          class="absolute inset-0 pointer-events-none opacity-25"
+          style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.12) 1px,
+              transparent 1px
+            );
+            background-size: 22px 22px;
+          "
+        ></div>
+        <div class="wrap relative z-10">
+          <div class="text-center mb-14 sm:mb-20 sr">
+            <span
+              class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+              >Huge Results</span
+            >
+            <h2 class="font-display text-[clamp(36px,6vw,84px)] text-white">
+              STRATEGIES PROVEN<br /><span class="text-primary"
+                >ON HUNDREDS OF CLIENTS.</span
+              >
+            </h2>
+          </div>
+          <div
+            class="sr mt-14 sm:mt-20 relative overflow-hidden rounded-[28px] sm:rounded-[40px] border border-white/[.07] bg-white/[.03]"
+            style="min-height: clamp(280px, 35vw, 480px)"
+          >
+            <!-- Canvas for animated particle network -->
+            <canvas
+              id="proof-canvas"
+              class="absolute inset-0 w-full h-full"
+            ></canvas>
+
+            <!-- Overlay: floating stat pills that drift -->
+            <div class="absolute inset-0 pointer-events-none overflow-hidden">
+              <div class="proof-pill absolute" style="top: 12%; left: 8%">
+                <div
+                  class="bg-white/[.06] border border-white/10 backdrop-blur rounded-2xl px-4 py-2.5 flex items-center gap-3 whitespace-nowrap"
+                >
+                  <div
+                    class="w-7 h-7 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0"
+                  >
+                    <i class="fas fa-chart-line text-primary text-xs"></i>
+                  </div>
+                  <div>
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-white/30"
+                    >
+                      Average ROAS
+                    </div>
+                    <div class="font-display text-xl text-primary">8–12×</div>
+                  </div>
+                </div>
+              </div>
+              <div class="proof-pill-2 absolute" style="top: 55%; right: 6%">
+                <div
+                  class="bg-white/[.06] border border-white/10 backdrop-blur rounded-2xl px-4 py-2.5 flex items-center gap-3 whitespace-nowrap"
+                >
+                  <div
+                    class="w-7 h-7 rounded-xl bg-emerald-400/15 flex items-center justify-center flex-shrink-0"
+                  >
+                    <i class="fas fa-users text-emerald-400 text-xs"></i>
+                  </div>
+                  <div>
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-white/30"
+                    >
+                      Client Retention
+                    </div>
+                    <div class="font-display text-xl text-emerald-400">98%</div>
+                  </div>
+                </div>
+              </div>
+              <div class="proof-pill-3 absolute" style="bottom: 14%; left: 18%">
+                <div
+                  class="bg-white/[.06] border border-white/10 backdrop-blur rounded-2xl px-4 py-2.5 flex items-center gap-3 whitespace-nowrap"
+                >
+                  <div
+                    class="w-7 h-7 rounded-xl bg-yellow-400/10 flex items-center justify-center flex-shrink-0"
+                  >
+                    <i
+                      class="fas fa-arrow-trend-down text-yellow-400/70 text-xs"
+                    ></i>
+                  </div>
+                  <div>
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-white/30"
+                    >
+                      CPL Reduction
+                    </div>
+                    <div class="font-display text-xl text-yellow-400/80">
+                      52%
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="proof-pill-4 absolute" style="top: 18%; right: 22%">
+                <div
+                  class="bg-white/[.06] border border-white/10 backdrop-blur rounded-2xl px-4 py-2.5 flex items-center gap-3 whitespace-nowrap"
+                >
+                  <div
+                    class="w-7 h-7 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0"
+                  >
+                    <i class="fas fa-bolt text-primary text-xs"></i>
+                  </div>
+                  <div>
+                    <div
+                      class="text-[8px] font-black uppercase tracking-widest text-white/30"
+                    >
+                      Leads Delivered
+                    </div>
+                    <div class="font-display text-xl text-primary">2.5M+</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Centre pulse element -->
+            <div
+              class="absolute inset-0 flex items-center justify-center pointer-events-none"
+            >
+              <div class="relative flex items-center justify-center">
+                <div
+                  class="proof-pulse-1 absolute w-[clamp(80px,12vw,160px)] h-[clamp(80px,12vw,160px)] rounded-full border border-primary/20"
+                ></div>
+                <div
+                  class="proof-pulse-2 absolute w-[clamp(120px,18vw,240px)] h-[clamp(120px,18vw,240px)] rounded-full border border-primary/10"
+                ></div>
+                <div
+                  class="proof-pulse-3 absolute w-[clamp(160px,24vw,320px)] h-[clamp(160px,24vw,320px)] rounded-full border border-primary/[.06]"
+                ></div>
+                <div
+                  class="w-[clamp(50px,7vw,90px)] h-[clamp(50px,7vw,90px)] rounded-full bg-primary/20 border border-primary/40 flex items-center justify-center relative z-10"
+                >
+                  <i
+                    class="fab fa-google text-primary text-[clamp(18px,3vw,32px)]"
+                  ></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     FAQ (light)
+═══════════════════════════════════════ -->
+      <section class="sp-md bg-brandLight/40 overflow-hidden">
+        <div class="wrap">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
+            <div class="sr lg:sticky lg:top-28 lg:self-start">
+              <span
+                class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4"
+                >Frequently Asked Questions</span
+              >
+              <h2
+                class="font-display text-[clamp(34px,5vw,70px)] text-brandDark mb-7"
+              >
+                GOT<br />QUESTIONS?
+              </h2>
+              <p
+                class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-sm mb-8"
+              >Everything you need to know about our Google Ads management. Browse our full FAQ page for more answers.
+              </p>
+            </div>
+
+            <div class="sr space-y-3" style="transition-delay: 0.1s">
+              <!-- Big box button -->
+              <a
+                href="faq.html"
+                class="group relative flex flex-col items-start justify-between w-full border border-brandDark/12 rounded-3xl p-7 sm:p-9 overflow-hidden transition-all duration-500 hover:border-primary/40 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 bg-white"
+              >
+                <!-- subtle dot grid inside button -->
+                <div
+                  class="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  style="
+                    background-image: radial-gradient(
+                      rgba(71, 142, 206, 0.07) 1px,
+                      transparent 1px
+                    );
+                    background-size: 20px 20px;
+                  "
+                ></div>
+                <!-- glow on hover -->
+                <div
+                  class="absolute -bottom-10 -right-10 w-32 h-32 rounded-full bg-primary/10 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+                ></div>
+
+                <div class="relative z-10 w-full">
+                  <div
+                    class="w-12 h-12 rounded-2xl bg-brandDark group-hover:bg-primary transition-colors duration-400 flex items-center justify-center mb-6"
+                  >
+                    <i class="fas fa-circle-question text-white text-base"></i>
+                  </div>
+                  <div
+                    class="font-black text-base sm:text-lg uppercase tracking-[.12em] text-brandDark mb-2"
+                  >
+                    View Full FAQ
+                  </div>
+                  <p class="text-brandDark/40 text-sm leading-relaxed mb-6">
+                    All your questions about our Google Ads service answered in one place.
+                  </p>
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="text-[10px] font-black uppercase tracking-widest text-primary"
+                      >Browse All Questions</span
+                    >
+                    <i
+                      class="fas fa-arrow-right text-primary text-[10px] -rotate-45 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+     FINAL CTA
+═══════════════════════════════════════ -->
+      <section class="sp bg-white text-center overflow-hidden relative">
+        <div
+          class="absolute inset-0 pointer-events-none"
+          style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.055) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+          "
+        ></div>
+        <div
+          class="absolute inset-0 flex items-center justify-center pointer-events-none"
+        >
+          <div
+            class="rounded-full bg-primary/[.03] blur-[100px]"
+            style="
+              width: clamp(300px, 60vw, 800px);
+              height: clamp(300px, 60vw, 800px);
+            "
+          ></div>
+        </div>
+        <div
+          class="absolute top-8 left-8 w-6 h-6 border-l-2 border-t-2 border-primary/15 hidden sm:block"
+        ></div>
+        <div
+          class="absolute top-8 right-8 w-6 h-6 border-r-2 border-t-2 border-primary/15 hidden sm:block"
+        ></div>
+        <div
+          class="absolute bottom-8 left-8 w-6 h-6 border-l-2 border-b-2 border-primary/15 hidden sm:block"
+        ></div>
+        <div
+          class="absolute bottom-8 right-8 w-6 h-6 border-r-2 border-b-2 border-primary/15 hidden sm:block"
+        ></div>
+
+        <div class="wrap relative z-10">
+          <div class="max-w-4xl mx-auto">
+            <div
+              class="sr flex items-center justify-center gap-3 mb-10 sm:mb-14"
+            >
+              <div class="w-10 h-px bg-primary/30"></div>
+              <span
+                class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60"
+                >Ready to Dominate</span
+              >
+              <div class="w-10 h-px bg-primary/30"></div>
+            </div>
+
+            <h2
+              class="sr font-display shimmer-d text-[clamp(44px,8vw,120px)] mb-8 sm:mb-12"
+              style="transition-delay: 0.1s"
+            >
+              READY TO<br /><span
+                class="text-primary"
+                style="-webkit-text-fill-color: #478ece"
+                >DOMINATE?</span
+              >
+            </h2>
+
+            <p
+              class="sr text-brandDark/40 text-base sm:text-lg font-medium italic max-w-xl mx-auto mb-12 sm:mb-16"
+              style="transition-delay: 0.2s"
+            >
+              Let's build a Google Ads strategy engineered to crush your goals.<br class="hidden sm:block" />No lock-in. 48h
+              onboarding. Your growth. Our engine.
+            </p>
+
+            <div
+              class="sr flex flex-col sm:flex-row gap-4 items-center justify-center"
+              style="transition-delay: 0.3s"
+            >
+              <a
+                href="get-started.html"
+                class="cta-b w-full sm:w-auto inline-flex items-center justify-center gap-4 bg-brandDark text-white px-10 sm:px-14 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:bg-primary hover:shadow-2xl hover:shadow-primary/25 hover:scale-105 transition-all duration-500"
+              >
+                <span class="shine"></span>
+                <span class="relative">Start Your Campaign</span>
+                <i class="fas fa-arrow-right relative -rotate-45"></i>
+              </a>
+              <a
+                href="how-it-works.html"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 border border-brandDark/15 text-brandDark/55 px-10 sm:px-12 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:border-primary hover:text-primary transition-all duration-300"
+              >
+                See How It Works
+              </a>
+            </div>
+
+            <div
+              class="sr mt-12 sm:mt-16 flex flex-wrap items-center justify-center gap-5 sm:gap-10"
+              style="transition-delay: 0.4s"
+            >
+              <div class="flex items-center gap-2">
+                <i class="fab fa-google text-primary/35 text-xs"></i
+                ><span
+                  class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25"
+                  >Google Certified</span
+                >
+              </div>
+              <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-bolt text-primary/35 text-xs"></i
+                ><span
+                  class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25"
+                  >&lt;24h Launch</span
+                >
+              </div>
+              <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-eye-slash text-primary/35 text-xs"></i
+                ><span
+                  class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25"
+                  >100% White-Label</span
+                >
+              </div>
+              <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-lock text-primary/35 text-xs"></i
+                ><span
+                  class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25"
+                  >No Contract</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#0A0D10] pt-16 pb-8 text-white font-sans relative">
+      <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
+        <!-- Top Section -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.5fr_1.5fr] gap-8 mb-12"
+        >
+          <!-- Col 1: Logo & Badges -->
+          <div class="flex flex-col gap-8">
+            <!-- Logo text from image -->
+            <div class="flex flex-col items-start gap-4">
+              <img
+                src="assets/funnel-plane-logo.png"
+                alt="Funnel Plane"
+                class="h-10 sm:h-12"
+              />
+              <p
+                class="text-[9px] font-bold tracking-[0.4em] uppercase text-gray-300 ml-1"
+              >
+                Funnel Plane
+              </p>
+            </div>
+
+            <div class="flex gap-3">
+              <!-- Google Partner -->
+              <div
+                class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]"
+              >
+                <div
+                  class="text-[#3c4043] font-sans font-medium text-[11px] leading-tight flex flex-col items-start w-full"
+                >
+                  <span
+                    class="flex items-center gap-1 font-bold text-[#4285F4] text-[13px]"
+                  >
+                    Google
+                  </span>
+                  <span>Partner</span>
+                </div>
+              </div>
+              <!-- Meta Partner -->
+              <div
+                class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]"
+              >
+                <div
+                  class="text-[#3c4043] font-sans font-medium text-[10px] leading-tight flex flex-col items-start w-full"
+                >
+                  <span
+                    class="flex items-center gap-1 font-bold text-[#0668E1] text-[15px]"
+                  >
+                    <i class="fab fa-meta text-[#0668E1]"></i> Meta
+                  </span>
+                  <span>Business Partner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 2: Navigation -->
+          <div>
+            <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+              Architecture
+            </h4>
+            <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+              <li>
+                <a href="/" class="hover:text-white transition-colors">Home</a>
+              </li>
+              <li>
+                <a
+                  href="how-it-works.html"
+                  class="hover:text-white transition-colors"
+                  >How It Works</a
+                >
+              </li>
+              <li>
+                <a href="blog.html" class="hover:text-white transition-colors"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a href="faq.html" class="hover:text-white transition-colors"
+                  >FAQ</a
+                >
+              </li>
+              <li>
+                <a
+                  href="get-started.html"
+                  class="hover:text-white transition-colors"
+                  >Get Started</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Services -->
+          <div>
+            <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+              Performance
+            </h4>
+            <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+              <li>
+                <a
+                  href="google-ads.html"
+                  class="hover:text-white transition-colors"
+                  >Google Ads</a
+                >
+              </li>
+              <li>
+                <a
+                  href="meta-ads.html"
+                  class="hover:text-white transition-colors"
+                  >Meta Ads</a
+                >
+              </li>
+              <li>
+                <a
+                  href="tiktok-ads.html"
+                  class="hover:text-white transition-colors"
+                  >TikTok Ads</a
+                >
+              </li>
+              <li>
+                <a href="seo.html" class="hover:text-white transition-colors"
+                  >SEO Engine</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Digital Products -->
+          <div>
+            <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+              Infrastructure
+            </h4>
+            <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+              <li>
+                <a
+                  href="web-services.html"
+                  class="hover:text-white transition-colors"
+                  >Website Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="ai-voice.html"
+                  class="hover:text-white transition-colors"
+                  >AI Voice Agents</a
+                >
+              </li>
+              <li>
+                <a
+                  href="ghl-funnels.html"
+                  class="hover:text-white transition-colors"
+                  >GHL Funnels</a
+                >
+              </li>
+              <li>
+                <a
+                  href="crm-automation.html"
+                  class="hover:text-white transition-colors"
+                  >CRM Automation</a
+                >
+              </li>
+              <!-- <li>
+                <a
+                  href="incubator.html"
+                  class="hover:text-white transition-colors"
+                  >Business Incubator</a
+                >
+              </li> -->
+              <li>
+                <a
+                  href="social-media.html"
+                  class="hover:text-white transition-colors"
+                  >Social Media Management</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Col 5: Contacts -->
+          <div>
+            <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+              Global Command
+            </h4>
+            <ul
+              class="space-y-4 text-[13.5px] text-[#f2f2f2] font-medium tracking-wide"
+            >
+              <li>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com"
+                  target="_blank"
+                  class="hover:text-[#478ECE] transition-colors"
+                  >sales@funnelplane.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="tel:+17703631301"
+                  class="hover:text-[#478ECE] transition-colors"
+                  > +1 (770) 363-1301</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 1st Divider -->
+        <div class="h-px w-full bg-[#478ECE]/30 mb-8"></div>
+
+        <!-- Middle Section: Socials -->
+        <div class="flex justify-end gap-5 mb-8 text-2xl text-white">
+          <a
+            href="https://www.instagram.com/funnel.plane/"
+            target="_blank"
+            class="hover:text-[#478ECE] transition-colors"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/company/funnel-plane"
+            target="_blank"
+            class="hover:text-[#478ECE] transition-colors"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a
+            href="https://twitter.com/funnelplane"
+            target="_blank"
+            class="hover:text-[#478ECE] transition-colors"
+            ><i class="fab fa-x-twitter"></i
+          ></a>
+        </div>
+
+        <!-- 2nd Divider -->
+        <div class="h-px w-full bg-[#478ECE]/30 mb-6"></div>
+
+        <!-- Bottom Section -->
+        <div
+          class="flex flex-col md:flex-row justify-between items-center gap-6"
+        >
+          <p class="text-gray-400 text-[12.5px] font-medium tracking-wide">
+            © 2026 Funnel Plane Inc. Engineered for Domination
+          </p>
+          <div
+            class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12.5px] text-gray-400 font-medium tracking-wide"
+          >
+            <a href="/" class="hover:text-white transition">Home</a>
+            <a href="services.html" class="hover:text-white transition"
+              >Services</a
+            >
+            <a href="how-it-works.html" class="hover:text-white transition"
+              >How It Works</a
+            >
+            <a href="blog.html" class="hover:text-white transition">Blog</a>
+            <a href="faq.html" class="hover:text-white transition">FAQ</a>
+            <a href="privacy-policy.html" class="hover:text-white transition"
+              >Privacy Policy</a
+            >
+            <a href="terms.html" class="hover:text-white transition"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        /* ── Scroll reveal ── */
+        const obs = new IntersectionObserver(
+          (entries, o) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("on");
+                o.unobserve(e.target);
+              }
+            });
+          },
+          { threshold: 0.07 },
+        );
+        document
+          .querySelectorAll(".sr,.sr-l,.sr-r")
+          .forEach((el) => obs.observe(el));
+
+        /* ── Metric bars animate on scroll ── */
+        const metObs = new IntersectionObserver(
+          (entries, o) => {
+            entries.forEach((e) => {
+              if (!e.isIntersecting) return;
+              e.target.querySelectorAll("[data-metric]").forEach((bar) => {
+                const w = bar.style.width;
+                bar.style.width = "0%";
+                requestAnimationFrame(() => {
+                  bar.style.width = w;
+                });
+              });
+              o.unobserve(e.target);
+            });
+          },
+          { threshold: 0.4 },
+        );
+        document.querySelectorAll(".gcard").forEach((c) => {
+          if (c.querySelector("[data-metric]")) metObs.observe(c);
+        });
+
+        /* ── Card cursor glow ── */
+        window.glow = function (e, c) {
+          const r = c.getBoundingClientRect();
+          c.style.setProperty(
+            "--mx",
+            (((e.clientX - r.left) / r.width) * 100).toFixed(1) + "%",
+          );
+          c.style.setProperty(
+            "--my",
+            (((e.clientY - r.top) / r.height) * 100).toFixed(1) + "%",
+          );
+        };
+        window.glowOff = function (c) {
+          c.style.setProperty("--mx", "50%");
+          c.style.setProperty("--my", "50%");
+        };
+
+        /* ── FAQ accordion ── */
+        window.faq = function (btn) {
+          const body = btn.nextElementSibling;
+          const icon = btn.querySelector(".faq-icon");
+          const open = body.classList.contains("open");
+          document
+            .querySelectorAll(".faq-body")
+            .forEach((b) => b.classList.remove("open"));
+          document
+            .querySelectorAll(".faq-icon")
+            .forEach((i) => i.classList.remove("open"));
+          if (!open) {
+            body.classList.add("open");
+            icon.classList.add("open");
+          }
+        };
+
+        /* ── Hero dashboard: animate on load ── */
+        (function initHeroDashboard() {
+          // Animate bars after a short delay
+          setTimeout(() => {
+            document.querySelectorAll(".hero-bar").forEach((bar) => {
+              const w = bar.getAttribute("data-w");
+              bar.style.width = w + "%";
+            });
+          }, 600);
+
+          // ROAS counter
+          const roas = document.querySelector(".hero-roas-counter");
+          if (roas) {
+            let start = 0,
+              end = 9.6,
+              dur = 2000,
+              startTime = null;
+            setTimeout(() => {
+              function step(ts) {
+                if (!startTime) startTime = ts;
+                const prog = Math.min((ts - startTime) / dur, 1);
+                const ease = 1 - Math.pow(1 - prog, 3);
+                roas.textContent =
+                  (start + (end - start) * ease).toFixed(1) + "×";
+                if (prog < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+            }, 400);
+          }
+
+          // Animated SVG chart line
+          const chartData = [
+            110, 95, 100, 80, 85, 60, 70, 45, 55, 35, 40, 20, 25, 15, 18, 10,
+          ];
+          const w = 400,
+            h = 120;
+          const pts = chartData.map((y, i) => ({
+            x: (i / (chartData.length - 1)) * w,
+            y,
+          }));
+          const lineD = pts
+            .map(
+              (p, i) =>
+                `${i === 0 ? "M" : "L"}${p.x.toFixed(1)},${p.y.toFixed(1)}`,
+            )
+            .join(" ");
+          const areaD =
+            `M0,${h} ` +
+            pts.map((p) => `L${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ") +
+            ` L${w},${h} Z`;
+
+          const line = document.getElementById("chart-line");
+          const area = document.getElementById("chart-area");
+          const dot = document.getElementById("chart-dot");
+          const ring = document.getElementById("chart-dot-ring");
+          if (!line) return;
+
+          setTimeout(() => {
+            area.setAttribute("d", areaD);
+            const totalLen = (() => {
+              // approximate length by drawing
+              let l = 0;
+              for (let i = 1; i < pts.length; i++) {
+                const dx = pts[i].x - pts[i - 1].x,
+                  dy = pts[i].y - pts[i - 1].y;
+                l += Math.sqrt(dx * dx + dy * dy);
+              }
+              return l;
+            })();
+            line.setAttribute("d", lineD);
+            line.style.strokeDasharray = totalLen;
+            line.style.strokeDashoffset = totalLen;
+            line.style.transition =
+              "stroke-dashoffset 2s cubic-bezier(.22,1,.36,1)";
+            requestAnimationFrame(() => {
+              line.style.strokeDashoffset = "0";
+            });
+
+            // animate dot along path
+            const lastPt = pts[pts.length - 1];
+            dot.setAttribute("cx", lastPt.x);
+            dot.setAttribute("cy", lastPt.y);
+            ring.setAttribute("cx", lastPt.x);
+            ring.setAttribute("cy", lastPt.y);
+          }, 500);
+        })();
+
+        /* ── Proof canvas: particle network ── */
+        (function initProofCanvas() {
+          const canvas = document.getElementById("proof-canvas");
+          if (!canvas) return;
+          const ctx = canvas.getContext("2d");
+          let W,
+            H,
+            nodes = [],
+            raf;
+
+          function resize() {
+            const rect = canvas.parentElement.getBoundingClientRect();
+            W = canvas.width = rect.width;
+            H = canvas.height = rect.height;
+          }
+
+          function createNodes() {
+            nodes = [];
+            const count = Math.max(18, Math.floor(W / 40));
+            for (let i = 0; i < count; i++) {
+              nodes.push({
+                x: Math.random() * W,
+                y: Math.random() * H,
+                vx: (Math.random() - 0.5) * 0.5,
+                vy: (Math.random() - 0.5) * 0.5,
+                r: Math.random() * 2 + 1,
+              });
+            }
+          }
+
+          function draw() {
+            ctx.clearRect(0, 0, W, H);
+            // Draw connections
+            for (let i = 0; i < nodes.length; i++) {
+              for (let j = i + 1; j < nodes.length; j++) {
+                const dx = nodes[i].x - nodes[j].x,
+                  dy = nodes[i].y - nodes[j].y;
+                const dist = Math.sqrt(dx * dx + dy * dy);
+                const maxDist = Math.min(W * 0.22, 180);
+                if (dist < maxDist) {
+                  const alpha = (1 - dist / maxDist) * 0.18;
+                  ctx.beginPath();
+                  ctx.moveTo(nodes[i].x, nodes[i].y);
+                  ctx.lineTo(nodes[j].x, nodes[j].y);
+                  ctx.strokeStyle = `rgba(71,142,206,${alpha})`;
+                  ctx.lineWidth = 1;
+                  ctx.stroke();
+                }
+              }
+            }
+            // Draw nodes
+            nodes.forEach((n) => {
+              ctx.beginPath();
+              ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+              ctx.fillStyle = "rgba(71,142,206,0.4)";
+              ctx.fill();
+            });
+            // Update positions
+            nodes.forEach((n) => {
+              n.x += n.vx;
+              n.y += n.vy;
+              if (n.x < 0 || n.x > W) n.vx *= -1;
+              if (n.y < 0 || n.y > H) n.vy *= -1;
+            });
+            raf = requestAnimationFrame(draw);
+          }
+
+          // Only init when section scrolls into view
+          const section = canvas.closest("section");
+          const canvasObs = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((e) => {
+                if (e.isIntersecting && !raf) {
+                  resize();
+                  createNodes();
+                  draw();
+                } else if (!e.isIntersecting && raf) {
+                  cancelAnimationFrame(raf);
+                  raf = null;
+                }
+              });
+            },
+            { threshold: 0.1 },
+          );
+          canvasObs.observe(section || canvas.parentElement);
+
+          window.addEventListener(
+            "resize",
+            () => {
+              resize();
+              createNodes();
+            },
+            { passive: true },
+          );
+        })();
+      })();
+    </script>
+    <script src="js/consolidated.js"></script>
+  </body>
+</html>

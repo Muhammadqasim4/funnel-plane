@@ -1,0 +1,99 @@
+# =========================================
+# Funnel Plane - robots.txt
+# Fully detailed & SEO-friendly
+# Generated for Funnel Plane website (~18-20 pages)
+# =========================================
+
+User-agent: *
+
+# --------------------------
+# Pages - explicitly allow
+# --------------------------
+
+# Home Page
+Allow: /                 # https://funnelplane.com/ - Home Page
+
+# Meta Ads Page
+Allow: /meta-ads.html    # Meta Ads
+
+# Google Ads Page
+Allow: /google-ads.html  # Google Ads
+
+# AI Voice Page
+Allow: /ai-voice.html    # AI Voice
+
+# Blog Page
+Allow: /blog.html        # Blog
+
+# Services Page
+Allow: /services.html    # Services
+
+# TikTok Ads Page
+Allow: /tiktok-ads.html  # TikTok Ads
+
+# SEO Page
+Allow: /seo.html         # SEO
+
+# Web Services Page
+Allow: /web-services.html   # Web Services
+
+# How It Works Page
+Allow: /how-it-works.html   # How It Works
+
+# GHL Funnels Page
+Allow: /ghl-funnels.html    # GHL Funnels
+
+# Terms Page
+Allow: /terms.html          # Terms
+
+# Privacy Policy Page
+Allow: /privacy-policy.html # Privacy Policy
+
+# Social Media Page
+Allow: /social-media.html   # Social Media
+
+# CRM Automation Page
+Allow: /crm-automation.html # CRM Automation
+
+# FAQ Page
+Allow: /faq.html             # FAQ
+
+# Get Started Page
+Allow: /get-started.html     # Get Started
+
+# --------------------------
+# Assets / CSS / JS / Images
+# --------------------------
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /fonts/
+
+# --------------------------
+# Block sensitive folders
+# --------------------------
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /backup/
+Disallow: /node_modules/
+Disallow: /config/
+
+# --------------------------
+# Dynamic query strings (optional)
+# --------------------------
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+Disallow: /*?*session=
+Disallow: /*?*utm=
+
+# --------------------------
+# Sitemap
+# --------------------------
+Sitemap: https://funnelplane.com/sitemap.xml
+
+# --------------------------
+# Optional Crawl rate (uncomment if needed)
+# Crawl-delay: 1
+# --------------------------

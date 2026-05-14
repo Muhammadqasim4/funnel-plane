@@ -1,0 +1,1684 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Performance Blog | Funnel Plane</title>
+<link rel="icon" type="image/png" href="/assets/funnel-plane-logo.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://funnelplane.com/blog" />
+<meta property="og:title" content="Funnel Plane | Performance Blog" />
+<meta property="og:description" content="Strategies, case studies, and deep-dives to help your business scale faster, spend smarter, and convert better." />
+<meta property="og:image" content="https://funnelplane.com/assets/funnel-plane-logo.png" />
+<meta property="og:site_name" content="Funnel Plane" />
+<meta name="description" content="Expert insights on digital marketing, business growth, paid ads, SEO, and AI automation from the Funnel Plane team." />
+<meta name="keywords" content="digital marketing blog, business growth tips, paid ads insights, SEO strategies, AI automation blog">
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Funnel Plane" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#478ECE",
+            brandDark: "#0F172A",
+            brandBlue: "#2B6DAE",
+            brandLight: "#F8FBFF",
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=DM+Sans:wght@400;500;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      font-family: "Inter", sans-serif;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    /* ── TEXT SELECTION — light blue ── */
+    ::selection {
+      background: rgba(71, 142, 206, 0.2);
+      color: #0F172A;
+    }
+
+    ::-moz-selection {
+      background: rgba(71, 142, 206, 0.2);
+      color: #0F172A;
+    }
+
+    .font-display {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.02em;
+      line-height: 0.88;
+    }
+
+    /* ── KEYFRAMES ── */
+    @keyframes lineH {
+      from {
+        transform: scaleX(0);
+      }
+
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: 200% center;
+      }
+
+      100% {
+        background-position: -200% center;
+      }
+    }
+
+    @keyframes floatY {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @keyframes ticker {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes cardIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .sr {
+      opacity: 0;
+      transform: translateY(44px);
+      transition: opacity .9s cubic-bezier(.22, 1, .36, 1), transform .9s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .sr-l {
+      opacity: 0;
+      transform: translateX(-44px);
+      transition: opacity .9s cubic-bezier(.22, 1, .36, 1), transform .9s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .sr-r {
+      opacity: 0;
+      transform: translateX(44px);
+      transition: opacity .9s cubic-bezier(.22, 1, .36, 1), transform .9s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .sr.on,
+    .sr-l.on,
+    .sr-r.on {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── SHIMMER TEXT ── */
+    .shimmer-h-w {
+      background: linear-gradient(115deg, #fff 15%, #478ece 35%, #fff 50%, #8bc3e8 70%, #fff 85%);
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+
+    .shimmer-h {
+      background: linear-gradient(115deg, #0f172a 15%, #478ece 35%, #0f172a 50%, #478ece 70%, #0f172a 85%);
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+
+    /* ── LAYOUT ── */
+    .sp {
+      padding-top: clamp(64px, 9vw, 160px);
+      padding-bottom: clamp(64px, 9vw, 160px);
+    }
+
+    .sp-md {
+      padding-top: clamp(48px, 7vw, 120px);
+      padding-bottom: clamp(48px, 7vw, 120px);
+    }
+
+    .wrap {
+      max-width: 1600px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: clamp(20px, 5vw, 80px);
+      padding-right: clamp(20px, 5vw, 80px);
+    }
+
+    @media(min-width:2560px) {
+      .wrap {
+        max-width: 2200px;
+      }
+    }
+
+    /* ── CTA SHINE ── */
+    .cta-btn {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-btn .shine {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, .15) 50%, transparent 70%);
+      transform: translateX(-110%);
+      transition: transform .65s ease;
+    }
+
+    .cta-btn:hover .shine {
+      transform: translateX(110%);
+    }
+
+    /* ── SERVICE CARD (glow) ── */
+    .svc-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      transition: transform .5s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .svc-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(71, 142, 206, .14), transparent 55%);
+      opacity: 0;
+      transition: opacity .4s;
+      pointer-events: none;
+    }
+
+    .svc-card:hover::before {
+      opacity: 1;
+    }
+
+    .svc-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* ── BLOG CARD ── */
+    .blog-card {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      transition: transform .45s cubic-bezier(.22, 1, .36, 1), box-shadow .45s;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 28px 70px rgba(71, 142, 206, .18);
+    }
+
+    .blog-card:hover .card-overlay {
+      opacity: 1;
+    }
+
+    .blog-card:hover .card-arrow {
+      background: #478ECE;
+      color: #fff;
+      transform: translate(2px, -2px);
+    }
+
+    .card-thumb {
+      position: relative;
+      height: clamp(160px, 18vw, 220px);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    @media(min-width:2560px) {
+      .card-thumb {
+        height: 280px;
+      }
+    }
+
+    .card-thumb-bg {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card-thumb-bg i {
+      font-size: clamp(52px, 6vw, 72px);
+      color: rgba(255, 255, 255, .14);
+    }
+
+    .card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(71, 142, 206, .45), transparent);
+      opacity: 0;
+      transition: opacity .4s;
+    }
+
+    .card-read {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(255, 255, 255, .18);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, .2);
+      border-radius: 50px;
+      padding: 4px 11px;
+      font-size: 9px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: .08em;
+    }
+
+    .card-body {
+      padding: clamp(18px, 2vw, 26px);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+    }
+
+    .card-cat {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: 50px;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: clamp(18px, 1.8vw, 24px);
+      line-height: 1.05;
+      color: #0F172A;
+      margin-bottom: 10px;
+      flex: 1;
+      letter-spacing: -.01em;
+    }
+
+    @media(min-width:2560px) {
+      .card-title {
+        font-size: 30px;
+      }
+    }
+
+    .card-desc {
+      font-size: 13px;
+      font-weight: 400;
+      color: rgba(15, 23, 42, .45);
+      line-height: 1.65;
+      margin-bottom: 18px;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 10px;
+      font-weight: 700;
+      color: rgba(100, 116, 139, .5);
+      margin-top: auto;
+      letter-spacing: .04em;
+    }
+
+    .card-meta i {
+      margin-right: 3px;
+    }
+
+    .card-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(71, 142, 206, .1);
+      color: #478ECE;
+      font-size: 10px;
+      margin-left: auto;
+      flex-shrink: 0;
+      transition: background .2s, transform .25s, color .2s;
+    }
+
+    /* Category pills */
+    .cat-google {
+      background: rgba(66, 133, 244, .1);
+      color: #4285F4;
+    }
+
+    .cat-meta {
+      background: rgba(6, 104, 225, .1);
+      color: #0668E1;
+    }
+
+    .cat-seo {
+      background: rgba(71, 142, 206, .12);
+      color: #478ECE;
+    }
+
+    .cat-social {
+      background: rgba(233, 64, 87, .1);
+      color: #E94057;
+    }
+
+    .cat-funnel {
+      background: rgba(251, 188, 5, .1);
+      color: #C8960C;
+    }
+
+    .cat-crm {
+      background: rgba(52, 168, 83, .1);
+      color: #34A853;
+    }
+
+    .cat-web {
+      background: rgba(124, 77, 255, .1);
+      color: #7C4DFF;
+    }
+
+    .cat-ai {
+      background: rgba(255, 109, 0, .1);
+      color: #FF6D00;
+    }
+
+    .cat-strategy {
+      background: rgba(0, 150, 136, .1);
+      color: #009688;
+    }
+
+    /* no results */
+    #noResults {
+      display: none;
+      text-align: center;
+      padding: 80px 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: rgba(100, 116, 139, .4);
+      font-family: "Barlow Condensed", sans-serif;
+      font-style: italic;
+      font-size: 28px;
+    }
+
+    /* ── FILTER BAR ── */
+    .filter-wrap {
+      position: sticky;
+      top: 72px;
+      z-index: 50;
+      background: rgba(255, 255, 255, .97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(71, 142, 206, .1);
+    }
+
+    .filter-scroll {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0 clamp(20px, 5vw, 80px);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .filter-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media(min-width:2560px) {
+      .filter-wrap .filter-scroll {
+        max-width: 2200px;
+      }
+    }
+
+    .f-btn {
+      flex-shrink: 0;
+      padding: 7px 16px;
+      border-radius: 50px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      border: 1.5px solid transparent;
+      background: transparent;
+      color: rgba(100, 116, 139, .7);
+      cursor: pointer;
+      transition: all .2s;
+      white-space: nowrap;
+      font-family: "DM Sans", sans-serif;
+    }
+
+    .f-btn:hover {
+      background: rgba(71, 142, 206, .1);
+      color: #478ECE;
+      border-color: #478ECE;
+    }
+
+    .f-btn.active {
+      background: #478ECE;
+      color: #fff;
+      border-color: #478ECE;
+    }
+
+    /* ── MODAL ── */
+    #blog-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .4s;
+    }
+
+    #blog-modal.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    #modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 23, 42, .8);
+      backdrop-filter: blur(8px);
+    }
+
+    #modal-box {
+      position: relative;
+      z-index: 1;
+      background: #fff;
+      border-radius: 28px;
+      width: 100%;
+      max-width: 800px;
+      max-height: 92vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transform: scale(.94) translateY(20px);
+      opacity: 0;
+      transition: transform .45s cubic-bezier(.22, 1, .36, 1), opacity .45s;
+    }
+
+    #blog-modal.open #modal-box {
+      transform: scale(1) translateY(0);
+      opacity: 1;
+    }
+
+    @media(min-width:2560px) {
+      #modal-box {
+        max-width: 1100px;
+      }
+    }
+
+    #modal-scroll {
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    #modal-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    #modal-scroll::-webkit-scrollbar-thumb {
+      background: rgba(71, 142, 206, .3);
+      border-radius: 99px;
+    }
+
+    #modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 10;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(15, 23, 42, .08);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .2s, transform .3s;
+    }
+
+    #modal-close:hover {
+      background: rgba(15, 23, 42, .15);
+      transform: rotate(90deg);
+    }
+
+    .modal-thumb {
+      position: relative;
+      width: 100%;
+      height: clamp(220px, 28vw, 340px);
+      flex-shrink: 0;
+    }
+
+    @media(min-width:2560px) {
+      .modal-thumb {
+        height: 420px;
+      }
+    }
+
+    .modal-thumb-bg {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-thumb-bg i {
+      font-size: clamp(80px, 10vw, 120px);
+      color: rgba(255, 255, 255, .1);
+    }
+
+    .modal-thumb-meta {
+      position: absolute;
+      bottom: 20px;
+      left: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #modal-cat-pill {
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, .18);
+      color: #fff;
+      backdrop-filter: blur(6px);
+      font-family: "DM Sans", sans-serif;
+    }
+
+    #modal-read {
+      font-size: 10px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, .55);
+      font-family: "DM Sans", sans-serif;
+    }
+
+    .modal-content {
+      padding: clamp(24px, 3vw, 40px);
+    }
+
+    #modal-title {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: clamp(26px, 3.5vw, 42px);
+      letter-spacing: -.02em;
+      line-height: .95;
+      color: #0F172A;
+      margin-bottom: 20px;
+    }
+
+    #modal-body {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.8;
+      color: rgba(100, 116, 139, .9);
+    }
+
+    @media(min-width:2560px) {
+      #modal-body {
+        font-size: 16px;
+      }
+    }
+
+    #modal-body h4 {
+      font-family: "Barlow Condensed", sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: 20px;
+      color: #0F172A;
+      margin: 24px 0 8px;
+      letter-spacing: -.01em;
+    }
+
+    #modal-body ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+
+    #modal-body li {
+      margin-bottom: 6px;
+    }
+
+    #modal-body strong {
+      color: #0F172A;
+      font-weight: 800;
+    }
+
+    #modal-body p {
+      margin-bottom: 12px;
+    }
+
+    .modal-cta {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(71, 142, 206, .1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .modal-cta p {
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(100, 116, 139, .7);
+    }
+
+    .modal-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 26px;
+      background: #478ECE;
+      color: #fff;
+      border-radius: 50px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      transition: background .25s;
+    }
+
+    .modal-cta-btn:hover {
+      background: #0F172A;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    /* ── SCROLLBAR ── */
+    ::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #478ECE;
+      border-radius: 99px;
+    }
+
+    @media(max-width:480px) {
+      .cta-btns-row {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="css/consolidated.css" />
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '909558625234617');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" src="https://www.facebook.com/tr?id=909558625234617&ev=PageView
+&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+
+<body class="bg-white text-brandDark selection:bg-primary/20 selection:text-primary">
+
+  <!-- ══════════════════════════════════════════════════
+  NAVBAR — matches crm-automation.html exactly
+══════════════════════════════════════════════════════ -->
+  <header id="navbar"
+    class="fixed top-0 left-0 w-full z-[100] py-3 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+    <div class="max-w-[1600px] mx-auto px-6 lg:px-14"
+      style="display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px">
+
+      <!-- Logo -->
+      <a href="/" style="display:flex;align-items:center">
+        <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-11 lg:h-12" />
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden xl:flex items-center gap-8" style="justify-self:center">
+        <a href="/" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px">
+          <i class="fas fa-house" style="color:#478ece;font-size:13px"></i> Home
+        </a>
+        <div class="group relative" style="padding:6px 0">
+          <a href="services.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px">
+            <i class="fas fa-layer-group" style="color:#478ece;font-size:13px"></i>
+            Services <i class="fas fa-chevron-down" style="font-size:9px;margin-left:-2px"></i>
+          </a>
+          <div class="absolute top-full w-[620px] dropdown-wrap pt-3" style="left:50%">
+            <div class="dropdown-panel">
+              <div class="grid grid-cols-2 gap-6">
+                <div>
+                  <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Performance</p>
+                  <a href="google-ads.html"><span class="icon-wrap"><i class="fab fa-google"></i></span>Google Ads</a>
+                  <a href="meta-ads.html"><span class="icon-wrap"><i class="fab fa-facebook-f"></i></span>Meta Ads</a>
+                  <a href="tiktok-ads.html"><span class="icon-wrap"><i class="fab fa-tiktok"></i></span>TikTok Ads</a>
+                  <a href="seo.html"><span class="icon-wrap"><i class="fas fa-arrow-trend-up"></i></span>SEO</a>
+                  <p class="mt-3 px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Strategic</p>
+                  <!-- <a href="incubator.html"><span class="icon-wrap"><i class="fas fa-rocket"></i></span>Business
+                    Incubator</a> -->
+                  <a href="social-media.html"><span class="icon-wrap"><i class="fas fa-hashtag"></i></span>Social Media
+                    MGMT</a>
+                </div>
+                <div>
+                  <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Infrastructure</p>
+                  <a href="web-services.html"><span class="icon-wrap"><i class="fas fa-pen-nib"></i></span>Website
+                    Services</a>
+                  <a href="ai-voice.html"><span class="icon-wrap"><i class="fas fa-microphone"></i></span>AI Voice
+                    Agents</a>
+                  <a href="ghl-funnels.html"><span class="icon-wrap"><i class="fas fa-filter"></i></span>GHL Funnels</a>
+                  <a href="crm-automation.html"><span class="icon-wrap"><i class="fas fa-robot"></i></span>CRM
+                    Automation</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="how-it-works.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px">
+          <i class="fas fa-circle-nodes" style="color:#478ece;font-size:13px"></i> How It Works
+        </a>
+        <a href="faq.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px">
+          <i class="fas fa-circle-question" style="color:#478ece;font-size:13px"></i> FAQ
+        </a>
+        <a href="blog.html" class="nav-link"
+          style="font-size:15px;display:flex;align-items:center;gap:8px;color:#478ece">
+          <i class="fas fa-rss" style="color:#478ece;font-size:13px"></i> Blog
+        </a>
+      </nav>
+
+      <!-- CTA + Burger -->
+      <div style="display:flex;align-items:center;gap:12px;justify-self:end">
+        <a href="get-started.html" class="hidden xl:inline-flex nav-cta-btn">
+          Launch <i class="fas fa-rocket" style="font-size:10px;transform:rotate(-45deg)"></i>
+        </a>
+        <button id="menu-btn" class="xl:hidden" aria-label="Open menu" aria-expanded="false"
+          style="width:38px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:9px;border:1.5px solid rgba(15,23,42,.1);background:rgba(255,255,255,.6);cursor:pointer">
+          <i class="fas fa-bars-staggered" id="menu-icon" style="font-size:16px;color:#0f172a"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop -->
+  <div id="mobile-backdrop" aria-hidden="true"></div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="xl:hidden" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Navigation menu">
+    <div class="flex items-center justify-between px-6 py-5 border-b border-gray-100 flex-shrink-0">
+      <a href="/"><img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-9" /></a>
+      <button id="mobile-close" aria-label="Close menu"
+        class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-200 text-brandDark hover:bg-gray-50 transition-all duration-200">
+        <i class="fas fa-xmark text-base"></i>
+      </button>
+    </div>
+    <nav class="flex-1 px-4 py-4 overflow-y-auto">
+      <a href="/" class="mobile-link mobile-nav-link rounded-xl mb-1"><i
+          class="fas fa-house text-[#478ECE] text-sm w-5 mr-3"></i> Home</a>
+      <div class="mobile-nav-link mb-1">
+        <button id="mobile-services-toggle" class="mobile-link w-full rounded-xl flex items-center justify-between"
+          aria-expanded="false">
+          <span class="flex items-center"><i class="fas fa-layer-group text-[#478ECE] text-sm w-5 mr-3"></i>
+            Services</span>
+          <i class="fas fa-chevron-down text-xs text-gray-400 chevron-icon"></i>
+        </button>
+        <div id="mobile-services-list" class="pl-8 pr-2">
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Performance</p>
+          <a href="google-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-google text-[#478ECE] text-xs w-4 mr-2"></i> Google Ads</a>
+          <a href="meta-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-facebook-f text-[#478ECE] text-xs w-4 mr-2"></i> Meta Ads</a>
+          <a href="seo.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-arrow-trend-up text-[#478ECE] text-xs w-4 mr-2"></i> SEO Engine</a>
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Infrastructure</p>
+          <a href="web-services.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-pen-nib text-[#478ECE] text-xs w-4 mr-2"></i> Website Services</a>
+          <a href="ai-voice.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-microphone text-[#478ECE] text-xs w-4 mr-2"></i> AI Voice Agents</a>
+          <a href="ghl-funnels.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-filter text-[#478ECE] text-xs w-4 mr-2"></i> GHL Funnels</a>
+          <a href="crm-automation.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-robot text-[#478ECE] text-xs w-4 mr-2"></i> CRM Automation</a>
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Strategic</p>
+          <!-- <a href="incubator.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-rocket text-[#478ECE] text-xs w-4 mr-2"></i> Business Incubator</a> -->
+          <a href="social-media.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-hashtag text-[#478ECE] text-xs w-4 mr-2"></i> Social Media MGMT</a>
+          <div class="h-3"></div>
+        </div>
+      </div>
+      <a href="how-it-works.html" class="mobile-link mobile-nav-link rounded-xl mb-1"><i
+          class="fas fa-circle-nodes text-[#478ECE] text-sm w-5 mr-3"></i> How It Works</a>
+      <a href="faq.html" class="mobile-link mobile-nav-link rounded-xl mb-1"><i
+          class="fas fa-circle-question text-[#478ECE] text-sm w-5 mr-3"></i> FAQ</a>
+      <a href="blog.html" class="mobile-link mobile-nav-link rounded-xl mb-1" style="color:#478ece"><i
+          class="fas fa-rss text-[#478ECE] text-sm w-5 mr-3"></i> Blog</a>
+    </nav>
+    <div class="px-4 pb-8 pt-4 border-t border-gray-100 flex-shrink-0 mobile-nav-link">
+      <a href="get-started.html"
+        class="flex items-center justify-center gap-3 w-full py-4 rounded-2xl font-bold text-[11px] tracking-[.25em] uppercase text-white"
+        style="background:linear-gradient(135deg,#478ece 0%,#2b6dae 100%);box-shadow:0 12px 32px rgba(71,142,206,.35)">
+        Launch <i class="fas fa-rocket text-xs -rotate-45"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+  MAIN CONTENT
+══════════════════════════════════════ -->
+  <main class="pt-[72px] sm:pt-[80px]">
+
+    <!-- ══ 1. HERO — dark bg ══ -->
+    <section class="relative bg-brandDark overflow-hidden sp">
+      <!-- Dot grid -->
+      <div class="absolute inset-0 pointer-events-none"
+        style="background-image:radial-gradient(rgba(71,142,206,.12) 1px,transparent 1px);background-size:28px 28px;opacity:.45">
+      </div>
+      <!-- Glow blobs -->
+      <div
+        class="absolute -top-40 -right-20 w-[clamp(280px,44vw,640px)] h-[clamp(280px,44vw,640px)] rounded-full bg-primary/[.06] blur-[110px] pointer-events-none">
+      </div>
+      <div
+        class="absolute bottom-0 -left-16 w-[clamp(200px,30vw,440px)] h-[clamp(200px,30vw,440px)] rounded-full bg-primary/[.04] blur-[80px] pointer-events-none">
+      </div>
+      <!-- Top line -->
+      <div
+        class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent origin-left"
+        style="animation:lineH .9s ease .3s both"></div>
+
+      <div class="wrap relative z-10 text-center">
+
+
+        <h1 class="sr font-display shimmer-h-w text-[clamp(60px,10vw,150px)] mb-8" style="transition-delay:.1s">
+          INSIGHTS THAT<br><span class="text-primary" style="-webkit-text-fill-color:#478ece">DRIVE REVENUE.</span>
+        </h1>
+
+        <p class="sr text-white/40 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mb-12"
+          style="transition-delay:.18s">
+          Strategies, case studies, and deep-dives to help you scale faster, spend smarter, and convert better — from
+          practitioners who actually run the accounts.
+        </p>
+
+        <!-- Stats row -->
+        <div class="sr flex justify-center flex-wrap gap-8 sm:gap-16 mb-14" style="transition-delay:.26s">
+          <div class="text-center">
+            <div class="font-display text-[clamp(32px,5vw,60px)] text-white shimmer-h-w"
+              style="-webkit-text-fill-color:#fff">15<span class="text-primary"
+                style="-webkit-text-fill-color:#478ece">+</span></div>
+            <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/30 mt-1">Articles</div>
+          </div>
+          <div class="w-px bg-white/8 self-stretch hidden sm:block"></div>
+          <div class="text-center">
+            <div class="font-display text-[clamp(32px,5vw,60px)] text-white">8<span class="text-primary"
+                style="-webkit-text-fill-color:#478ece">+</span></div>
+            <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/30 mt-1">Topics</div>
+          </div>
+          <div class="w-px bg-white/8 self-stretch hidden sm:block"></div>
+          <div class="text-center">
+            <div class="font-display text-[clamp(32px,5vw,60px)] text-white"
+              style="color:#478ece;-webkit-text-fill-color:#478ece">2026</div>
+            <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/30 mt-1">Up to Date</div>
+          </div>
+        </div>
+
+        <!-- CTA buttons -->
+        <div class="sr flex flex-col sm:flex-row gap-4 items-center justify-center" style="transition-delay:.32s">
+          <a href="#blog-grid"
+            class="cta-btn inline-flex items-center justify-center gap-3 bg-primary text-white px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:bg-brandBlue hover:shadow-xl hover:shadow-primary/30 hover:scale-105 transition-all duration-400">
+            <span class="shine"></span>
+            <span class="relative">Read Articles</span>
+            <i class="fas fa-arrow-down relative text-[9px]"></i>
+          </a>
+          <a href="get-started.html"
+            class="inline-flex items-center justify-center gap-3 border border-white/15 text-white/60 px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:border-white/35 hover:text-white transition-all duration-300">
+            Work With Us
+          </a>
+        </div>
+      </div>
+      <div
+        class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-white/[.02] to-transparent pointer-events-none">
+      </div>
+    </section>
+
+    <!-- ══ 3. FILTER BAR ══ -->
+    <div class="filter-wrap">
+      <div class="filter-scroll">
+        <button class="f-btn active" data-filter="all">All Posts</button>
+        <button class="f-btn" data-filter="google">Google Ads</button>
+        <button class="f-btn" data-filter="meta">Meta Ads</button>
+        <button class="f-btn" data-filter="seo">SEO</button>
+        <button class="f-btn" data-filter="funnel">GHL Funnels</button>
+        <button class="f-btn" data-filter="crm">CRM</button>
+        <button class="f-btn" data-filter="social">Social Media</button>
+        <button class="f-btn" data-filter="web">Web Services</button>
+        <button class="f-btn" data-filter="ai">AI & Automation</button>
+        <button class="f-btn" data-filter="strategy">Strategy</button>
+      </div>
+    </div>
+
+    <!-- ══ 4. BLOG GRID ══ -->
+    <section id="blog-grid" class="sp bg-white relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none"
+        style="background-image:radial-gradient(rgba(71,142,206,.04) 1px,transparent 1px);background-size:26px 26px;">
+      </div>
+      <div class="wrap relative z-10">
+
+        <!-- Section head -->
+        <div class="flex items-baseline justify-between gap-4 flex-wrap mb-12 sm:mb-16 sr">
+          <div>
+            <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-3">Latest From the
+              Team</span>
+            <h2 class="font-display text-[clamp(38px,6vw,88px)] text-brandDark">THE <span
+                class="text-primary">ARTICLES.</span></h2>
+          </div>
+          <p class="text-[13px] font-bold text-brandDark/30 tracking-wide" id="cardCount">Showing <span
+              class="text-primary">15</span> articles</p>
+        </div>
+
+        <p id="noResults">No articles found. Try a different filter.</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 2xl:gap-6" id="blogGrid">
+
+          <!-- CARD 1 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="google" data-id="1"
+            onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(66,133,244,.4),rgba(15,23,42,.85))"><i
+                  class="fab fa-google"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>6 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-google"><i class="fab fa-google" style="font-size:8px"></i> Google Ads</span>
+              <h3 class="card-title">Maximizing ROAS in Competitive Markets</h3>
+              <p class="card-desc">The exact bidding strategies we use to outperform legacy agencies in highly saturated
+                niches — with real account data.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>6 min</span>
+                <span><i class="fas fa-calendar"></i>Feb 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="meta" data-id="2"
+            style="transition-delay:.06s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(6,104,225,.4),rgba(15,23,42,.85))"><i
+                  class="fab fa-facebook"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>6 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-meta"><i class="fab fa-facebook-f" style="font-size:8px"></i> Meta Ads</span>
+              <h3 class="card-title">The Meta Advantage Stack: Broad vs. Interest Targeting in 2026</h3>
+              <p class="card-desc">How broad targeting is outperforming interest audiences — and when to use each for
+                maximum efficiency.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>6 min</span>
+                <span><i class="fas fa-calendar"></i>Feb 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="seo" data-id="3"
+            style="transition-delay:.12s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(71,142,206,.4),rgba(15,23,42,.85))"><i
+                  class="fas fa-arrow-trend-up"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>10 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-seo"><i class="fas fa-arrow-trend-up" style="font-size:8px"></i> SEO</span>
+              <h3 class="card-title">Technical SEO Wins That Moved the Needle in 90 Days</h3>
+              <p class="card-desc">Core web vitals, schema markup, and crawl optimisation that drove 280% traffic growth
+                for real clients.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>10 min</span>
+                <span><i class="fas fa-calendar"></i>Jan 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="funnel" data-id="4"
+            style="transition-delay:.04s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(251,188,5,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-filter"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>9 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-funnel"><i class="fas fa-filter" style="font-size:8px"></i> GHL Funnels</span>
+              <h3 class="card-title">5 GHL Funnel Structures That Consistently Close High-Ticket Clients</h3>
+              <p class="card-desc">VSL, appointment, and webinar funnel blueprints with real conversion benchmarks from
+                live accounts.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>9 min</span>
+                <span><i class="fas fa-calendar"></i>Dec 2025</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 5 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="crm" data-id="5"
+            style="transition-delay:.1s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(52,168,83,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-robot"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>7 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-crm"><i class="fas fa-robot" style="font-size:8px"></i> CRM Automation</span>
+              <h3 class="card-title">Building a Sales Pipeline That Never Leaks Leads</h3>
+              <p class="card-desc">How to configure GHL pipelines so every lead is followed up automatically within 60
+                seconds — zero manual effort.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>7 min</span>
+                <span><i class="fas fa-calendar"></i>Nov 2025</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 6 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="social" data-id="6"
+            style="transition-delay:.16s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(233,64,87,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-hashtag"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>5 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-social"><i class="fas fa-hashtag" style="font-size:8px"></i> Social Media</span>
+              <h3 class="card-title">How We 12× Engagement for a Local Brand on LinkedIn</h3>
+              <p class="card-desc">Content calendar, post format breakdowns, and the scheduling strategy behind the
+                extraordinary results.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>5 min</span>
+                <span><i class="fas fa-calendar"></i>Jan 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 7 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="web" data-id="7"
+            style="transition-delay:.06s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(124,77,255,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-pen-nib"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>8 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-web"><i class="fas fa-pen-nib" style="font-size:8px"></i> Website
+                Services</span>
+              <h3 class="card-title">What Makes a Landing Page Convert at 60%+</h3>
+              <p class="card-desc">Above-the-fold structure, social proof placement, and CTA design lessons from over
+                200 builds.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>8 min</span>
+                <span><i class="fas fa-calendar"></i>Dec 2025</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 8 -->
+          <div class="blog-card sr svc-card bg-brandDark border border-primary/15" data-cat="ai" data-id="8"
+            style="transition-delay:.12s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(255,109,0,.35),rgba(15,23,42,.9))"><i
+                  class="fas fa-microchip"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>11 min</div>
+            </div>
+            <div class="card-body" style="background:#0F172A">
+              <span class="card-cat cat-ai"><i class="fas fa-microchip" style="font-size:8px"></i> AI &
+                Automation</span>
+              <h3 class="card-title" style="color:#fff">AI Voice Agents: How We Replaced Outbound SDRs at 10× the Speed
+              </h3>
+              <p class="card-desc" style="color:rgba(255,255,255,.35)">The architecture behind our AI voice agent stack
+                and the ROI numbers from live deployments in 2026.</p>
+              <div class="card-meta" style="color:rgba(255,255,255,.2)">
+                <span><i class="fas fa-clock"></i>11 min</span>
+                <span><i class="fas fa-calendar"></i>Feb 2026</span>
+                <div class="card-arrow" style="background:rgba(71,142,206,.15)"><i class="fas fa-arrow-up-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 9 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="strategy" data-id="9"
+            style="transition-delay:.18s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(0,150,136,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-chess"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>13 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-strategy"><i class="fas fa-chess" style="font-size:8px"></i> Strategy</span>
+              <h3 class="card-title">The Full-Stack Growth Model: How Business Scale Past $1M</h3>
+              <p class="card-desc">The exact service stack and client acquisition model used by the fastest-growing
+                agencies we work with.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>13 min</span>
+                <span><i class="fas fa-calendar"></i>Jan 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 10 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="google" data-id="10"
+            style="transition-delay:.04s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(66,133,244,.35),rgba(15,23,42,.85))"><i
+                  class="fab fa-google"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>7 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-google"><i class="fab fa-google" style="font-size:8px"></i> Google Ads</span>
+              <h3 class="card-title">Performance Max vs. Search: When to Use Which in 2026</h3>
+              <p class="card-desc">A practical breakdown of campaign type selection based on budget, intent, and
+                industry vertical.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>7 min</span>
+                <span><i class="fas fa-calendar"></i>Feb 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 11 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="seo" data-id="11"
+            style="transition-delay:.1s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(71,142,206,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-map-location-dot"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>9 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-seo"><i class="fas fa-map-location-dot" style="font-size:8px"></i> SEO</span>
+              <h3 class="card-title">Local SEO Domination: Ranking #1 in the Google Map Pack</h3>
+              <p class="card-desc">GBP optimisation, review velocity, and citation building strategies that work in
+                2026.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>9 min</span>
+                <span><i class="fas fa-calendar"></i>Nov 2025</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 12 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="meta" data-id="12"
+            style="transition-delay:.16s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(99,102,241,.4),rgba(15,23,42,.85))"><i
+                  class="fab fa-instagram"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>6 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-meta"><i class="fab fa-instagram" style="font-size:8px"></i> Meta Ads</span>
+              <h3 class="card-title">Reels Ads That Actually Convert: Creative Framework 2026</h3>
+              <p class="card-desc">Hook formulas, pacing breakdowns, and CTA placement for short-form video ads that
+                perform consistently.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>6 min</span>
+                <span><i class="fas fa-calendar"></i>Jan 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 13 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="crm" data-id="13"
+            style="transition-delay:.06s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(16,185,129,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-envelope-open-text"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>8 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-crm"><i class="fas fa-envelope-open-text" style="font-size:8px"></i> CRM
+                Automation</span>
+              <h3 class="card-title">7-Touch Email Sequences That Book More Calls Without Being Spammy</h3>
+              <p class="card-desc">The exact email sequence structure and subject line formulas we deploy for clients
+                inside GHL.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>8 min</span>
+                <span><i class="fas fa-calendar"></i>Dec 2025</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 14 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="ai" data-id="14"
+            style="transition-delay:.12s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(239,68,68,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-wand-magic-sparkles"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>10 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-ai"><i class="fas fa-wand-magic-sparkles" style="font-size:8px"></i> AI &
+                Automation</span>
+              <h3 class="card-title">Workflow Automation: 10 GHL Triggers Every Business Should Set Up Today</h3>
+              <p class="card-desc">From missed call text-back to post-sale onboarding — the triggers that save 20+ hours
+                per week.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>10 min</span>
+                <span><i class="fas fa-calendar"></i>Feb 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 15 -->
+          <div class="blog-card sr svc-card bg-brandLight border border-primary/10" data-cat="strategy" data-id="15"
+            style="transition-delay:.18s" onmousemove="setGlow(event,this)" onmouseleave="clearGlow(this)">
+            <div class="card-thumb">
+              <div class="card-thumb-bg"
+                style="background:linear-gradient(135deg,rgba(6,182,212,.35),rgba(15,23,42,.85))"><i
+                  class="fas fa-rocket"></i></div>
+              <div class="card-overlay"></div>
+              <div class="card-read"><i class="fas fa-clock mr-1"></i>12 min</div>
+            </div>
+            <div class="card-body">
+              <span class="card-cat cat-strategy"><i class="fas fa-rocket" style="font-size:8px"></i> Strategy</span>
+              <h3 class="card-title">Outsourced vs. In-House: The True Cost Comparison for Growing Businesses</h3>
+              <p class="card-desc">A detailed cost and margin analysis showing why white-label fulfilment wins at scale
+                every single time.</p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i>12 min</span>
+                <span><i class="fas fa-calendar"></i>Jan 2026</span>
+                <div class="card-arrow"><i class="fas fa-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /blogGrid -->
+      </div>
+    </section>
+
+    <!-- ══ 5. FINAL CTA ══ -->
+    <section class="sp bg-brandDark overflow-hidden relative text-center">
+      <div class="absolute inset-0 pointer-events-none"
+        style="background-image:radial-gradient(rgba(71,142,206,.09) 1px,transparent 1px);background-size:26px 26px;opacity:.6">
+      </div>
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div class="w-[clamp(300px,60vw,800px)] h-[clamp(300px,60vw,800px)] rounded-full bg-primary/[.06] blur-[100px]">
+        </div>
+      </div>
+      <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent">
+      </div>
+
+      <div class="wrap relative z-10">
+        <div class="max-w-5xl mx-auto">
+          <div class="sr flex items-center justify-center gap-3 mb-8 sm:mb-14">
+            <div class="w-10 h-px bg-primary/30"></div>
+            <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60">Ready to Build</span>
+            <div class="w-10 h-px bg-primary/30"></div>
+          </div>
+          <h2 class="sr font-display shimmer-h-w text-[clamp(52px,9vw,130px)] mb-8 sm:mb-12"
+            style="transition-delay:.1s">
+            STOP READING.<br><span class="text-primary" style="-webkit-text-fill-color:#478ece">START SCALING.</span>
+          </h2>
+          <p class="sr text-white/35 text-base sm:text-lg font-medium max-w-md mx-auto mb-12 sm:mb-16 leading-relaxed"
+            style="transition-delay:.2s">
+            Let's build the infrastructure that grows your revenue 24/7 — without the complexity of doing it alone.
+          </p>
+          <div class="sr flex flex-col sm:flex-row gap-4 items-center justify-center cta-btns-row"
+            style="transition-delay:.3s">
+            <a href="get-started.html"
+              class="cta-btn w-full sm:w-auto inline-flex items-center justify-center gap-4 bg-primary text-white px-10 sm:px-14 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:bg-brandBlue hover:shadow-2xl hover:shadow-primary/25 hover:scale-105 transition-all duration-500">
+              <span class="shine"></span><span class="relative">Get Started</span><i
+                class="fas fa-arrow-right relative -rotate-45"></i>
+            </a>
+            <a href="services.html"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-3 border border-white/15 text-white/55 px-10 sm:px-12 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:border-primary hover:text-white transition-all duration-300">
+              All Services
+            </a>
+          </div>
+          <div class="sr mt-12 sm:mt-16 flex flex-wrap items-center justify-center gap-5 sm:gap-10"
+            style="transition-delay:.4s">
+            <div class="flex items-center gap-2"><i class="fas fa-bolt text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-white/20">Fast Delivery</span></div>
+            <div class="w-px h-3 bg-white/8 hidden sm:block"></div>
+            <div class="flex items-center gap-2"><i class="fab fa-google text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-white/20">Google Partner</span></div>
+            <div class="w-px h-3 bg-white/8 hidden sm:block"></div>
+            <div class="flex items-center gap-2"><i class="fab fa-meta text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-white/20">Meta Partner</span></div>
+            <div class="w-px h-3 bg-white/8 hidden sm:block"></div>
+            <div class="flex items-center gap-2"><i class="fas fa-lock text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-white/20">No Lock-In</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════
+  FOOTER — matches crm-automation.html exactly
+  Active page: Blog highlighted in primary blue
+══════════════════════════════════════════════════════ -->
+  <footer class="bg-[#0A0D10] pt-16 pb-8 text-white" style="font-family:'DM Sans',sans-serif">
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.5fr_1.5fr] gap-8 mb-12">
+
+        <!-- Logo & Badges -->
+        <div class="flex flex-col gap-8">
+          <div class="flex flex-col items-start gap-4">
+            <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-12" />
+            <p class="text-[9px] font-bold tracking-[0.4em] uppercase text-gray-300 ml-1">Funnel Plane</p>
+          </div>
+          <div class="flex gap-3">
+            <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]">
+              <div class="text-[#3c4043] font-medium text-[11px] leading-tight flex flex-col items-start w-full">
+                <span class="flex items-center gap-1 font-bold text-[#4285F4] text-[13px]">Google</span>
+                <span>Partner</span>
+              </div>
+            </div>
+            <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]">
+              <div class="text-[#3c4043] font-medium text-[10px] leading-tight flex flex-col items-start w-full">
+                <span class="flex items-center gap-1 font-bold text-[#0668E1] text-[15px]"><i
+                    class="fab fa-meta text-[#0668E1]"></i> Meta</span>
+                <span>Business Partner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architecture -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">Architecture</h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="how-it-works.html" class="hover:text-white transition-colors">How It Works</a></li>
+            <!-- Blog is active page — highlighted in primary blue -->
+            <li><a href="blog.html" class="text-primary font-bold">Blog</a></li>
+            <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+            <li><a href="get-started.html" class="hover:text-white transition-colors">Get Started</a></li>
+          </ul>
+        </div>
+
+        <!-- Performance -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">Performance</h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li><a href="google-ads.html" class="hover:text-white transition-colors">Google Ads</a></li>
+            <li><a href="meta-ads.html" class="hover:text-white transition-colors">Meta Ads</a></li>
+            <li><a href="tiktok-ads.html" class="hover:text-white transition-colors">TikTok Ads</a></li>
+            <li><a href="seo.html" class="hover:text-white transition-colors">SEO Engine</a></li>
+          </ul>
+        </div>
+
+        <!-- Infrastructure -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">Infrastructure</h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li><a href="web-services.html" class="hover:text-white transition-colors">Website Services</a></li>
+            <li><a href="ai-voice.html" class="hover:text-white transition-colors">AI Voice Agents</a></li>
+            <li><a href="ghl-funnels.html" class="hover:text-white transition-colors">GHL Funnels</a></li>
+            <li><a href="crm-automation.html" class="hover:text-white transition-colors">CRM Automation</a></li>
+            <!-- <li><a href="incubator.html" class="hover:text-white transition-colors">Business Incubator</a></li> -->
+            <li><a href="social-media.html" class="hover:text-white transition-colors">Social Media Management</a></li>
+          </ul>
+        </div>
+
+        <!-- Global Command -->
+        <div>
+          <h4 class="text-primary text-[14px] font-bold mb-6 tracking-wide">Global Command</h4>
+          <ul class="space-y-4 text-[13.5px] text-[#f2f2f2] font-medium tracking-wide">
+            <li><a href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com" target="_blank"
+                class="hover:text-[#478ECE] transition-colors">sales@funnelplane.com</a></li>
+            <li><a href="tel:+17703631301" class="hover:text-primary transition-colors"> +1 (770) 363-1301</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="h-px w-full bg-primary/30 mb-8"></div>
+
+      <div class="flex justify-end gap-5 mb-8 text-2xl text-white">
+        <a href="https://www.instagram.com/funnel.plane/" target="_blank"
+          class="hover:text-[#478ECE] transition-colors"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/funnel-plane" target="_blank"
+          class="hover:text-[#478ECE] transition-colors"><i class="fab fa-linkedin"></i></a>
+        <a href="https://twitter.com/funnelplane" target="_blank" class="hover:text-[#478ECE] transition-colors"><i
+            class="fab fa-x-twitter"></i></a>
+      </div>
+
+      <div class="h-px w-full bg-primary/30 mb-6"></div>
+
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="text-gray-400 text-[12.5px] font-medium tracking-wide">© <span id="yr"></span> Funnel Plane Inc.
+          Engineered for Domination</p>
+        <div
+          class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12.5px] text-gray-400 font-medium tracking-wide">
+          <a href="/" class="hover:text-white transition">Home</a>
+          <a href="services.html" class="hover:text-white transition">Services</a>
+          <a href="how-it-works.html" class="hover:text-white transition">How It Works</a>
+          <!-- Blog active in bottom bar too -->
+          <a href="blog.html" class="text-primary font-bold">Blog</a>
+          <a href="faq.html" class="hover:text-white transition">FAQ</a>
+          <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+          <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════
+  MODAL
+══════════════════════════════════════════════════════ -->
+  <div id="blog-modal" role="dialog" aria-modal="true" aria-label="Blog article">
+    <div id="modal-backdrop"></div>
+    <div id="modal-box">
+      <button id="modal-close" aria-label="Close"><i class="fas fa-xmark"
+          style="font-size:13px;color:#0F172A"></i></button>
+      <div id="modal-scroll">
+        <div class="modal-thumb">
+          <div class="modal-thumb-bg" id="modal-img-bg"><i id="modal-icon" class="fab fa-google"></i></div>
+          <div class="modal-thumb-meta">
+            <span id="modal-cat-pill"></span>
+            <span id="modal-read"></span>
+          </div>
+        </div>
+        <div class="modal-content">
+          <h2 id="modal-title"></h2>
+          <div id="modal-body"></div>
+          <div class="modal-cta">
+            <p>Ready to implement this for your business?</p>
+            <a href="get-started.html" class="modal-cta-btn">Work With Us <i class="fas fa-arrow-right"
+                style="font-size:9px"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ════════ BLOG DATA ════════
+    const blogs = {
+      1: { title: "Maximizing ROAS in Competitive Markets", cat: "Google Ads", read: "6 min read", icon: "fab fa-google", gradient: "linear-gradient(135deg,rgba(66,133,244,.4),rgba(15,23,42,.92))", body: `<p>Competing in saturated markets requires more than just increasing your budget — it demands a surgical approach to bidding, audience signals, and creative testing.</p><h4>Smart Bidding Fundamentals</h4><p>Target ROAS bidding works when your account has sufficient conversion data (50+ conversions in 30 days). Below that threshold, Target CPA often outperforms. We've seen accounts waste thousands by switching to tROAS too early.</p><h4>Layered Audience Signals</h4><ul><li>Customer match lists as positive bid adjustments (+20–35%)</li><li>In-market audiences layered as observation, not targeting</li><li>Custom intent audiences built from competitor search queries</li></ul><h4>The Competitive Advantage Stack</h4><p>The agencies consistently winning in competitive verticals treat Google Ads as a system, not a set of campaigns. That means unified conversion tracking, attribution modelling beyond last-click, and weekly creative rotation schedules.</p><p><strong>Key takeaway:</strong> Your bidding strategy is only as good as your conversion data quality. Fix tracking first, then scale.</p>` },
+      2: { title: "The Meta Advantage Stack: Broad vs. Interest Targeting in 2026", cat: "Meta Ads", read: "6 min read", icon: "fab fa-facebook", gradient: "linear-gradient(135deg,rgba(6,104,225,.4),rgba(15,23,42,.92))", body: `<p>Meta's algorithm has evolved dramatically. In 2026, broad targeting — giving Meta zero audience restrictions — is consistently outperforming granular interest stacks for most advertisers.</p><h4>Why Broad Wins Now</h4><p>Meta's AI has more first-party signal data than ever, thanks to the Conversions API and aggregated event measurement. When you layer interests, you're essentially telling Meta's algorithm to ignore its own superior data.</p><h4>When to Use Interest Targeting</h4><ul><li>New accounts with under 50 purchase events per week</li><li>Very niche B2B products with small total addressable markets</li><li>Re-engagement campaigns targeting specific behavioural segments</li></ul><h4>The Hybrid Approach</h4><p>Our most successful client accounts run broad campaigns as the primary spend vehicle (70% budget) with interest-stacked campaigns running as challengers. Creative is the real targeting mechanism in 2026.</p>` },
+      3: { title: "Technical SEO Wins That Moved the Needle in 90 Days", cat: "SEO", read: "10 min read", icon: "fas fa-arrow-trend-up", gradient: "linear-gradient(135deg,rgba(71,142,206,.4),rgba(15,23,42,.92))", body: `<p>Technical SEO is often the fastest path to organic growth — technical issues can silently cap your rankings regardless of content quality.</p><h4>Core Web Vitals: The Quick Wins</h4><ul><li>Largest Contentful Paint: Lazy load below-fold images, preload hero images</li><li>Cumulative Layout Shift: Explicitly set width/height on all media elements</li><li>Interaction to Next Paint: Defer non-critical JavaScript, reduce main thread work</li></ul><h4>Schema Markup That Actually Moves Rankings</h4><p>FAQ schema, How-To schema, and Review schema have consistently produced rich result eligibility. We saw a 34% CTR increase on a client's service pages after FAQ schema implementation alone.</p><h4>Crawl Budget Optimisation</h4><p>For sites with 1,000+ pages, crawl budget becomes critical. Blocking parameterised URLs, consolidating thin content, and fixing crawl traps can result in Google indexing your most valuable pages significantly faster.</p><p><strong>Result:</strong> One e-commerce client saw 280% organic traffic growth in 90 days through technical fixes alone — no new content created.</p>` },
+      4: { title: "5 GHL Funnel Structures That Consistently Close High-Ticket Clients", cat: "GHL Funnels", read: "9 min read", icon: "fas fa-filter", gradient: "linear-gradient(135deg,rgba(251,188,5,.35),rgba(15,23,42,.92))", body: `<p>High-ticket sales require a fundamentally different funnel architecture than e-commerce. The goal isn't to get a purchase — it's to get a conversation.</p><h4>1. The VSL + Application Funnel</h4><p>A 15–25 minute video sales letter followed by a qualifying application form. Works for offers $3,000+. The application creates psychological investment before the sales call.</p><h4>2. The Webinar Funnel</h4><p>Live or automated webinars remain the highest-converting mechanism for B2B SaaS and coaching. The 45-minute format allows for objection handling before the pitch.</p><h4>3. The Appointment-First Funnel</h4><p>Direct to calendar booking with a brief pre-qualification form. Best for service businesses where the consultation itself demonstrates value.</p><h4>4. The Case Study Funnel</h4><p>Lead with a specific, verifiable result. Drives the highest quality leads because prospects self-select based on the result they want to achieve.</p><h4>5. The Challenge Funnel</h4><p>5-day challenges build engagement and trust simultaneously. Highest setup cost but highest lifetime value clients.</p>` },
+      5: { title: "Building a Sales Pipeline That Never Leaks Leads", cat: "CRM Automation", read: "7 min read", icon: "fas fa-robot", gradient: "linear-gradient(135deg,rgba(52,168,83,.35),rgba(15,23,42,.92))", body: `<p>The average lead response time for SMBs is 47 hours. Studies show the odds of qualifying a lead decrease by 80% after just 5 minutes. Your pipeline is probably leaking — here's how to fix it.</p><h4>The 60-Second Rule</h4><p>Every new lead should receive an automated response within 60 seconds. In GHL, this is achieved through a contact created trigger connected to an immediate SMS + email workflow.</p><h4>Pipeline Stage Automation</h4><ul><li>New Lead → Instant follow-up sequence (SMS + email)</li><li>Attempted Contact → 3-day nurture with call task creation</li><li>Connected → Move to appointment booking flow</li><li>No Show → Automated reschedule sequence</li></ul><h4>The Nurture Track</h4><p>Not every lead is ready to buy. Leads that don't convert within 30 days should enter a long-term nurture track — monthly touchpoints with valuable content. We see 15–20% of "dead" leads convert within 6 months through this approach.</p>` },
+      6: { title: "How We 12× Engagement for a Local Brand on LinkedIn", cat: "Social Media", read: "5 min read", icon: "fab fa-linkedin", gradient: "linear-gradient(135deg,rgba(233,64,87,.35),rgba(15,23,42,.92))", body: `<p>LinkedIn engagement for B2B doesn't require viral content — it requires consistent, format-specific posting with a clear point of view.</p><h4>The Content Mix That Works</h4><ul><li>40% Thought leadership (opinions, predictions, commentary)</li><li>30% Behind-the-scenes / company culture</li><li>20% Educational carousels and how-to posts</li><li>10% Direct promotional content</li></ul><h4>Format Performance Breakdown</h4><p>Document/carousel posts consistently outperform standard text posts by 3–5×. Native video performs well for awareness. Text-only posts with strong hooks can go viral but are unpredictable.</p><h4>The Scheduling Strategy</h4><p>Posting Tuesday–Thursday at 8–10am in the target audience's timezone. Consistency matters more than perfect timing — 5 posts per week outperforms 1 "perfect" post every week.</p><p><strong>Result:</strong> 12× engagement increase, 340% follower growth, and 23 inbound enterprise leads in 90 days.</p>` },
+      7: { title: "What Makes a Landing Page Convert at 60%+", cat: "Website Services", read: "8 min read", icon: "fas fa-pen-nib", gradient: "linear-gradient(135deg,rgba(124,77,255,.35),rgba(15,23,42,.92))", body: `<p>Most landing pages convert at 2–5%. Pages that convert at 60%+ share a specific structural formula developed through hundreds of A/B tests.</p><h4>Above-the-Fold Checklist</h4><ul><li>Clear, specific headline stating the outcome (not the process)</li><li>Sub-headline handling the #1 objection</li><li>Hero image or video showing the result, not the product</li><li>Single CTA — no navigation, no distractions</li></ul><h4>Social Proof Placement</h4><p>Logos near the top (borrowed authority), testimonials mid-page (objection handling), and case study results near the CTA (conversion catalyst). The sequence matters more than the proof itself.</p><h4>CTA Design Principles</h4><p>The best CTAs are specific ("Get My Free Audit" outperforms "Submit"), create urgency without being spammy, and reduce perceived commitment ("Free", "No credit card", "Cancel anytime").</p>` },
+      8: { title: "AI Voice Agents: How We Replaced Outbound SDRs at 10× the Speed", cat: "AI & Automation", read: "11 min read", icon: "fas fa-microchip", gradient: "linear-gradient(135deg,rgba(255,109,0,.35),rgba(15,23,42,.92))", body: `<p>AI voice agents are no longer a novelty — they're replacing outbound SDR teams for cold outreach, lead qualification, and appointment setting at a fraction of the cost.</p><h4>The Tech Stack</h4><p>Our deployments use large language models for conversation management, text-to-speech APIs for natural voice synthesis, telephony infrastructure for call handling, and GHL for CRM integration and follow-up automation.</p><h4>What AI Voice Handles Well</h4><ul><li>Initial outreach and qualification calls (no emotional labour required)</li><li>Appointment confirmation and reschedule calls</li><li>Follow-up calls after form submissions</li><li>Inbound inquiry handling 24/7</li></ul><h4>ROI Numbers From Live Deployments</h4><p>One client replaced a team of 4 SDRs with an AI agent running 300+ calls per day. Cost reduction: 87%. Qualified appointment rate: increased 23% due to consistent scripting and zero bad days.</p>` },
+      9: { title: "The Full-Stack Growth Model: How Businesses Scale Past $1M", cat: "Strategy", read: "13 min read", icon: "fas fa-chess", gradient: "linear-gradient(135deg,rgba(0,150,136,.35),rgba(15,23,42,.92))", body: `<p>Most agencies plateau below $500K because they're selling time. Agencies that break through $1M have made a fundamental shift: they sell outcomes, not hours.</p><h4>The Service Stack Evolution</h4><p>$0–$200K: Single service, manual delivery. $200K–$600K: 2–3 complementary services, first hires. $600K–$1M: Productised service packages, white-label fulfilment. $1M+: Outcome-based retainers, proprietary systems.</p><h4>Client Acquisition Model</h4><ul><li>Inbound content engine (SEO + LinkedIn)</li><li>Outbound AI-assisted prospecting</li><li>Referral system with structured incentives</li><li>Strategic partnership network</li></ul><h4>Why White-Label Unlocks Scale</h4><p>Building internal capability for every service is capital-intensive and slow. White-label fulfilment allows agencies to sell any service from day one, maintain margins, and scale without proportional headcount growth.</p>` },
+      10: { title: "Performance Max vs. Search: When to Use Which in 2026", cat: "Google Ads", read: "7 min read", icon: "fab fa-google", gradient: "linear-gradient(135deg,rgba(66,133,244,.35),rgba(15,23,42,.92))", body: `<p>The Performance Max vs. Search debate has a definitive answer in 2026 — and it depends entirely on your budget, conversion data volume, and campaign objective.</p><h4>Use Search When:</h4><ul><li>Budget under $5,000/month (PMax needs data to optimise)</li><li>You need granular keyword control for compliance or brand reasons</li><li>You're in the early testing phase and need transparency</li></ul><h4>Use Performance Max When:</h4><ul><li>50+ conversions per month in the account</li><li>You want cross-channel reach (Search, Display, YouTube, Gmail)</li><li>You have strong creative assets to feed the algorithm</li></ul><h4>The Hybrid Strategy</h4><p>The highest-performing accounts run both: Search campaigns with exact/phrase match brand and high-intent terms, PMax campaigns for non-brand discovery and remarketing. This prevents PMax from cannibalising your most valuable traffic.</p>` },
+      11: { title: "Local SEO Domination: Ranking #1 in the Google Map Pack", cat: "SEO", read: "9 min read", icon: "fas fa-map-location-dot", gradient: "linear-gradient(135deg,rgba(71,142,206,.35),rgba(15,23,42,.92))", body: `<p>The Google Map Pack captures 33% of all local search clicks. Ranking here is often more valuable than the organic #1 position — and the playbook is more systematic than most think.</p><h4>Google Business Profile Optimisation</h4><ul><li>Complete every single profile field — incompleteness is penalised</li><li>Add 10+ high-quality photos updated monthly</li><li>Use primary and secondary categories precisely</li><li>Post weekly GBP updates with relevant keywords</li></ul><h4>Review Velocity Strategy</h4><p>Reviews are one of the top Map Pack ranking factors. The velocity of new reviews matters as much as the total count. We implement automated review request sequences in GHL triggered by service completion.</p><h4>Citation Building</h4><p>NAP (Name, Address, Phone) consistency across 50+ directories is foundational. Tools like BrightLocal can audit and fix citations at scale. Focus on industry-specific directories for additional relevance signals.</p>` },
+      12: { title: "Reels Ads That Actually Convert: Creative Framework 2026", cat: "Meta Ads", read: "6 min read", icon: "fab fa-instagram", gradient: "linear-gradient(135deg,rgba(99,102,241,.4),rgba(15,23,42,.92))", body: `<p>Short-form video is now the dominant ad format across Meta. But most brands are creating content, not converting ads. The distinction matters.</p><h4>The 3-Second Hook Formula</h4><p>Pattern interrupt (visual or audio surprise) + curiosity gap (incomplete statement) + relevance signal (who this is for). All in 3 seconds. If you don't hook them, nothing else matters.</p><h4>Pacing Breakdown</h4><ul><li>0–3s: Hook</li><li>3–8s: Problem agitation (make the pain real)</li><li>8–18s: Solution introduction</li><li>18–25s: Social proof or demonstration</li><li>25–30s: CTA with clear next step</li></ul><h4>CTA Placement</h4><p>Contrary to best practices from 2–3 years ago, putting a verbal CTA at both the midpoint and end outperforms end-only CTAs by 31% in our split tests. The algorithm rewards completed views — verbal CTAs at the midpoint reduce skip rates.</p>` },
+      13: { title: "7-Touch Email Sequences That Book More Calls Without Being Spammy", cat: "CRM Automation", read: "8 min read", icon: "fas fa-envelope-open-text", gradient: "linear-gradient(135deg,rgba(16,185,129,.35),rgba(15,23,42,.92))", body: `<p>The difference between email sequences that convert and ones that get unsubscribes is value density. Every email must justify its existence in the prospect's inbox.</p><h4>The 7-Touch Framework</h4><ul><li>Email 1 (Instant): Deliver the lead magnet + set expectations</li><li>Email 2 (Day 1): Quick win insight — demonstrate expertise immediately</li><li>Email 3 (Day 3): Case study or result story</li><li>Email 4 (Day 5): Address the #1 objection directly</li><li>Email 5 (Day 7): Social proof heavy + CTA</li><li>Email 6 (Day 10): Personal story or behind-the-scenes</li><li>Email 7 (Day 14): Last call with urgency</li></ul><h4>Subject Line Formulas That Work</h4><p>Question format, specific number format, and "how to" format consistently outperform clever subject lines. Your subject line's only job is to get the open — the email's job is to get the click.</p>` },
+      14: { title: "Workflow Automation: 10 GHL Triggers Every Business Should Set Up Today", cat: "AI & Automation", read: "10 min read", icon: "fas fa-wand-magic-sparkles", gradient: "linear-gradient(135deg,rgba(239,68,68,.35),rgba(15,23,42,.92))", body: `<p>Automation isn't about replacing human relationships — it's about ensuring no lead, client, or task falls through the cracks while your team focuses on high-value work.</p><h4>The Essential 10 Triggers</h4><ul><li><strong>Missed call text-back:</strong> Immediate SMS when a call is missed</li><li><strong>New lead instant follow-up:</strong> SMS + email within 60 seconds</li><li><strong>Appointment reminder:</strong> 24hr and 1hr before scheduled calls</li><li><strong>No-show recovery:</strong> Reschedule sequence triggered by missed appointments</li><li><strong>Review request:</strong> Triggered 24hrs after service completion</li><li><strong>Birthday message:</strong> Annual relationship touchpoint</li><li><strong>Invoice follow-up:</strong> Automated reminders for unpaid invoices</li><li><strong>Onboarding sequence:</strong> New client welcome and setup workflow</li><li><strong>Re-engagement:</strong> Triggered after 90 days of contact inactivity</li><li><strong>Referral request:</strong> Sent after positive review submission</li></ul><p>These 10 automations alone save most agencies 20–30 hours per week while improving client experience and conversion rates simultaneously.</p>` },
+      15: { title: "Outsourced vs. In-House: The True Cost Comparison for Growing Businesses", cat: "Strategy", read: "12 min read", icon: "fas fa-rocket", gradient: "linear-gradient(135deg,rgba(6,182,212,.35),rgba(15,23,42,.92))", body: `<p>The build vs. buy debate in agency operations is often decided emotionally rather than financially. Here's the actual math.</p><h4>The In-House Cost Reality</h4><p>A single specialist (Google Ads manager): $65K–$90K salary + 30% overhead = $85K–$117K real cost. They can manage 15–25 clients maximum. Your blended cost per client: $3,400–$7,800/year.</p><h4>The White-Label Economics</h4><p>White-label fulfilment for the same service: $400–$800/client/month = $4,800–$9,600/year. But: no hiring risk, no management overhead, no scaling ceiling, and access to specialist expertise across 10+ services from day one.</p><h4>When In-House Makes Sense</h4><ul><li>Single service focus with 40+ clients in that service</li><li>Highly proprietary methodology that can't be documented</li><li>Regulatory requirements mandating employee status</li></ul><h4>The Verdict</h4><p>For agencies under $3M revenue, white-label fulfilment almost always produces higher margins, lower risk, and faster growth. The math isn't close — it's the operational model that scales.</p>` }
+    };
+
+    // ════════ MODAL ════════
+    const modal = document.getElementById('blog-modal'), modalClose = document.getElementById('modal-close'), modalBackdrop = document.getElementById('modal-backdrop'), modalTitle = document.getElementById('modal-title'), modalBody = document.getElementById('modal-body'), modalCatPill = document.getElementById('modal-cat-pill'), modalRead = document.getElementById('modal-read'), modalIcon = document.getElementById('modal-icon'), modalImgBg = document.getElementById('modal-img-bg'), modalScroll = document.getElementById('modal-scroll');
+
+    function openModal(id) { const d = blogs[id]; if (!d) return; modalTitle.textContent = d.title; modalBody.innerHTML = d.body; modalCatPill.textContent = d.cat; modalRead.innerHTML = `<i class="fas fa-clock" style="margin-right:4px"></i>${d.read}`; modalIcon.className = d.icon; modalIcon.style.cssText = 'font-size:clamp(80px,10vw,120px);color:rgba(255,255,255,.1)'; modalImgBg.style.background = d.gradient; modalScroll.scrollTop = 0; modal.classList.add('open'); document.body.classList.add('modal-open'); }
+    function closeModal() { modal.classList.remove('open'); document.body.classList.remove('modal-open'); }
+    modalClose.addEventListener('click', closeModal);
+    modalBackdrop.addEventListener('click', closeModal);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+    document.querySelectorAll('.blog-card').forEach(c => { c.addEventListener('click', () => openModal(+c.dataset.id)); });
+
+    // ════════ FILTER ════════
+    const filterBtns = document.querySelectorAll('.f-btn'), cards = document.querySelectorAll('.blog-card'), noRes = document.getElementById('noResults'), countSpan = document.querySelector('#cardCount span');
+    filterBtns.forEach(btn => { btn.addEventListener('click', () => { filterBtns.forEach(b => b.classList.remove('active')); btn.classList.add('active'); const f = btn.dataset.filter; let v = 0; cards.forEach(c => { const show = f === 'all' || c.dataset.cat === f; c.style.display = show ? '' : 'none'; if (show) v++; }); countSpan.textContent = v; noRes.style.display = v === 0 ? 'block' : 'none'; }); });
+
+    // ════════ SCROLL REVEAL ════════
+    (function () { const obs = new IntersectionObserver((entries, o) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); o.unobserve(e.target); } }); }, { threshold: .07, rootMargin: '0px 0px -20px 0px' }); document.querySelectorAll('.sr,.sr-l,.sr-r').forEach(el => obs.observe(el)); })();
+
+    // ════════ CARD GLOW ════════
+    window.setGlow = function (e, card) { const r = card.getBoundingClientRect(); card.style.setProperty('--mx', (((e.clientX - r.left) / r.width) * 100).toFixed(1) + '%'); card.style.setProperty('--my', (((e.clientY - r.top) / r.height) * 100).toFixed(1) + '%'); };
+    window.clearGlow = function (card) { card.style.setProperty('--mx', '50%'); card.style.setProperty('--my', '50%'); };
+
+    // ════════ YEAR + NAVBAR SCROLL ════════
+    (function () { const yr = document.getElementById('yr'); if (yr) yr.textContent = new Date().getFullYear(); const nav = document.getElementById('navbar'); window.addEventListener('scroll', () => { nav && nav.classList.toggle('scrolled', window.scrollY > 40); }, { passive: true }); })();
+
+    // ════════ SMOOTH SCROLL for hero CTA ════════
+    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); });
+  </script>
+  <script src="js/consolidated.js"></script>
+</body>
+
+</html>

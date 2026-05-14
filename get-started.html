@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Started | Funnel Plane</title>
+<link rel="icon" type="image/png" href="/assets/funnel-plane-logo.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://funnelplane.com/get-started">
+<meta property="og:title" content="Funnel Plane | Get Started">
+<meta property="og:description" content="Start growing your business today. Book a free discovery call with Funnel Plane and launch your growth engine in 48 hours.">
+<meta property="og:image" content="https://funnelplane.com/assets/funnel-plane-logo.png">
+<meta property="og:site_name" content="Funnel Plane">
+<meta name="description" content="Start growing your business today. Book a free discovery call with Funnel Plane and launch your growth engine in 48 hours.">
+<meta name="keywords" content="get started digital marketing, book discovery call, business onboarding, funnel plane signup">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Funnel Plane">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary:    '#478ECE',
+        brandDark:  '#0F172A',
+        brandBlue:  '#2B6DAE',
+        brandLight: '#F8FBFF',
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/consolidated.css">
+
+<style>
+/* GET-STARTED PAGE */
+
+/* ── BASE ── */
+*,*::before,*::after{box-sizing:border-box}
+html,body{font-family:'DM Sans',sans-serif;overflow-x:hidden;max-width:100%}
+.font-display{font-family:'Fraunces',serif;font-weight:900;font-style:italic;letter-spacing:-0.04em;line-height:.88}
+
+/* ── KEYFRAMES ── */
+@keyframes lineH    {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes floatY   {0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes floatYsm {0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(71,142,206,.55)}70%{box-shadow:0 0 0 12px rgba(71,142,206,0)}100%{box-shadow:0 0 0 0 rgba(71,142,206,0)}}
+@keyframes shimmer  {0%{background-position:200% center}100%{background-position:-200% center}}
+
+/* ── SCROLL REVEAL ── */
+.sr  {opacity:0;transform:translateY(44px); transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.sr-l{opacity:0;transform:translateX(-44px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.sr-r{opacity:0;transform:translateX(44px); transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.sr.on,.sr-l.on,.sr-r.on{opacity:1;transform:none}
+
+/* ── SHIMMER HEADINGS ── */
+.shimmer-h{
+  background:linear-gradient(115deg,#0F172A 15%,#478ECE 35%,#0F172A 50%,#478ECE 70%,#0F172A 85%);
+  background-size:300% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:shimmer 7s linear infinite;
+}
+.shimmer-h-w{
+  background:linear-gradient(115deg,#fff 15%,#478ECE 35%,#fff 50%,#8bc3e8 70%,#fff 85%);
+  background-size:300% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:shimmer 7s linear infinite;
+}
+
+/* ── CTA SHINE ── */
+.cta-btn{position:relative;overflow:hidden}
+.cta-btn .shine{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.15) 50%,transparent 70%);transform:translateX(-110%);transition:transform .65s ease}
+.cta-btn:hover .shine{transform:translateX(110%)}
+
+/* ── SPACING / WRAP ── */
+.sp   {padding-top:clamp(64px,9vw,160px);padding-bottom:clamp(64px,9vw,160px)}
+.sp-md{padding-top:clamp(48px,7vw,120px);padding-bottom:clamp(48px,7vw,120px)}
+.sp-sm{padding-top:clamp(32px,5vw,80px); padding-bottom:clamp(32px,5vw,80px)}
+.wrap {max-width:1600px;margin-left:auto;margin-right:auto;padding-left:clamp(20px,5vw,80px);padding-right:clamp(20px,5vw,80px)}
+@media(min-width:2560px){.wrap{max-width:2200px}}
+
+/* ── FORM ── */
+.field-wrap{position:relative}
+.field-wrap label{display:block;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.35em;color:rgba(15,23,42,.35);margin-bottom:10px;padding-left:4px}
+.field-wrap input,.field-wrap select,.field-wrap textarea{
+  width:100%;background:#F8FBFF;border:1.5px solid rgba(71,142,206,.12);border-radius:14px;
+  padding:16px 20px;font-family:'DM Sans',sans-serif;font-size:14px;color:#0F172A;
+  outline:none;transition:border-color .3s,box-shadow .3s,background .3s;appearance:none;-webkit-appearance:none;
+}
+.field-wrap input::placeholder,.field-wrap textarea::placeholder{color:rgba(15,23,42,.25)}
+.field-wrap input:focus,.field-wrap select:focus,.field-wrap textarea:focus{border-color:#478ECE;box-shadow:0 0 0 4px rgba(71,142,206,.1);background:#fff}
+.field-wrap textarea{resize:none}
+.field-wrap .select-arrow{position:absolute;right:20px;bottom:18px;color:rgba(71,142,206,.6);pointer-events:none;font-size:11px}
+
+/* ── COMPONENTS ── */
+.btn-luxury{display:inline-flex;align-items:center;gap:8px;background:#0F172A;color:#fff;padding:11px 22px;border-radius:100px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.18em;transition:background .3s,box-shadow .3s;text-decoration:none}
+.btn-luxury:hover{background:#478ECE;box-shadow:0 12px 32px rgba(71,142,206,.4)}
+.trust-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:28px 24px;transition:border-color .3s,background .3s}
+.trust-card:hover{border-color:rgba(71,142,206,.3);background:rgba(71,142,206,.05)}
+.mini-step{display:flex;align-items:flex-start;gap:16px}
+.mini-step-num{width:32px;height:32px;border-radius:50%;flex-shrink:0;background:rgba(71,142,206,.1);border:1px solid rgba(71,142,206,.25);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#478ECE;margin-top:2px}
+.badge-float{animation:floatY 5s ease-in-out infinite}
+.success-screen{display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 20px}
+.success-screen.show{display:flex}
+.success-icon{width:80px;height:80px;border-radius:50%;background:rgba(71,142,206,.12);border:2px solid rgba(71,142,206,.3);display:flex;align-items:center;justify-content:center;font-size:32px;color:#478ECE;margin-bottom:24px;animation:pulseRing 2.5s ease-out infinite}
+.contact-item{display:flex;align-items:center;gap:20px;padding:20px 24px;border-radius:18px;border:1px solid rgba(255,255,255,.07);transition:all .3s;cursor:pointer}
+.contact-item:hover{border-color:rgba(71,142,206,.3);background:rgba(71,142,206,.05);transform:translateX(6px)}
+.contact-icon{width:48px;height:48px;border-radius:14px;flex-shrink:0;background:rgba(71,142,206,.12);border:1px solid rgba(71,142,206,.25);display:flex;align-items:center;justify-content:center;color:#478ECE;font-size:16px;transition:background .3s,transform .3s}
+.contact-item:hover .contact-icon{background:#478ECE;color:#fff;transform:scale(1.08) rotate(-5deg)}
+.faq-body{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.22,1,.36,1)}
+.faq-body.open{max-height:400px}
+.faq-icon{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.faq-icon.open{transform:rotate(45deg)}
+
+/* ── NAVBAR STYLES ── */
+.nav-link{font-size:15px;font-weight:600;color:#0F172A;display:flex;align-items:center;gap:8px;transition:color .2s;text-decoration:none}
+.nav-link:hover{color:#478ECE}
+.nav-cta-btn{display:inline-flex;align-items:center;gap:8px;background:#478ECE;color:#fff;padding:10px 22px;border-radius:100px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.18em;transition:background .3s,box-shadow .3s;text-decoration:none}
+.nav-cta-btn:hover{background:#2B6DAE;box-shadow:0 12px 32px rgba(71,142,206,.4)}
+.dropdown-wrap{position:absolute;left:50%;transform:translateX(-50%) translateY(6px);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;z-index:200;padding-top:12px}
+.group:hover .dropdown-wrap{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.dropdown-panel{background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.12),0 0 0 1px rgba(0,0,0,.05);padding:20px}
+.dropdown-panel a{display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:10px;font-size:13px;font-weight:600;color:rgba(15,23,42,.7);text-decoration:none;transition:all .2s}
+.dropdown-panel a:hover{background:#F8FBFF;color:#478ECE}
+.icon-wrap{width:28px;height:28px;border-radius:8px;flex-shrink:0;background:rgba(71,142,206,.08);display:flex;align-items:center;justify-content:center;color:#478ECE;font-size:11px;transition:background .2s}
+.dropdown-panel a:hover .icon-wrap{background:rgba(71,142,206,.15)}
+#mobile-menu{position:fixed;top:0;right:0;bottom:0;width:min(360px,100vw);background:#fff;z-index:300;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .45s cubic-bezier(.22,1,.36,1);box-shadow:-24px 0 60px rgba(0,0,0,.12)}
+#mobile-menu.open{transform:translateX(0)}
+#mobile-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:299;opacity:0;pointer-events:none;transition:opacity .35s}
+#mobile-backdrop.open{opacity:1;pointer-events:all}
+.mobile-link{display:flex;align-items:center;padding:12px 16px;font-size:15px;font-weight:600;color:#0F172A;text-decoration:none;transition:background .2s,color .2s;cursor:pointer;border:none;background:none;font-family:inherit;width:100%;text-align:left}
+.mobile-link:hover{background:#F8FBFF;color:#478ECE}
+#mobile-services-list{display:none}
+#mobile-services-list.open,
+#mobile-services-list.expanded{display:block}
+@media(max-width:480px){.font-display{letter-spacing:-0.025em}}
+
+/* Calendar & Time Slot Styles */
+:root {
+    --green-dark: #0c6fc5;
+    --green-mid: #478ECE;
+    --green-accent: #478ECE;
+    --green-light: #e8f5ee;
+    --green-hover: #c8e6d4;
+  }
+
+  .card { background: #ffffff; border-radius: 16px; box-shadow: 0 4px 40px rgba(0,0,0,0.08); }
+  .left-panel { border-right: 1px solid #efefef; }
+
+  .day-btn {
+    width: 38px; height: 38px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; cursor: pointer; transition: all 0.15s ease;
+    color: #333; margin: 0 auto;
+  }
+  .day-btn:hover:not(.disabled):not(.selected) { background: var(--green-light); color: var(--green-dark); }
+  .day-btn.selected { background: var(--green-dark); color: white; font-weight: 600; }
+  .day-btn.today:not(.selected) { border: 2px solid var(--green-dark); color: var(--green-dark); font-weight: 600; }
+  .day-btn.disabled { color: #ccc; cursor: default; }
+
+  .time-btn {
+    border: 1.5px solid var(--green-dark); border-radius: 8px;
+    padding: 12px 16px; text-align: center; font-size: 14px;
+    font-weight: 500; color: var(--green-dark); cursor: pointer;
+    transition: all 0.15s ease; background: white;
+  }
+  .time-btn:hover { background: var(--green-dark); color: white; }
+  .time-btn.selected { background: var(--green-dark); color: white; }
+
+  .nav-btn {
+    width: 32px; height: 32px; border-radius: 50%;
+    border: 1.5px solid #ddd; display: flex;
+    align-items: center; justify-content: center;
+    cursor: pointer; transition: all 0.15s ease; background: white;
+  }
+  .nav-btn:hover { border-color: var(--green-dark); background: var(--green-light); }
+  .nav-btn.active { border-color: var(--green-dark); background: var(--green-dark); color: white; }
+
+  .timezone-select {
+    appearance: none; background: white;
+    border: 1px solid #e0e0e0; border-radius: 8px;
+    padding: 8px 32px 8px 32px; font-size: 13px;
+    color: #444; cursor: pointer; outline: none; width: 100%;
+  }
+  .timezone-select:focus { border-color: var(--green-dark); }
+
+  .time-scroll::-webkit-scrollbar { width: 4px; }
+  .time-scroll::-webkit-scrollbar-track { background: #f5f5f5; border-radius: 4px; }
+  .time-scroll::-webkit-scrollbar-thumb { background: #ddd; border-radius: 4px; }
+
+  /* Slide panels */
+  .cal-right-wrapper {
+  flex: 1; position: relative; overflow: hidden; min-height: fit-content;
+}
+  .cal-slide-panel {
+    position: absolute; inset: 0;
+    transition: transform 0.38s cubic-bezier(.4,0,.2,1), opacity 0.3s ease;
+    overflow-y: auto;
+  }
+  .cal-slide-panel.slide-in        { transform: translateX(0);     opacity: 1; pointer-events: all; }
+  .cal-slide-panel.slide-out-left  { transform: translateX(-100%); opacity: 0; pointer-events: none; }
+  .cal-slide-panel.slide-out-right { transform: translateX(100%);  opacity: 0; pointer-events: none; }
+
+  /* Form inputs */
+  .cal-input {
+    width: 100%; border: 1.5px solid #e0e0e0; border-radius: 8px;
+    padding: 10px 14px; font-size: 14px; color: #333;
+    outline: none; transition: border-color 0.15s ease; background: white;
+    font-family: inherit; resize: vertical; box-sizing: border-box;
+  }
+  .cal-input:focus { border-color: var(--green-dark); }
+  .cal-input.inp-err { border-color: #e53e3e !important; }
+  .cal-err-msg { color: #e53e3e; font-size: 11px; margin-top: 3px; display: none; }
+  .cal-err-msg.show { display: block; }
+
+  /* Modal */
+  #cal-modal {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(0,0,0,0.45);
+    align-items: center; justify-content: center;
+    opacity: 0; transition: opacity 0.3s ease;
+  }
+  #cal-modal.open    { display: flex; }
+  #cal-modal.visible { opacity: 1; }
+  #cal-modal-box {
+    background: white; border-radius: 20px; padding: 44px 36px;
+    max-width: 400px; width: 92%; text-align: center;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.18);
+    transform: scale(0.88); transition: transform 0.32s cubic-bezier(.4,0,.2,1);
+  }
+  #cal-modal.visible #cal-modal-box { transform: scale(1); }
+
+  /* Mobile fixes */
+@media (max-width: 768px) {
+    .left-panel { border-right: none; border-bottom: 1px solid #efefef; }
+    .main-layout { flex-direction: column !important; }
+    .time-panel  { border-left: none !important; }
+    .card        { border-radius: 12px; }
+    .cal-right-wrapper { min-height: fit-content; height: auto !important; }
+    #panel-form  { padding: 20px 16px !important; position: relative !important; overflow: visible !important; }
+    .cal-input   { font-size: 16px; }
+    #panel-form.cal-slide-panel { position: relative !important; inset: auto !important; transform: none !important; overflow-y: visible !important; }
+  }
+
+  @media (min-width: 2560px) {
+    .card    { max-width: 1600px; }
+    .day-btn { width: 56px; height: 56px; font-size: 18px; }
+    .time-btn { padding: 18px 24px; font-size: 18px; }
+  }
+
+#book {
+  scroll-margin-top: 90px;
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '909558625234617');
+fbq('track', 'PageView');
+</script>
+<noscript>
+ <img height="1" width="1"
+src="https://www.facebook.com/tr?id=909558625234617&ev=PageView
+&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+</head>
+
+<body class="bg-white text-brandDark selection:bg-primary/20 selection:text-primary">
+
+
+<!-- NAVBAR -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-[100] py-3 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+    <div class="max-w-[1600px] mx-auto px-6 lg:px-14"
+        style="display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:12px;">
+
+        <a href="index.html" style="display:flex; align-items:center;">
+            <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-11 lg:h-12">
+        </a>
+
+        <nav class="hidden xl:flex items-center gap-8" style="justify-self:center;">
+            <a href="index.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px;">
+                <i class="fas fa-house" style="color:#478ECE;font-size:13px;"></i> Home
+            </a>
+            <div class="group relative" style="padding:6px 0;">
+                <a href="services.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px;">
+                    <i class="fas fa-layer-group" style="color:#478ECE;font-size:13px;"></i>
+                    Services
+                    <i class="fas fa-chevron-down" style="font-size:9px;margin-left:-2px;"></i>
+                </a>
+                <div class="absolute top-full w-[620px] dropdown-wrap pt-3" style="left:50%;">
+                    <div class="dropdown-panel">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div>
+                                <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">Performance</p>
+                                <a href="google-ads.html"><span class="icon-wrap"><i class="fab fa-google"></i></span> Google Ads</a>
+                                <a href="meta-ads.html"><span class="icon-wrap"><i class="fab fa-facebook-f"></i></span>Meta Ads</a>
+                                <a href="tiktok-ads.html"><span class="icon-wrap"><i class="fab fa-tiktok"></i></span>TikTok Ads</a>
+                                <a href="seo.html"><span class="icon-wrap"><i class="fas fa-arrow-trend-up"></i></span>SEO</a>
+                                <p class="mt-3 px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">Strategic</p>
+                                <!-- <a href="incubator.html"><span class="icon-wrap"><i class="fas fa-rocket"></i></span> Business Incubator</a> -->
+                                <a href="social-media.html"><span class="icon-wrap"><i class="fas fa-hashtag"></i></span> Social Media MGMT</a>
+                            </div>
+                            <div>
+                                <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">Infrastructure</p>
+                                <a href="web-services.html"><span class="icon-wrap"><i class="fas fa-code"></i></span>Website Services</a>
+                                <a href="ai-voice.html"><span class="icon-wrap"><i class="fas fa-microphone"></i></span> AI Voice Agents</a>
+                                <a href="ghl-funnels.html"><span class="icon-wrap"><i class="fas fa-filter"></i></span> GHL Funnels</a>
+                                <a href="crm-automation.html"><span class="icon-wrap"><i class="fas fa-robot"></i></span> CRM Automation</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="how-it-works.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px;">
+                <i class="fas fa-circle-nodes" style="color:#478ECE;font-size:13px;"></i> How It Works
+            </a>
+            <a href="faq.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px;">
+                <i class="fas fa-circle-question" style="color:#478ECE;font-size:13px;"></i> FAQ
+            </a>
+            <a href="blog.html" class="nav-link" style="font-size:15px;display:flex;align-items:center;gap:8px;">
+                <i class="fas fa-rss" style="color:#478ECE;font-size:13px;"></i> Blog
+            </a>
+        </nav>
+
+        <div style="display:flex; align-items:center; gap:12px; justify-self:end;">
+            <a href="get-started.html" class="hidden xl:inline-flex nav-cta-btn">
+                Launch <i class="fas fa-rocket" style="font-size:10px; transform:rotate(-45deg);"></i>
+            </a>
+            <button id="menu-btn" class="xl:hidden" aria-label="Open menu" aria-expanded="false"
+                style="width:38px;height:38px;align-items:center;justify-content:center;border-radius:9px;border:1.5px solid rgba(15,23,42,.1);background:rgba(255,255,255,.6);cursor:pointer;">
+                <i class="fas fa-bars-staggered" id="menu-icon" style="font-size:16px;color:#0F172A;"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div id="mobile-backdrop" aria-hidden="true"></div>
+
+<div id="mobile-menu" class="xl:hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="flex items-center justify-between px-6 py-5 border-b border-gray-100 flex-shrink-0">
+        <a href="index.html" class="flex-shrink-0">
+            <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-9">
+        </a>
+        <button id="mobile-close" aria-label="Close menu"
+            class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-200 text-brandDark hover:bg-gray-50 hover:border-gray-300 transition-all duration-200">
+            <i class="fas fa-xmark text-base"></i>
+        </button>
+    </div>
+    <nav class="flex-1 px-4 py-4 overflow-y-auto">
+        <a href="index.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+            <i class="fas fa-house text-[#478ECE] text-sm w-5 mr-3"></i> Home
+        </a>
+        <div class="mobile-nav-link mb-1">
+            <button id="mobile-services-toggle" class="mobile-link w-full rounded-xl flex items-center justify-between" aria-expanded="false">
+                <span class="flex items-center"><i class="fas fa-layer-group text-[#478ECE] text-sm w-5 mr-3"></i> Services</span>
+                <i class="fas fa-chevron-down text-xs text-gray-400 chevron-icon"></i>
+            </button>
+            <div id="mobile-services-list" class="pl-8 pr-2">
+                <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Performance</p>
+                <a href="google-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fab fa-google text-[#478ECE] text-xs w-4 mr-2"></i> Google Ads</a>
+                <a href="meta-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fab fa-facebook-f text-[#478ECE] text-xs w-4 mr-2"></i> Meta Ads</a>
+                <a href="tiktok-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fab fa-tiktok text-[#478ECE] text-xs w-4 mr-2"></i> TikTok Ads</a>
+                <a href="seo.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-arrow-trend-up text-[#478ECE] text-xs w-4 mr-2"></i> SEO Engine</a>
+                <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Infrastructure</p>
+                <a href="web-services.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-pen-nib text-[#478ECE] text-xs w-4 mr-2"></i> Website Services</a>
+                <a href="ai-voice.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-microphone text-[#478ECE] text-xs w-4 mr-2"></i> AI Voice Agents</a>
+                <a href="ghl-funnels.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-filter text-[#478ECE] text-xs w-4 mr-2"></i> GHL Funnels</a>
+                <a href="crm-automation.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-robot text-[#478ECE] text-xs w-4 mr-2"></i> CRM Automation</a>
+                <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">Strategic</p>
+                <!-- <a href="incubator.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-rocket text-[#478ECE] text-xs w-4 mr-2"></i> Business Incubator</a> -->
+                <a href="social-media.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i class="fas fa-hashtag text-[#478ECE] text-xs w-4 mr-2"></i> Social Media MGMT</a>
+                <div class="h-3"></div>
+            </div>
+        </div>
+        <a href="how-it-works.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+            <i class="fas fa-circle-nodes text-[#478ECE] text-sm w-5 mr-3"></i> How It Works
+        </a>
+        <a href="faq.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+            <i class="fas fa-circle-question text-[#478ECE] text-sm w-5 mr-3"></i> FAQ
+        </a>
+        <a href="blog.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+            <i class="fas fa-rss text-[#478ECE] text-sm w-5 mr-3"></i> Blog
+        </a>
+    </nav>
+    <div class="px-4 pb-8 pt-4 border-t border-gray-100 flex-shrink-0 mobile-nav-link">
+        <a href="get-started.html"
+            class="flex items-center justify-center gap-3 w-full py-4 rounded-2xl font-bold text-[11px] tracking-[.25em] uppercase text-white"
+            style="background:linear-gradient(135deg,#478ECE 0%,#2B6DAE 100%);box-shadow:0 12px 32px rgba(71,142,206,.35);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s;"
+            onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 18px 40px rgba(71,142,206,.45)';"
+            onmouseout="this.style.transform='';this.style.boxShadow='0 12px 32px rgba(71,142,206,.35)';">
+            Launch <i class="fas fa-rocket text-xs -rotate-45"></i>
+        </a>
+    </div>
+</div>
+
+<main class="pt-[63px] sm:pt-[70px]">
+
+<!-- ═══════════════════════════════════════════
+     HERO — DARK
+═══════════════════════════════════════════ -->
+<section class="relative bg-brandDark overflow-hidden sp">
+  <div class="absolute inset-0 pointer-events-none" style="background-image:radial-gradient(rgba(71,142,206,.13) 1px,transparent 1px);background-size:28px 28px;opacity:.5"></div>
+  <div class="absolute -top-48 -right-48 w-[clamp(300px,50vw,700px)] h-[clamp(300px,50vw,700px)] rounded-full bg-primary/[.07] blur-[120px] pointer-events-none"></div>
+  <div class="absolute bottom-0 -left-24 w-[clamp(200px,35vw,500px)] h-[clamp(200px,35vw,500px)] rounded-full bg-primary/[.04] blur-[80px] pointer-events-none"></div>
+  <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent origin-left" style="animation:lineH .9s ease .3s both"></div>
+  <div class="wrap relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div>
+        <h1 class="sr font-display shimmer-h-w text-[clamp(48px,7.5vw,120px)] mb-8 sm:mb-12" style="transition-delay:.08s">INITIATE<br>ASCENT.</h1>
+        <p class="sr text-white/45 text-base sm:text-lg leading-relaxed max-w-lg mb-10 sm:mb-14" style="transition-delay:.16s">
+          Your digital dominance begins with a single conversation. Every empire was built on one decisive move. Make yours today — our team responds in under 2 hours.
+        </p>
+      </div>
+      <div class="sr-r hidden lg:grid grid-cols-2 gap-4" style="transition-delay:.18s">
+        <div class="badge-float bg-white/[.05] border border-white/10 rounded-3xl p-6 col-span-2 flex items-center justify-between gap-4">
+          <div>
+            <div class="text-[9px] font-black uppercase tracking-[.35em] text-white/30 mb-2">What Happens Next</div>
+            <div class="text-white font-bold text-sm leading-relaxed">Our strategist reviews your submission and prepares a custom growth blueprint — delivered to your inbox within 2 hours.</div>
+          </div>
+          <div class="w-14 h-14 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0"><i class="fas fa-paper-plane text-primary text-xl"></i></div>
+        </div>
+        <div class="bg-white/[.04] border border-white/[.07] rounded-2xl p-5">
+          <div class="text-[9px] font-black uppercase tracking-[.3em] text-white/25 mb-2">Zero Lock-In</div>
+          <div class="font-display text-[clamp(22px,3vw,36px)] text-white">Month<br>to Month</div>
+        </div>
+        <div class="bg-primary/20 border border-primary/30 rounded-2xl p-5">
+          <div class="text-[9px] font-black uppercase tracking-[.3em] text-primary/60 mb-2">Avg ROAS Lift</div>
+          <div class="font-display text-[clamp(22px,3vw,36px)] text-primary">+92%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-white/[.03] to-transparent pointer-events-none"></div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FORM + SIDEBAR
+═══════════════════════════════════════════ -->
+<section class="sp bg-white relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none" style="background-image:radial-gradient(rgba(71,142,206,.045) 1px,transparent 1px);background-size:26px 26px"></div>
+  <div class="wrap relative z-10">
+    <div class="grid grid-cols-1 xl:grid-cols-[1fr_520px] 2xl:grid-cols-[1fr_600px] gap-12 xl:gap-20 items-start">
+
+      <!-- LEFT -->
+      <div>
+        <div class="sr mb-10 sm:mb-16">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Start Here</span>
+          <h2 class="font-display text-[clamp(38px,5.5vw,84px)] text-brandDark leading-[.9]">LET'S BUILD<br><span class="text-primary">TOGETHER.</span></h2>
+        </div>
+        <div class="sr space-y-6 mb-12 sm:mb-16" style="transition-delay:.1s">
+          <div class="mini-step"><div class="mini-step-num">01</div><div><div class="font-black text-sm text-brandDark mb-1">Submit Your Request</div><div class="text-brandDark/40 text-sm leading-relaxed">Fill in your details and vision. The more context, the sharper our response.</div></div></div>
+          <div class="w-px h-6 bg-gradient-to-b from-primary/20 to-transparent ml-4"></div>
+          <div class="mini-step"><div class="mini-step-num">02</div><div><div class="font-black text-sm text-brandDark mb-1">Strategy Session</div><div class="text-brandDark/40 text-sm leading-relaxed">We prepare a custom growth blueprint and schedule a call — within 2 hours.</div></div></div>
+          <div class="w-px h-6 bg-gradient-to-b from-primary/20 to-transparent ml-4"></div>
+          <div class="mini-step"><div class="mini-step-num">03</div><div><div class="font-black text-sm text-brandDark mb-1">Onboard in 48 Hours</div><div class="text-brandDark/40 text-sm leading-relaxed">Your dedicated manager activates your account. We go live, fast.</div></div></div>
+        </div>
+        <div class="sr space-y-3" style="transition-delay:.18s">
+          <p class="text-[9px] font-black uppercase tracking-[.4em] text-brandDark/30 mb-5">Prefer to reach out directly?</p>
+
+          <a href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com" target="_blank">
+          <div class="contact-item group">
+            <div class="contact-icon">
+            <i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="text-[9px] font-black uppercase tracking-[.25em] text-brandDark/30 mb-1">Email</div>
+              <div class="font-bold text-sm text-brandDark">sales@funnelplane.com</div>
+            </div>
+          <i class="fas fa-arrow-right ml-auto text-brandDark/20 text-xs group-hover:text-primary transition-colors -rotate-45"></i>
+        </div>
+          </a>
+
+           <a href="tel:+17703631301">
+          <div class="contact-item group">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i></div>
+              <div>
+              <div class="text-[9px] font-black uppercase tracking-[.25em] text-brandDark/30 mb-1">Phone</div>
+              <div class="font-bold text-sm text-brandDark"> +1 (770) 363-1301</div>
+              </div>
+          <i class="fas fa-arrow-right ml-auto text-brandDark/20 text-xs group-hover:text-primary transition-colors -rotate-45"></i>
+        </div>
+            </a>
+
+             <a href="https://www.instagram.com/funnel.plane/" target="_blank">
+          <div class="contact-item group">
+            <div class="contact-icon">
+              <i class="fab fa-instagram"></i></div>
+              <div>
+                  <div class="text-[9px] font-black uppercase tracking-[.25em] text-brandDark/30 mb-1">Instagram</div>
+                  <div class="font-bold text-sm text-brandDark">funnel.plane</div>
+              </div>
+              <i class="fas fa-arrow-right ml-auto text-brandDark/20 text-xs group-hover:text-primary transition-colors -rotate-45"></i>
+            </div>
+              </a>
+
+            <a href="https://www.linkedin.com/company/funnel-plane/" target="_blank">
+            <div class="contact-item group">
+            <div class="contact-icon">
+              <i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <div class="text-[9px] font-black uppercase tracking-[.25em] text-brandDark/30 mb-1">LinkedIn</div>
+                <div class="font-bold text-sm text-brandDark">Funnel Plane Inc.</div>
+              </div>
+          <i class="fas fa-arrow-right ml-auto text-brandDark/20 text-xs group-hover:text-primary transition-colors -rotate-45"></i>
+        </div>
+            </a>
+
+        </div>
+      </div>
+
+      <!-- RIGHT: FORM CARD -->
+      <div class="sr-r" style="transition-delay:.12s">
+        <div class="bg-white border border-gray-100 rounded-[28px] sm:rounded-[36px] shadow-2xl shadow-gray-100/80 overflow-hidden sticky top-28">
+          <div class="bg-brandDark px-7 sm:px-9 py-6 flex items-center justify-between">
+            <div><div class="text-[9px] font-black uppercase tracking-[.4em] text-primary/70 mb-1">Secure Submission</div><div class="text-white font-bold text-sm">Project Inquiry Form</div></div>
+            <div class="flex gap-2"><div class="w-2.5 h-2.5 rounded-full bg-red-400/50"></div><div class="w-2.5 h-2.5 rounded-full bg-yellow-400/50"></div><div class="w-2.5 h-2.5 rounded-full bg-emerald-400/50"></div></div>
+          </div>
+          <div class="p-7 sm:p-9">
+            <form id="contact-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="field-wrap"><label for="f-name">Legal Name</label>
+                  <input type="text" id="f-name" name="name" placeholder="John Doe" autocomplete="name">
+                </div>
+                <div class="field-wrap"><label for="f-email">Email Address</label>
+                  <input type="email" id="f-email" name="email" placeholder="john@brand.com" autocomplete="email">
+                </div>
+              </div>
+              <div class="field-wrap"><label for="f-company">Business / Company Name</label><input type="text" id="f-company" name="company" placeholder="Business"></div>
+              <div class="field-wrap">
+                <label for="f-service">Primary Service Interest</label>
+                <select id="f-service" name="service">
+                  <option value="" disabled selected>Select a service...</option>
+                  <option>Website Services</option>
+                  <!-- <option>Web Development</option> -->
+                  <option>Google Ads</option>
+                  <option>Meta Ads</option><option>TikTok Ads</option><option>SEO Engine</option>
+                  <option>AI Voice Agents</option><option>GHL Funnels</option><option>CRM Automation</option>
+                  <!-- <option>Business Incubator</option> -->
+                  <option>Social Media MGMT</option><option>Full Architecture</option>
+                </select>
+                <i class="fas fa-chevron-down select-arrow"></i>
+              </div>
+              <!-- <div class="field-wrap">
+                <label for="f-budget">Monthly Budget Range</label>
+                <select id="f-budget" name="budget">
+                  <option value="" disabled selected>Select your range...</option>
+                  <option>Under $2,000</option><option>$2,000 – $5,000</option><option>$5,000 – $15,000</option>
+                  <option>$15,000 – $50,000</option><option>$50,000+</option>
+                </select>
+                <i class="fas fa-chevron-down select-arrow"></i>
+              </div> -->
+              <div class="field-wrap"><label for="f-message">Vision Details</label><textarea id="f-message" name="message" rows="4" placeholder="Tell us about your project, goals, and what success looks like for you..."></textarea></div>
+              <label class="flex items-start gap-3 cursor-pointer group">
+                <div class="relative flex-shrink-0 mt-0.5">
+                  <input type="checkbox" id="f-consent" class="sr-only peer">
+                  <div class="w-5 h-5 rounded-md border-2 border-gray-200 peer-checked:bg-primary peer-checked:border-primary transition-all flex items-center justify-center">
+                    <i class="fas fa-check text-white text-[9px] opacity-0 peer-checked:opacity-100 transition-opacity" id="check-icon"></i>
+                  </div>
+                </div>
+                <span class="text-[11px] text-brandDark/40 leading-relaxed group-hover:text-brandDark/60 transition-colors">I agree to be contacted by Funnel Plane with my project blueprint. No spam, ever.</span>
+              </label>
+              <button type="submit" id="submit-btn"
+                class="cta-btn w-full bg-brandDark text-white py-5 rounded-2xl font-black text-[10px] uppercase tracking-[.3em]
+                       hover:bg-primary hover:shadow-xl hover:shadow-primary/20 hover:scale-[1.02]
+                       transition-all duration-400 flex items-center justify-center gap-3 mt-2">
+                <span class="shine"></span>
+                <span class="relative" id="btn-text">Send Request <i class="fas fa-paper-plane ml-1"></i></span>
+              </button>
+              <p class="text-[10px] text-center text-brandDark/25 font-medium"><i class="fas fa-lock mr-1"></i>Secure & confidential. We respond within 2 hours.</p>
+            </form>
+            <div class="success-screen" id="success-screen">
+              <div class="success-icon"><i class="fas fa-check"></i></div>
+              <h3 class="font-display text-3xl text-brandDark mb-3">Request Sent.</h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed max-w-xs">Your blueprint is being prepared. Expect a response within 2 hours — check your inbox.</p>
+              <div class="mt-8 flex gap-3 flex-wrap justify-center">
+                <span class="px-4 py-2 rounded-full border border-brandDark/10 text-[10px] font-black uppercase tracking-widest text-brandDark/35"><i class="fas fa-check mr-1 text-primary"></i>Submitted</span>
+                <span class="px-4 py-2 rounded-full border border-primary/20 bg-primary/5 text-[10px] font-black uppercase tracking-widest text-primary">Blueprint Incoming</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Calendar Date & Time -->
+    <section id="book">
+
+<div class="text-center mb-6 md:mb-8 px-4 w-full max-w-5xl 2xl:max-w-6xl mx-auto">
+  <h1 class="font-display font-black text-[clamp(28px,4vw,56px)] text-gray-900 mb-2">
+    Get the latest Info. <span class="text-primary">Book Your Call Today.</span>
+  </h1>
+  <p class="text-sm md:text-base text-gray-500">Get a free consultation and discover how we can scale your agency.</p>
+</div>
+
+<div class="card w-full max-w-5xl 2xl:max-w-6xl mx-auto overflow-hidden">
+  <div class="main-layout flex flex-col md:flex-row">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel w-full md:w-72 lg:w-80 p-6 md:p-8 flex-shrink-0">
+      <div class="mb-6">
+        <div class="w-12 h-12 md:w-14 md:h-14 mb-3">
+          <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-11 lg:h-12">
+        </div>
+        <p class="text-xs text-gray-400 uppercase tracking-widest font-medium">Discovery Call</p>
+      </div>
+      <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-5 leading-tight">Funnel Plane | Discovery Call</h2>
+      <div class="space-y-3 mb-6">
+        <div class="flex items-center gap-2 text-sm text-gray-600">
+          <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>30 Mins</span>
+        </div>
+        <div class="flex items-center gap-2 text-sm text-gray-600">
+          <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span id="cal-date-label">Thu, Mar 5, 2026</span>
+        </div>
+        <div class="items-center gap-2 text-sm text-gray-600 hidden" id="cal-left-time-row">
+          <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span id="cal-left-time-text"></span>
+        </div>
+        <div class="flex items-center gap-2 text-sm">
+          <svg class="w-4 h-4 flex-shrink-0 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <select class="text-sm text-primary font-medium bg-transparent border-none outline-none cursor-pointer">
+            <option>Any Available</option>
+            <option>Team Member 1</option>
+            <option>Team Member 2</option>
+          </select>
+        </div>
+      </div>
+      <p class="text-xs text-gray-500 leading-relaxed">
+        If you can't find an appointment that fits your schedule, feel free to call or SMS us at
+        <a href="tel:+17703631301" class="text-primary underline font-medium"> +1 (770) 363-1301</a>,
+        Monday–Friday, 8-8 EST. We're excited to speak with you!
+      </p>
+    </div>
+
+    <!-- RIGHT WRAPPER -->
+    <div class="cal-right-wrapper">
+
+      <!-- PANEL 1: Calendar + Time Slots -->
+      <div id="panel-calendar" class="cal-slide-panel slide-in flex flex-col md:flex-row">
+
+        <!-- Calendar -->
+        <div class="flex-1 p-6 md:p-8">
+          <h2 class="text-lg font-semibold text-gray-800 mb-5">Select Date & Time</h2>
+          <div class="flex items-center justify-between mb-5">
+            <button class="nav-btn" onclick="calChangeMonth(-1)">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <span class="text-sm font-semibold text-gray-800" id="cal-month-label">March 2026</span>
+            <button class="nav-btn active" onclick="calChangeMonth(1)">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+          <div class="grid grid-cols-7 mb-2">
+            <div class="text-xs text-gray-400 font-medium text-center py-1">Sun</div>
+            <div class="text-xs text-gray-400 font-medium text-center py-1">Mon</div>
+            <div class="text-xs text-gray-400 font-medium text-center py-1">Tue</div>
+            <div class="text-xs text-gray-400 font-medium text-center py-1">Wed</div>
+            <div class="text-xs text-gray-400 font-medium text-center py-1">Thu</div>
+            <div class="text-xs text-gray-400 font-medium text-center py-1">Fri</div>
+            <div class="text-xs text-gray-400 font-medium text-center py-1">Sat</div>
+          </div>
+          <div class="grid grid-cols-7 gap-y-1" id="cal-grid"></div>
+          <div class="mt-6">
+            <p class="text-sm font-medium text-gray-700 mb-2">Time zone</p>
+            <div class="relative">
+              <div class="absolute left-3 top-1/2 -translate-y-1/2">
+                <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <select class="timezone-select" id="cal-tz-select">
+                <option value="America/New_York">GMT-05:00 (EST)</option>
+                <option value="Asia/Karachi">GMT+05:00 Asia/Karachi (GMT+5)</option>
+                <option value="America/Los_Angeles">GMT-08:00 America/Los_Angeles (PST)</option>
+                <option value="Europe/London">GMT+00:00 Europe/London (GMT)</option>
+                <option value="Europe/Paris">GMT+01:00 Europe/Paris (CET)</option>
+                <option value="Asia/Dubai">GMT+04:00 Asia/Dubai (GST)</option>
+                <option value="Asia/Tokyo">GMT+09:00 Asia/Tokyo (JST)</option>
+                <option value="Australia/Sydney">GMT+11:00 Australia/Sydney (AEDT)</option>
+              </select>
+              <div class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
+                <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Time Slots -->
+        <div class="time-panel w-full md:w-52 lg:w-56 border-t md:border-t-0 md:border-l border-gray-100 p-6 md:p-8">
+        <div class="time-scroll overflow-y-auto max-h-96 md:max-h-[500px] space-y-2 pr-1" id="cal-time-slots"></div>
+        </div>
+
+      </div>
+
+      <!-- PANEL 2: Form -->
+      <div id="panel-form" class="cal-slide-panel slide-out-right" style="padding: 24px 28px;">
+
+        <div class="flex items-center gap-3 mb-5">
+          <button onclick="calShowCalendar()" class="nav-btn flex-shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <h2 class="text-lg font-semibold text-gray-800">Enter Details</h2>
+        </div>
+
+        <div class="rounded-xl p-4 mb-5 text-sm" style="background:var(--green-light);">
+          <p class="font-semibold text-gray-800" id="cal-form-slot"></p>
+          <p class="text-xs text-gray-500 mt-0.5" id="cal-form-tz"></p>
+        </div>
+
+        <div class="space-y-4">
+
+          <div>
+            <label class="text-sm font-medium text-gray-700 mb-1 block">Full Name <span class="text-red-500">*</span></label>
+            <input id="cal-f-name" type="text" placeholder="Full Name" class="cal-input">
+            <p class="cal-err-msg" id="cal-e-name">Please enter your full name.</p>
+          </div>
+
+          <div>
+            <label class="text-sm font-medium text-gray-700 mb-1 block">Email <span class="text-red-500">*</span></label>
+            <input id="cal-f-email" type="email" placeholder="Email" class="cal-input">
+            <p class="cal-err-msg" id="cal-e-email">Please enter a valid email address.</p>
+          </div>
+
+          <div>
+            <label class="text-sm font-medium text-gray-700 mb-1 block">Phone <span class="text-red-500">*</span></label>
+            <input id="cal-f-phone" maxlength="11" type="tel" placeholder="Phone" class="cal-input">
+            <p class="cal-err-msg" id="cal-e-phone">Please enter your phone number.</p>
+          </div>
+
+          <div>
+            <label class="text-sm font-medium text-gray-700 mb-1 block">What type of business do you have?<span class="text-red-500">*</span></label>
+            <div class="relative">
+              <select id="cal-f-agency" class="cal-input" style="appearance:none;padding-right:36px;">
+                <option value="">Select an option</option>
+                <option value="e-commerce">E-Commerce</option>
+                <option value="startup">Startup</option>
+                  <option value="service business">Service Business</option>
+                <option value="starting">Starting one</option>
+              </select>
+              <div class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
+                <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+            </div>
+            <p class="cal-err-msg" id="cal-e-agency">Please select an option.</p>
+          </div>
+
+          <div>
+            <label class="text-sm font-medium text-gray-700 mb-1 block">Business/Company Name <span class="text-red-500">*</span></label>
+            <input id="cal-f-company" type="text" placeholder="Business/Company Name" class="cal-input">
+            <p class="cal-err-msg" id="cal-e-company">Please enter your company name.</p>
+          </div>
+
+          <!-- <div>
+            <label class="text-sm font-medium text-gray-700 mb-1 block">Agency/Company Website <span class="text-red-500">*</span></label>
+            <input id="cal-f-website" type="text" placeholder="https://yourwebsite.com" class="cal-input">
+            <p class="cal-err-msg" id="cal-e-website">Please enter your website URL.</p>
+          </div> -->
+
+          <div>
+            <label class="text-sm font-medium text-gray-700 mb-1 block">Tell us about your business <span class="text-red-500">*</span></label>
+            <textarea id="cal-f-about" rows="3" placeholder="Tell us a bit about your agency..." class="cal-input"></textarea>
+            <p class="cal-err-msg" id="cal-e-about">Please tell us about your business.</p>
+          </div>
+
+          <div class="flex items-start gap-3 pt-1">
+            <input type="checkbox" id="cal-f-agree" class="mt-0.5 w-4 h-4 flex-shrink-0 cursor-pointer" style="accent-color:var(--green-dark);">
+            <label for="cal-f-agree" class="text-xs text-gray-500 leading-relaxed cursor-pointer">
+              I agree to the
+              <a href="privacy-policy.html" target="_blank" class="underline font-medium text-primary">Privacy Policy</a>
+              and
+              <a href="terms.html" target="_blank" class="underline font-medium text-primary">Terms of Service</a>.
+            </label>
+          </div>
+          <p class="cal-err-msg" id="cal-e-agree">You must agree to continue.</p>
+
+          <button onclick="calSubmitForm()" class="w-full py-3 rounded-xl text-white font-semibold text-sm transition-all duration-150 hover:opacity-90 active:scale-95" style="background:var(--green-dark);">
+            Schedule Meeting
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div id="cal-modal">
+  <div id="cal-modal-box">
+    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5" style="background:var(--green-light);">
+      <svg class="w-8 h-8" style="color:var(--green-dark)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+    </div>
+    <h3 class="text-xl font-bold text-gray-900 mb-2">Request Sent!</h3>
+    <p class="text-sm text-gray-500 mb-1">Your discovery call has been scheduled.</p>
+    <p class="text-sm font-semibold text-gray-700 mb-5" id="cal-modal-slot"></p>
+    <p class="text-xs text-gray-400 mb-6">We'll send a confirmation to your email shortly. We're excited to speak with you!</p>
+    <button onclick="calCloseModal()" class="w-full py-3 rounded-xl text-white font-semibold text-sm" style="background:var(--green-dark);">Done</button>
+  </div>
+</div>
+  </section>
+  <!-- ================================ -->
+
+<!-- ═══════════════════════════════════════════
+     WHY AGENCIES CHOOSE US
+═══════════════════════════════════════════ -->
+<section class="sp-md bg-brandDark relative overflow-hidden mt-16">
+  <div class="absolute inset-0 pointer-events-none" style="background-image:radial-gradient(rgba(71,142,206,.09) 1px,transparent 1px);background-size:26px 26px;opacity:.6"></div>
+  <div class="absolute top-0 left-0 w-[clamp(250px,40vw,550px)] h-[clamp(250px,40vw,550px)] rounded-full bg-primary/[.05] blur-[90px] pointer-events-none"></div>
+  <div class="wrap relative z-10">
+    <div class="text-center mb-12 sm:mb-18 sr">
+      <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">The Standard</span>
+      <h2 class="font-display text-[clamp(38px,6vw,84px)] text-white">WHY BUSINESS <span class="text-primary">CHOOSE US.</span></h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+      <div class="sr trust-card"><div class="w-11 h-11 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5"><i class="fas fa-bolt text-primary text-sm"></i></div><h4 class="font-black text-sm uppercase tracking-[.2em] text-white mb-3">48h Activation</h4><p class="text-white/35 text-sm leading-relaxed">From signed agreement to live campaign in under 48 hours. The fastest onboarding in the industry, guaranteed.</p></div>
+      <div class="sr trust-card" style="transition-delay:.06s"><div class="w-11 h-11 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5"><i class="fas fa-eye-slash text-primary text-sm"></i></div><h4 class="font-black text-sm uppercase tracking-[.2em] text-white mb-3">100% Dedicated</h4><p class="text-white/35 text-sm leading-relaxed"> Every report, dashboard, and deliverable is tailored exclusively to your business and goals.</p></div>
+      <div class="sr trust-card" style="transition-delay:.12s"><div class="w-11 h-11 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5"><i class="fas fa-chart-line text-primary text-sm"></i></div><h4 class="font-black text-sm uppercase tracking-[.2em] text-white mb-3">+92% Avg ROAS</h4><p class="text-white/35 text-sm leading-relaxed">Proven across 500+ business and 120+ industries. Not a projection — a documented result.</p></div>
+      <div class="sr trust-card" style="transition-delay:.18s"><div class="w-11 h-11 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5"><i class="fas fa-lock-open text-primary text-sm"></i></div><h4 class="font-black text-sm uppercase tracking-[.2em] text-white mb-3">Zero Lock-In</h4><p class="text-white/35 text-sm leading-relaxed">Month-to-month by design. Our results keep clients — not contracts. Most stay 2+ years by choice.</p></div>
+      <div class="sr trust-card" style="transition-delay:.24s"><div class="w-11 h-11 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5"><i class="fas fa-user-tie text-primary text-sm"></i></div><h4 class="font-black text-sm uppercase tracking-[.2em] text-white mb-3">Dedicated Manager</h4><p class="text-white/35 text-sm leading-relaxed">One person owns your account, knows your clients, and is reachable directly — not a ticket queue.</p></div>
+      <div class="sr trust-card" style="transition-delay:.30s"><div class="w-11 h-11 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-5"><i class="fas fa-shield-halved text-primary text-sm"></i></div><h4 class="font-black text-sm uppercase tracking-[.2em] text-white mb-3">Enterprise Security</h4><p class="text-white/35 text-sm leading-relaxed">Every build and campaign is secured to enterprise standards. Compliance, data protection, and peace of mind.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TESTIMONIALS
+═══════════════════════════════════════════ -->
+<section class="sp-md bg-white relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none" style="background-image:radial-gradient(rgba(71,142,206,.04) 1px,transparent 1px);background-size:26px 26px"></div>
+  <div class="wrap relative z-10">
+    <div class="text-center mb-12 sm:mb-18 sr">
+      <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Social Proof</span>
+      <h2 class="font-display text-[clamp(38px,6vw,84px)] text-brandDark">BUSINESS <span class="text-primary">TRUST US.</span></h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12 sm:mb-16">
+      <div class="sr bg-brandLight border border-primary/10 rounded-[24px] p-7 sm:p-8 flex flex-col justify-between"><div><div class="flex gap-0.5 mb-5"><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i></div><p class="text-brandDark/60 text-sm leading-relaxed mb-6">"Our leads tripled in 60 days. The team handled everything from ads to CRM — we just focused on closing deals."</p></div><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-black text-sm text-primary">JM</div><div><div class="font-black text-xs text-brandDark">James M.</div><div class="text-[10px] text-brandDark/35 uppercase tracking-wider font-bold">Apex Digital Agency</div></div></div></div>
+      <div class="sr bg-brandDark rounded-[24px] p-7 sm:p-8 flex flex-col justify-between" style="transition-delay:.08s"><div><div class="flex gap-0.5 mb-5"><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i></div><p class="text-white/50 text-sm leading-relaxed mb-6">"ROAS went from 1.8x to 4.1x in 60 days. No fluff, just results. Best decision we made for our growth."</p></div><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-primary/30 flex items-center justify-center font-black text-sm text-primary">SK</div><div><div class="font-black text-xs text-white">Sarah K.</div><div class="text-[10px] text-white/30 uppercase tracking-wider font-bold">Velocity Growth Co.</div></div></div></div>
+      <div class="sr bg-brandLight border border-primary/10 rounded-[24px] p-7 sm:p-8 flex flex-col justify-between" style="transition-delay:.16s"><div><div class="flex gap-0.5 mb-5"><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i><i class="fas fa-star text-primary text-xs"></i></div><p class="text-brandDark/60 text-sm leading-relaxed mb-6">"Onboarded within 48 hours and our first campaign was live immediately. The reporting is crystal clear and easy to understand."</p></div><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-black text-sm text-primary">RC</div><div><div class="font-black text-xs text-brandDark">Ryan C.</div><div class="text-[10px] text-brandDark/35 uppercase tracking-wider font-bold">Pinnacle Media</div></div></div></div>
+    </div>
+    <div class="sr grid grid-cols-2 lg:grid-cols-4 gap-4" style="transition-delay:.2s">
+      <div class="border border-gray-100 rounded-2xl p-6 text-center"><div class="font-display text-[clamp(32px,4vw,52px)] text-primary mb-1">500+</div><div class="text-[9px] font-black uppercase tracking-widest text-brandDark/30">Business Scaled</div></div>
+      <div class="border border-gray-100 rounded-2xl p-6 text-center"><div class="font-display text-[clamp(32px,4vw,52px)] text-brandDark mb-1">$30M+</div><div class="text-[9px] font-black uppercase tracking-widest text-brandDark/30">Ad Spend Managed</div></div>
+      <div class="border border-gray-100 rounded-2xl p-6 text-center"><div class="font-display text-[clamp(32px,4vw,52px)] text-primary mb-1">+92%</div><div class="text-[9px] font-black uppercase tracking-widest text-brandDark/30">Avg ROAS Lift</div></div>
+      <div class="border border-gray-100 rounded-2xl p-6 text-center"><div class="font-display text-[clamp(32px,4vw,52px)] text-brandDark mb-1">120+</div><div class="text-[9px] font-black uppercase tracking-widest text-brandDark/30">Industries</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FAQ
+═══════════════════════════════════════════ -->
+<section class="sp-md bg-brandDark relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none opacity-30" style="background-image:radial-gradient(rgba(71,142,206,.12) 1px,transparent 1px);background-size:22px 22px"></div>
+  <div class="wrap relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
+      <div class="sr lg:sticky lg:top-28 lg:self-start">
+        <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Pre-Flight Checks</span>
+        <h2 class="font-display text-[clamp(36px,5vw,72px)] text-white mb-7">QUESTIONS<br>ANSWERED.</h2>
+        <p class="text-white/35 text-sm sm:text-base leading-relaxed max-w-sm mb-8">Everything you need to know before submitting. Our team is also available for a direct call anytime.</p>
+        <a href="how-it-works.html" class="btn-luxury inline-flex">See Full Process <i class="fas fa-arrow-right text-[10px] -rotate-45"></i></a>
+      </div>
+      <a href="faq.html" class="group relative flex flex-col items-start justify-between w-full border border-brandDark/12 rounded-3xl p-7 sm:p-9 overflow-hidden transition-all duration-500 hover:border-primary/40 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 bg-white">
+        <div class="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" style="background-image:radial-gradient(rgba(71,142,206,.07) 1px,transparent 1px);background-size:20px 20px"></div>
+        <div class="absolute -bottom-10 -right-10 w-32 h-32 rounded-full bg-primary/10 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+        <div class="relative z-10 w-full">
+          <div class="w-12 h-12 rounded-2xl bg-brandDark group-hover:bg-primary transition-colors duration-400 flex items-center justify-center mb-6"><i class="fas fa-circle-question text-white text-base"></i></div>
+          <div class="font-black text-base sm:text-lg uppercase tracking-[.12em] text-brandDark mb-2">View Full FAQ</div>
+          <p class="text-brandDark/40 text-sm leading-relaxed mb-6">All your questions about Funnel Plane answered in one place.</p>
+          <div class="flex items-center gap-3"><span class="text-[10px] font-black uppercase tracking-widest text-primary">Browse All Questions</span><i class="fas fa-arrow-right text-primary text-[10px] -rotate-45 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300"></i></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FINAL CTA
+═══════════════════════════════════════════ -->
+<section class="sp bg-white overflow-hidden relative text-center">
+  <div class="absolute inset-0 pointer-events-none" style="background-image:radial-gradient(rgba(71,142,206,.055) 1px,transparent 1px);background-size:26px 26px"></div>
+  <div class="absolute inset-0 flex items-center justify-center pointer-events-none"><div class="w-[clamp(300px,60vw,800px)] h-[clamp(300px,60vw,800px)] rounded-full bg-primary/[.03] blur-[100px]"></div></div>
+  <div class="absolute top-8 left-8 w-6 h-6 border-l-2 border-t-2 border-primary/15 hidden sm:block"></div>
+  <div class="absolute top-8 right-8 w-6 h-6 border-r-2 border-t-2 border-primary/15 hidden sm:block"></div>
+  <div class="absolute bottom-8 left-8 w-6 h-6 border-l-2 border-b-2 border-primary/15 hidden sm:block"></div>
+  <div class="absolute bottom-8 right-8 w-6 h-6 border-r-2 border-b-2 border-primary/15 hidden sm:block"></div>
+  <div class="wrap relative z-10">
+    <div class="max-w-5xl mx-auto">
+      <div class="sr flex items-center justify-center gap-3 mb-8 sm:mb-14"><div class="w-10 h-px bg-primary/30"></div><span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60">Ready When You Are</span><div class="w-10 h-px bg-primary/30"></div></div>
+      <h2 class="sr font-display shimmer-h text-[clamp(44px,8.5vw,120px)] mb-8 sm:mb-12" style="transition-delay:.1s">ONE FORM.<br><span class="text-primary" style="-webkit-text-fill-color:#478ECE">INFINITE SCALE.</span></h2>
+      <p class="sr text-brandDark/40 text-base sm:text-lg font-medium italic max-w-lg mx-auto mb-12 sm:mb-16" style="transition-delay:.2s">48-hour onboarding. Zero lock-in.<br class="hidden sm:block">Your brand. Our engine.</p>
+      <div class="sr flex flex-col sm:flex-row gap-4 items-center justify-center" style="transition-delay:.3s">
+        <a href="#contact-form" class="cta-btn w-full sm:w-auto inline-flex items-center justify-center gap-4 bg-brandDark text-white px-10 sm:px-14 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:bg-primary hover:shadow-2xl hover:shadow-primary/25 hover:scale-105 transition-all duration-500"><span class="shine"></span><span class="relative">Start Your Project</span><i class="fas fa-arrow-right relative -rotate-45"></i></a>
+        <a href="how-it-works.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 border border-brandDark/15 text-brandDark/55 px-10 sm:px-12 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:border-primary hover:text-primary transition-all duration-300">How It Works</a>
+      </div>
+      <div class="sr mt-12 sm:mt-16 flex flex-wrap items-center justify-center gap-5 sm:gap-10" style="transition-delay:.4s">
+        <div class="flex items-center gap-2"><i class="fas fa-lock text-primary/35 text-xs"></i><span class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">No Contract</span></div>
+        <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+        <div class="flex items-center gap-2"><i class="fas fa-bolt text-primary/35 text-xs"></i><span class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">48h Onboard</span></div>
+        <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+        <div class="flex items-center gap-2"><i class="fas fa-eye-slash text-primary/35 text-xs"></i><span class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">Fully Transparency</span></div>
+        <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+        <div class="flex items-center gap-2"><i class="fas fa-star text-primary/35 text-xs"></i><span class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">500+ Business</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-[#0A0D10] pt-16 pb-8 text-white font-sans relative">
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.5fr_1.5fr] gap-8 mb-12">
+            <div class="flex flex-col gap-8">
+                <div class="flex flex-col items-start gap-4"><img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-12"><p class="text-[9px] font-bold tracking-[0.4em] uppercase text-gray-300 ml-1">Funnel Plane</p></div>
+                <div class="flex gap-3">
+                    <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]"><div class="text-[#3c4043] font-sans font-medium text-[11px] leading-tight flex flex-col items-start w-full"><span class="flex items-center gap-1 font-bold text-[#4285F4] text-[13px]">Google</span><span>Partner</span></div></div>
+                    <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[120px] h-[48px]"><div class="text-[#3c4043] font-sans font-medium text-[10px] leading-tight flex flex-col items-start w-full"><span class="flex items-center gap-1 font-bold text-[#0668E1] text-[15px]"><i class="fab fa-meta text-[#0668E1]"></i> Meta</span><span>Business Partner</span></div></div>
+                </div>
+            </div>
+            <div><h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Architecture</h4><ul class="space-y-4 text-[13.5px] text-gray-400 font-medium"><li><a href="index.html" class="hover:text-white transition-colors">Home</a></li><li><a href="how-it-works.html" class="hover:text-white transition-colors">How It Works</a></li><li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li><li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li><li><a href="get-started.html" class="hover:text-white transition-colors">Get Started</a></li></ul></div>
+            <div><h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Performance</h4><ul class="space-y-4 text-[13.5px] text-gray-400 font-medium"><li><a href="google-ads.html" class="hover:text-white transition-colors">Google Ads</a></li><li><a href="meta-ads.html" class="hover:text-white transition-colors">Meta Ads</a></li><li><a href="tiktok-ads.html" class="hover:text-white transition-colors">TikTok Ads</a></li><li><a href="seo.html" class="hover:text-white transition-colors">SEO Engine</a></li></ul></div>
+            <div><h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Infrastructure</h4><ul class="space-y-4 text-[13.5px] text-gray-400 font-medium"><li><a href="web-services.html" class="hover:text-white transition-colors">Website Services</a></li><li><a href="ai-voice.html" class="hover:text-white transition-colors">AI Voice Agents</a></li><li><a href="ghl-funnels.html" class="hover:text-white transition-colors">GHL Funnels</a></li><li><a href="crm-automation.html" class="hover:text-white transition-colors">CRM Automation</a></li>
+              <!-- <li><a href="incubator.html" class="hover:text-white transition-colors">Business Incubator</a></li> -->
+              <li><a href="social-media.html" class="hover:text-white transition-colors">Social Media Management</a></li></ul></div>
+            <div><h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">Global Command</h4><ul class="space-y-4 text-[13.5px] text-[#f2f2f2] font-medium tracking-wide"><li><a href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com" target="_blank" class="hover:text-[#478ECE] transition-colors">sales@funnelplane.com</a></li><li><a href="tel:+17703631301" class="hover:text-[#478ECE] transition-colors"> +1 (770) 363-1301</a></li></ul></div>
+        </div>
+        <div class="h-px w-full bg-[#478ECE]/30 mb-8"></div>
+        <div class="flex justify-end gap-5 mb-8 text-2xl text-white">
+      <a href="https://www.instagram.com/funnel.plane/" target="_blank" class="hover:text-[#478ECE] transition-colors"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/company/funnel-plane" target="_blank" class="hover:text-[#478ECE] transition-colors"><i class="fab fa-linkedin"></i></a>
+      <a href="https://twitter.com/funnelplane" target="_blank" class="hover:text-[#478ECE] transition-colors"><i class="fab fa-x-twitter"></i></a>
+    </div>
+        <div class="h-px w-full bg-[#478ECE]/30 mb-6"></div>
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-gray-400 text-[12.5px] font-medium tracking-wide">© 2026 Funnel Plane Inc. Engineered for Domination</p>
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12.5px] text-gray-400 font-medium tracking-wide">
+                <a href="index.html" class="hover:text-white transition">Home</a>
+                <a href="services.html" class="hover:text-white transition">Services</a>
+                <a href="how-it-works.html" class="hover:text-white transition">How It Works</a>
+                <a href="blog.html" class="hover:text-white transition">Blog</a>
+                <a href="faq.html" class="hover:text-white transition">FAQ</a>
+                <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- GET-STARTED  -->
+<script>
+(function(){
+
+  /* ── Scroll reveal ── */
+  const revObs = new IntersectionObserver((entries, obs) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.sr,.sr-l,.sr-r').forEach(el => revObs.observe(el));
+
+  /* ── Custom checkbox ── */
+  const checkbox = document.getElementById('f-consent');
+  const checkIco = document.getElementById('check-icon');
+  if(checkbox && checkIco){
+    checkbox.addEventListener('change', () => {
+      checkIco.style.opacity = checkbox.checked ? '1' : '0';
+    });
+  }
+
+  /* ── Form submission ── */
+const form       = document.getElementById('contact-form');
+const submitBtn  = document.getElementById('submit-btn');
+const btnText    = document.getElementById('btn-text');
+const successScr = document.getElementById('success-screen');
+
+if(form){
+
+  const name    = document.getElementById('f-name');
+  const email   = document.getElementById('f-email');
+  const company = document.getElementById('f-company');
+  const service = document.getElementById('f-service');
+  const message = document.getElementById('f-message');
+  const consent = document.getElementById('f-consent');
+
+  function validateEmail(email){
+    return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+  }
+
+  function showError(el){
+    el.style.borderColor = '#f26585';
+    el.style.boxShadow   = '0 0 0 4px rgba(242,101,133,.1)';
+
+    setTimeout(()=>{
+      el.style.borderColor = '';
+      el.style.boxShadow   = '';
+    },2000);
+  }
+
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+
+    let valid = true;
+
+    if(!name.value.trim()){
+      showError(name);
+      valid = false;
+    }
+
+    if(!validateEmail(email.value.trim())){
+      showError(email);
+      valid = false;
+    }
+
+    if(!company.value.trim()){
+      showError(company);
+      valid = false;
+    }
+
+    if(!service.value){
+      showError(service);
+      valid = false;
+    }
+
+    if(message.value.trim().length < 15){
+      showError(message);
+      valid = false;
+    }
+
+    if(!consent.checked){
+      consent.parentElement.style.outline = "2px solid #f26585";
+      consent.parentElement.style.borderRadius = "6px";
+
+      setTimeout(()=>{
+        consent.parentElement.style.outline = "";
+      },2000);
+
+      valid = false;
+    }
+
+    if(!valid) {
+      return;
+    } else {
+       const formData = new FormData(form);
+
+    const data = Object.fromEntries(formData.entries());
+
+    const response = await fetch("https://api.funnelplane.com/send-email", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
+    });
+
+    const result = await response.text();
+    fbq('track', 'Contact');
+    // console.log(result);
+    }
+
+    submitBtn.disabled = true;
+    btnText.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Sending...';
+
+    setTimeout(()=>{
+      form.style.display = 'none';
+      successScr.classList.add('show');
+    },1600);
+  });
+
+  /* Live input feedback */
+  form.querySelectorAll('input, select, textarea').forEach(el=>{
+    el.addEventListener('input', function(){
+
+      if(this.id === "f-email"){
+        if(validateEmail(this.value.trim())){
+          this.style.borderColor = 'rgba(71,142,206,.4)';
+        }
+      } else if(this.value.trim()){
+        this.style.borderColor = 'rgba(71,142,206,.4)';
+      }
+
+    });
+  });
+
+}
+
+  /* ── Smooth scroll ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if(target){ e.preventDefault(); target.scrollIntoView({ behavior:'smooth', block:'start' }); }
+    });
+  });
+
+})();
+
+// Calendar & Time Slot Logic
+
+(function() {
+  const CAL_MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const CAL_DAYS   = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+
+  const _today = new Date();
+  let calDate   = new Date(_today.getFullYear(), _today.getMonth(), 1);
+  let calSelDay = _today.getDate();
+  let calSelTime  = null;
+
+  const CAL_SLOTS = [
+    '08:00 AM',
+    '08:30 AM',
+    '09:00 AM',
+    '09:30 AM',
+    '10:00 AM',
+    '10:30 AM',
+    '11:00 AM',
+    '11:30 AM',
+    '12:00 PM',
+    '12:30 PM',
+    '01:00 PM',
+    '01:30 PM',
+    '02:00 PM',
+    '02:30 PM',
+    '03:00 PM',
+    '03:30 PM',
+    '04:00 PM',
+    '04:30 PM',
+    '05:00 PM',
+    '05:30 PM',
+    '06:00 PM',
+    '06:30 PM',
+    '07:00 PM',
+    '07:30 PM',
+    '08:00 PM'
+  ];
+
+  function calRender() {
+    const grid  = document.getElementById('cal-grid');
+    grid.innerHTML = '';
+    const year  = calDate.getFullYear();
+    const month = calDate.getMonth();
+    document.getElementById('cal-month-label').textContent = `${CAL_MONTHS[month]} ${year}`;
+    const firstDay    = new Date(year, month, 1).getDay();
+    const daysInMonth = new Date(year, month + 1, 0).getDate();
+    const today       = new Date();
+    const todayMid    = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+
+    for (let i = 0; i < firstDay; i++) {
+      const e = document.createElement('div');
+      e.className = 'text-center py-1';
+      grid.appendChild(e);
+    }
+    for (let d = 1; d <= daysInMonth; d++) {
+      const cell   = document.createElement('div');
+      cell.className = 'text-center py-1';
+      const btn    = document.createElement('div');
+      const isPast = new Date(year, month, d) < todayMid;
+      const isToday   = d === today.getDate() && month === today.getMonth() && year === today.getFullYear();
+      const isSel  = d === calSelDay && month === calDate.getMonth();
+      btn.className = 'day-btn';
+      if (isSel)              btn.classList.add('selected');
+      else if (isPast && !isToday) btn.classList.add('disabled');
+      else if (isToday)       btn.classList.add('today');
+      btn.textContent = d;
+      if (!isPast || isToday) {
+        btn.addEventListener('click', () => {
+          calSelDay = d;
+          calSetDateLabel(year, month, d);
+          calRender();
+        });
+      }
+      cell.appendChild(btn);
+      grid.appendChild(cell);
+    }
+  }
+
+  function calSetDateLabel(year, month, day) {
+    const d = new Date(year, month, day);
+    document.getElementById('cal-date-label').textContent =
+      `${CAL_DAYS[d.getDay()]}, ${CAL_MONTHS[month]} ${day}, ${year}`;
+  }
+
+  function calRenderSlots() {
+    const c = document.getElementById('cal-time-slots');
+    c.innerHTML = '';
+    CAL_SLOTS.forEach(t => {
+      const btn = document.createElement('div');
+      btn.className = 'time-btn';
+      btn.textContent = t;
+      btn.addEventListener('click', () => { calSelTime = t; calOpenForm(t); });
+      c.appendChild(btn);
+    });
+  }
+
+  // exposed globally for onclick
+  window.calChangeMonth = function(dir) {
+    calDate.setMonth(calDate.getMonth() + dir);
+    calSelDay = null;
+    calRender();
+  };
+
+  window.calOpenForm = function(time) {
+    const dateText = document.getElementById('cal-date-label').textContent;
+    const tz       = document.getElementById('cal-tz-select').value;
+    document.getElementById('cal-form-slot').textContent  = `${dateText} · ${time}`;
+    document.getElementById('cal-form-tz').textContent    = tz;
+    document.getElementById('cal-modal-slot').textContent = `${dateText} at ${time}`;
+
+    // Show time in left panel
+    const row = document.getElementById('cal-left-time-row');
+    document.getElementById('cal-left-time-text').textContent = time;
+    row.classList.remove('hidden');
+    row.classList.add('flex');
+
+    document.getElementById('panel-calendar').className = 'cal-slide-panel slide-out-left ';
+    document.getElementById('panel-form').className     = 'cal-slide-panel slide-in';
+  };
+
+  window.calShowCalendar = function() {
+    document.getElementById('panel-calendar').className = 'cal-slide-panel slide-in flex flex-col md:flex-row';
+    document.getElementById('panel-form').className     = 'cal-slide-panel slide-out-right';
+  };
+
+  // window.calSubmitForm = function() {
+  //   let valid = true;
+
+  //   const checks = [
+  //     { id:'cal-f-name',    err:'cal-e-name',    fn: v => v.trim().length > 1 },
+  //     { id:'cal-f-email',   err:'cal-e-email',   fn: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) },
+  //     { id:'cal-f-phone',   err:'cal-e-phone',   fn: v => v.trim().length > 5 },
+  //     { id:'cal-f-agency',  err:'cal-e-agency',  fn: v => v !== '' },
+  //     { id:'cal-f-company', err:'cal-e-company', fn: v => v.trim().length > 0 },
+  //     { id:'cal-f-website', err:'cal-e-website', fn: v => v.trim().length > 3 },
+  //     { id:'cal-f-about',   err:'cal-e-about',   fn: v => v.trim().length > 5 },
+  //   ];
+
+  //   checks.forEach(({ id, err, fn }) => {
+  //     const el    = document.getElementById(id);
+  //     const errEl = document.getElementById(err);
+  //     if (!el || !errEl) return;
+  //     if (!fn(el.value)) {
+  //       el.classList.add('inp-err');
+  //       errEl.classList.add('show');
+  //       valid = false;
+  //     } else {
+  //       el.classList.remove('inp-err');
+  //       errEl.classList.remove('show');
+  //     }
+  //   });
+
+  //   const agree    = document.getElementById('cal-f-agree');
+  //   const agreeErr = document.getElementById('cal-e-agree');
+  //   if (!agree.checked) { agreeErr.classList.add('show'); valid = false; }
+  //   else                { agreeErr.classList.remove('show'); }
+
+  //   if (!valid) return;
+
+  //   const modal = document.getElementById('cal-modal');
+  //   modal.classList.add('open');
+  //   requestAnimationFrame(() => modal.classList.add('visible'));
+  // };
+
+
+  window.calSubmitForm = async function() {
+  let valid = true;
+
+  // Validation checks
+  const checks = [
+    { id:'cal-f-name',    err:'cal-e-name',    fn: v => v.trim().length > 1 },
+    { id:'cal-f-email',   err:'cal-e-email',   fn: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) },
+    { id:'cal-f-phone',   err:'cal-e-phone',   fn: v => v.trim().length > 5 },
+    { id:'cal-f-agency',  err:'cal-e-agency',  fn: v => v !== '' },
+    { id:'cal-f-company', err:'cal-e-company', fn: v => v.trim().length > 0 },
+    { id:'cal-f-about',   err:'cal-e-about',   fn: v => v.trim().length > 5 },
+  ];
+
+  checks.forEach(({ id, err, fn }) => {
+    const el    = document.getElementById(id);
+    const errEl = document.getElementById(err);
+    if (!el || !errEl) return;
+    if (!fn(el.value)) {
+      el.classList.add('inp-err');
+      errEl.classList.add('show');
+      valid = false;
+    } else {
+      el.classList.remove('inp-err');
+      errEl.classList.remove('show');
+    }
+  });
+
+  const agree    = document.getElementById('cal-f-agree');
+  const agreeErr = document.getElementById('cal-e-agree');
+  if (!agree.checked) { agreeErr.classList.add('show'); valid = false; }
+  else                { agreeErr.classList.remove('show'); }
+
+  if (!valid) return;
+
+  // Get form values
+  const name    = document.getElementById('cal-f-name').value;
+  const email   = document.getElementById('cal-f-email').value;
+  const phone   = document.getElementById('cal-f-phone').value;
+  const agency  = document.getElementById('cal-f-agency').value;
+  const company = document.getElementById('cal-f-company').value;
+  const about   = document.getElementById('cal-f-about').value;
+  const timezone= document.getElementById('cal-tz-select').value;
+
+  // Use selected date/time from your calendar logic
+  const date = document.getElementById('cal-date-label').textContent;
+  const time = calSelTime;
+
+  // Prepare data
+  const data = { name, email, phone, agency, company, about, date, time, timezone };
+
+  try {
+    // Send POST request to backend
+    const res = await fetch("https://api.funnelplane.com/book-appointment", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    });
+
+    if(res.ok){
+      fbq('track', 'Lead');
+      // Show success modal
+      const modal = document.getElementById('cal-modal');
+      modal.classList.add('open');
+      requestAnimationFrame(() => modal.classList.add('visible'));
+      document.getElementById('cal-modal-slot').textContent = `${date} at ${time}`;
+    } else {
+      alert("Failed to book appointment. Please try again.");
+    }
+  } catch(err){
+    console.error(err);
+    alert("Something went wrong! Check console.");
+  }
+};
+
+  window.calCloseModal = function() {
+    const modal = document.getElementById('cal-modal');
+    modal.classList.remove('visible');
+    setTimeout(() => modal.classList.remove('open'), 300);
+
+    ['cal-f-name','cal-f-email','cal-f-phone','cal-f-company','cal-f-website','cal-f-about'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) { el.value = ''; el.classList.remove('inp-err'); }
+    });
+    const ag = document.getElementById('cal-f-agency');
+    if (ag) ag.value = '';
+    const cb = document.getElementById('cal-f-agree');
+    if (cb) cb.checked = false;
+    ['cal-e-name','cal-e-email','cal-e-phone','cal-e-agency','cal-e-company','cal-e-website','cal-e-about','cal-e-agree']
+      .forEach(id => { const el = document.getElementById(id); if (el) el.classList.remove('show'); });
+
+    calShowCalendar();
+  };
+
+  document.getElementById('cal-modal').addEventListener('click', function(e) {
+    if (e.target === this) calCloseModal();
+  });
+
+  function calSyncHeight() {
+    const wrapper = document.querySelector('.cal-right-wrapper');
+    const activePanel = document.querySelector('.cal-slide-panel.slide-in');
+    if (wrapper && activePanel) {
+      wrapper.style.height = activePanel.scrollHeight + 'px';
+      wrapper.style.minHeight = activePanel.scrollHeight + 'px';
+    }
+  }
+
+  const origOpenForm = window.calOpenForm;
+  window.calOpenForm = function(time) {
+    origOpenForm(time);
+    setTimeout(calSyncHeight, 50);
+  };
+
+  const origShowCal = window.calShowCalendar;
+  window.calShowCalendar = function() {
+    origShowCal();
+    setTimeout(calSyncHeight, 50);
+  };
+
+  setTimeout(calSyncHeight, 100);
+
+  // Init
+  calRender();
+  calRenderSlots();
+  calSetDateLabel(_today.getFullYear(), _today.getMonth(), _today.getDate());
+})();
+
+</script>
+
+<script src="js/consolidated.js"></script>
+
+</body>
+</html>

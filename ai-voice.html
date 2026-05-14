@@ -1,0 +1,2420 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+ <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Voice Agents | Funnel Plane</title>
+<link rel="icon" type="image/png" href="/assets/funnel-plane-logo.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://funnelplane.com/ai-voice" />
+<meta property="og:title" content="Funnel Plane | AI Voice Agents" />
+<meta property="og:description" content="Intelligent AI voice agents that qualify, nurture, and convert your leads 24/7 — so your team can focus on closing deals." />
+<meta property="og:image" content="https://funnelplane.com/assets/funnel-plane-logo.png" />
+<meta property="og:site_name" content="Funnel Plane" />
+<meta name="description" content="Intelligent AI voice agents that qualify, nurture, and convert your leads 24/7 — so your team can focus on closing deals." />
+<meta name="keywords" content="AI voice agents, inbound call automation, AI lead qualification, automated calling, business phone automation">
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Funnel Plane" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#478ECE",
+            brandDark: "#0F172A",
+            brandBlue: "#2B6DAE",
+            brandLight: "#F8FBFF",
+          },
+        },
+      },
+    };
+  </script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      font-family: "Inter", sans-serif;
+      overflow-x: hidden;
+      background: #fff;
+      color: #0f172a;
+    }
+
+    /* ── Display font ── */
+    .fd {
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.04em;
+      line-height: 0.88;
+    }
+
+    /* ── Spacing ── */
+    .sp {
+      padding-top: clamp(64px, 9vw, 160px);
+      padding-bottom: clamp(64px, 9vw, 160px);
+    }
+
+    .sp-md {
+      padding-top: clamp(48px, 7vw, 120px);
+      padding-bottom: clamp(48px, 7vw, 120px);
+    }
+
+    .sp-sm {
+      padding-top: clamp(32px, 5vw, 80px);
+      padding-bottom: clamp(32px, 5vw, 80px);
+    }
+
+    .wrap {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding-left: clamp(20px, 5vw, 80px);
+      padding-right: clamp(20px, 5vw, 80px);
+    }
+
+    @media (min-width: 2560px) {
+      .wrap {
+        max-width: 2000px;
+      }
+    }
+
+    /* ── Keyframes ── */
+    @keyframes lineH {
+      from {
+        transform: scaleX(0);
+      }
+
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: 200% center;
+      }
+
+      100% {
+        background-position: -200% center;
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(71, 142, 206, 0.55);
+      }
+
+      70% {
+        box-shadow: 0 0 0 14px rgba(71, 142, 206, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(71, 142, 206, 0);
+      }
+    }
+
+    @keyframes pulseGreen {
+      0% {
+        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.5);
+      }
+
+      70% {
+        box-shadow: 0 0 0 12px rgba(52, 211, 153, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0);
+      }
+    }
+
+    @keyframes floatY {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    @keyframes floatSm {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-7px);
+      }
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes scrollL {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes soundWave {
+
+      0%,
+      100% {
+        transform: scaleY(0.18);
+      }
+
+      15% {
+        transform: scaleY(0.9);
+      }
+
+      30% {
+        transform: scaleY(0.45);
+      }
+
+      45% {
+        transform: scaleY(1);
+      }
+
+      60% {
+        transform: scaleY(0.3);
+      }
+
+      75% {
+        transform: scaleY(0.75);
+      }
+    }
+
+    @keyframes waveRipple {
+      0% {
+        transform: scale(1);
+        opacity: 0.5;
+      }
+
+      100% {
+        transform: scale(2.4);
+        opacity: 0;
+      }
+    }
+
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+
+      to {
+        width: 100%;
+      }
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @keyframes gradShift {
+
+      0%,
+      100% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+    /* ── Scroll reveal ── */
+    .sr {
+      opacity: 0;
+      transform: translateY(40px);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sr-l {
+      opacity: 0;
+      transform: translateX(-50px);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sr-r {
+      opacity: 0;
+      transform: translateX(50px);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sr.on,
+    .sr-l.on,
+    .sr-r.on {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── Shimmer text ── */
+    .shim-w {
+      background: linear-gradient(115deg,
+          #fff 15%,
+          #478ece 35%,
+          #fff 50%,
+          #a3d0f0 70%,
+          #fff 85%);
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+
+    .shim-d {
+      background: linear-gradient(115deg,
+          #0f172a 15%,
+          #478ece 35%,
+          #0f172a 50%,
+          #478ece 70%,
+          #0f172a 85%);
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+
+    /* ── Navbar styles ── */
+    .nav-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: #0f172a;
+      text-decoration: none;
+      transition: color 0.25s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-link:hover {
+      color: #478ece;
+    }
+
+    .nav-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #478ece 0%, #2b6dae 100%);
+      color: #fff;
+      padding: 10px 22px;
+      border-radius: 100px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(71, 142, 206, 0.35);
+      transition:
+        transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.3s;
+    }
+
+    .nav-cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px rgba(71, 142, 206, 0.45);
+    }
+
+    .dropdown-wrap {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .dropdown-panel {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.12),
+        0 0 0 1px rgba(0, 0, 0, 0.06);
+      padding: 20px 16px;
+      min-width: 600px;
+    }
+
+    .dropdown-panel a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #374151;
+      text-decoration: none;
+      transition:
+        background 0.2s,
+        color 0.2s;
+    }
+
+    .dropdown-panel a:hover {
+      background: #f8fbff;
+      color: #478ece;
+    }
+
+    .icon-wrap {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(71, 142, 206, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: #478ece;
+      flex-shrink: 0;
+    }
+
+    /* Mobile menu */
+    #mobile-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 199;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    #mobile-backdrop.active {
+      display: block;
+      opacity: 1;
+    }
+
+    #mobile-menu {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(360px, 100vw);
+      background: #fff;
+      z-index: 200;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -20px 0 60px rgba(0, 0, 0, 0.15);
+    }
+
+    #mobile-menu.open {
+      transform: translateX(0);
+    }
+
+    #mobile-services-list {
+      display: none;
+    }
+
+    #mobile-services-list.open {
+      display: block;
+    }
+
+    .mobile-link {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #0f172a;
+      text-decoration: none;
+      transition:
+        background 0.2s,
+        color 0.2s;
+      cursor: pointer;
+      border: none;
+      background: none;
+      width: 100%;
+      text-align: left;
+    }
+
+    .mobile-link:hover {
+      background: #f8fbff;
+      color: #478ece;
+    }
+
+    .mobile-nav-link {
+      border-radius: 12px;
+      margin-bottom: 2px;
+    }
+
+    .chevron-icon {
+      transition: transform 0.3s;
+    }
+
+    .chevron-icon.rotated {
+      transform: rotate(180deg);
+    }
+
+    /* ── Buttons ── */
+    .btn-lux {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #0f172a;
+      color: #fff;
+      padding: 13px 28px;
+      border-radius: 100px;
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      text-decoration: none;
+      transition:
+        background 0.3s,
+        box-shadow 0.3s,
+        transform 0.3s;
+    }
+
+    .btn-lux:hover {
+      background: #478ece;
+      box-shadow: 0 14px 36px rgba(71, 142, 206, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      border: 1.5px solid rgba(15, 23, 42, 0.15);
+      color: rgba(15, 23, 42, 0.55);
+      padding: 13px 28px;
+      border-radius: 100px;
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      text-decoration: none;
+      transition:
+        border-color 0.3s,
+        color 0.3s;
+    }
+
+    .btn-outline:hover {
+      border-color: #478ece;
+      color: #478ece;
+    }
+
+    /* ── Glow cards ── */
+    .gcard {
+      position: relative;
+      overflow: hidden;
+      transition:
+        transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.5s,
+        border-color 0.4s;
+    }
+
+    .gcard::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%),
+          rgba(71, 142, 206, 0.13),
+          transparent 55%);
+      opacity: 0;
+      transition: opacity 0.4s;
+      pointer-events: none;
+    }
+
+    .gcard:hover::before {
+      opacity: 1;
+    }
+
+    .gcard:hover {
+      transform: translateY(-6px);
+    }
+
+    /* ── Sound wave bars ── */
+    .wave-bar {
+      width: clamp(3px, 0.4vw, 5px);
+      border-radius: 999px;
+      background: #478ece;
+      transform-origin: bottom center;
+      animation: soundWave var(--dur, 1s) ease-in-out var(--delay, 0s) infinite;
+    }
+
+    .wave-bar-sm {
+      width: clamp(2px, 0.25vw, 3px);
+      border-radius: 999px;
+      background: rgba(71, 142, 206, 0.35);
+      transform-origin: bottom center;
+      animation: soundWave var(--dur, 1s) ease-in-out var(--delay, 0s) infinite;
+    }
+
+    /* ── Waveform ripple ── */
+    .ripple {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1.5px solid rgba(71, 142, 206, 0.3);
+      animation: waveRipple 3s ease-out infinite;
+      pointer-events: none;
+    }
+
+    /* ── Call transcript card ── */
+    .transcript-line {
+      opacity: 0;
+      animation: fadeSlideUp 0.5s ease forwards;
+    }
+
+    /* ── Scrolling text strip ── */
+    .scroll-strip {
+      display: flex;
+      width: max-content;
+      animation: scrollL 30s linear infinite;
+    }
+
+    .scroll-strip:hover {
+      animation-play-state: paused;
+    }
+
+    /* ── Process card hover ── */
+    .pcard {
+      transition:
+        background 0.35s,
+        border-color 0.35s,
+        transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .pcard:hover {
+      background: rgba(71, 142, 206, 0.04);
+      border-color: rgba(71, 142, 206, 0.3);
+      transform: translateY(-4px);
+    }
+
+    /* ── Float ── */
+    .fl1 {
+      animation: floatY 5s ease-in-out infinite;
+    }
+
+    .fl2 {
+      animation: floatSm 4s ease-in-out 1.3s infinite;
+    }
+
+    /* ── CTA shine ── */
+    .cta-shine {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-shine .shine {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(105deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.18) 50%,
+          transparent 70%);
+      transform: translateX(-110%);
+      transition: transform 0.65s ease;
+    }
+
+    .cta-shine:hover .shine {
+      transform: translateX(110%);
+    }
+
+    /* ── Comparison ── */
+    .crow {
+      transition: background 0.25s;
+    }
+
+    .crow:hover {
+      background: rgba(71, 142, 206, 0.04);
+    }
+
+    /* ── Grad bg animated ── */
+    .grad-bg {
+      background: linear-gradient(135deg,
+          #0f172a 0%,
+          #0d1f35 50%,
+          #0f172a 100%);
+      background-size: 200% 200%;
+      animation: gradShift 8s ease infinite;
+    }
+  </style>
+  <link rel="stylesheet" href="css/consolidated.css" />
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '909558625234617');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" src="https://www.facebook.com/tr?id=909558625234617&ev=PageView
+&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+
+<body class="bg-white text-brandDark selection:bg-primary/20 selection:text-primary">
+  <!-- Global Header -->
+  <header id="navbar"
+    class="fixed top-0 left-0 w-full z-[100] py-3 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+    <!-- 3-column grid: [logo] [nav-center] [cta+burger] -->
+    <div class="max-w-[1600px] mx-auto px-6 lg:px-14" style="
+          display: grid;
+          grid-template-columns: auto 1fr auto;
+          align-items: center;
+          gap: 12px;
+        ">
+      <!-- Col 1: Logo -->
+      <a href="/" style="display: flex; align-items: center">
+        <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-11 lg:h-12" />
+      </a>
+
+      <!-- Col 2: Nav (centered via justify-self:center) -->
+      <nav class="hidden xl:flex items-center gap-8" style="justify-self: center">
+        <!-- Home -->
+        <a href="/" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-house" style="color: #478ece; font-size: 13px"></i>
+          Home
+        </a>
+
+        <!-- Services dropdown -->
+        <div class="group relative" style="padding: 6px 0">
+          <a href="services.html" class="nav-link" style="
+                font-size: 15px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+              ">
+            <i class="fas fa-layer-group" style="color: #478ece; font-size: 13px"></i>
+            Services
+            <i class="fas fa-chevron-down" style="font-size: 9px; margin-left: -2px"></i>
+          </a>
+          <div class="absolute top-full w-[620px] dropdown-wrap pt-3" style="left: 50%">
+            <div class="dropdown-panel">
+              <div class="grid grid-cols-2 gap-6">
+                <div>
+                  <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Performance
+                  </p>
+                  <a href="google-ads.html"><span class="icon-wrap"><i class="fab fa-google"></i></span>
+                    Google Ads</a>
+                  <a href="meta-ads.html"><span class="icon-wrap"><i class="fab fa-facebook-f"></i></span>Meta Ads</a>
+                  <a href="tiktok-ads.html"><span class="icon-wrap"><i class="fab fa-tiktok"></i></span>TikTok Ads</a>
+                  <a href="seo.html"><span class="icon-wrap"><i class="fas fa-arrow-trend-up"></i></span>SEO</a>
+                  <p class="mt-3 px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Strategic
+                  </p>
+                  <!-- <a href="incubator.html"><span class="icon-wrap"><i class="fas fa-rocket"></i></span>
+                    Business Incubator</a> -->
+                  <a href="social-media.html"><span class="icon-wrap"><i class="fas fa-hashtag"></i></span>
+                    Social Media MGMT</a>
+                </div>
+                <div>
+                  <p class="px-4 py-1.5 text-[10px] font-black uppercase tracking-widest text-primary/40 mb-1">
+                    Infrastructure
+                  </p>
+                  <a href="web-services.html"><span class="icon-wrap"><i class="fas fa-code"></i></span>Website
+                    Services</a>
+                  <a href="ai-voice.html"><span class="icon-wrap"><i class="fas fa-microphone"></i></span>
+                    AI Voice Agents</a>
+                  <a href="ghl-funnels.html"><span class="icon-wrap"><i class="fas fa-filter"></i></span>
+                    GHL Funnels</a>
+                  <a href="crm-automation.html"><span class="icon-wrap"><i class="fas fa-robot"></i></span>
+                    CRM Automation</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- How It Works -->
+        <a href="how-it-works.html" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-circle-nodes" style="color: #478ece; font-size: 13px"></i>
+          How It Works
+        </a>
+
+        <!-- FAQ -->
+        <a href="faq.html" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-circle-question" style="color: #478ece; font-size: 13px"></i>
+          FAQ
+        </a>
+
+        <!-- Blog -->
+        <a href="blog.html" class="nav-link" style="
+              font-size: 15px;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+          <i class="fas fa-rss" style="color: #478ece; font-size: 13px"></i>
+          Blog
+        </a>
+      </nav>
+
+      <!-- Col 3: CTA + Mobile toggle -->
+      <div style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            justify-self: end;
+          ">
+        <!-- Desktop CTA -->
+        <a href="get-started.html" class="hidden xl:inline-flex nav-cta-btn">
+          Launch
+          <i class="fas fa-rocket" style="font-size: 10px; transform: rotate(-45deg)"></i>
+        </a>
+
+        <!-- Mobile burger (hidden on xl+) -->
+        <button id="menu-btn" class="xl:hidden" aria-label="Open menu" aria-expanded="false" style="
+              width: 38px;
+              height: 38px;
+              align-items: center;
+              justify-content: center;
+              border-radius: 9px;
+              border: 1.5px solid rgba(15, 23, 42, 0.1);
+              background: rgba(255, 255, 255, 0.6);
+              cursor: pointer;
+            ">
+          <i class="fas fa-bars-staggered" id="menu-icon" style="font-size: 16px; color: #0f172a"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Backdrop -->
+  <div id="mobile-backdrop" aria-hidden="true"></div>
+
+  <!-- Mobile Menu Slide-in Panel -->
+  <div id="mobile-menu" class="xl:hidden" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Navigation menu">
+    <!-- Panel Header -->
+    <div class="flex items-center justify-between px-6 py-5 border-b border-gray-100 flex-shrink-0">
+      <a href="/" class="flex-shrink-0">
+        <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-9" />
+      </a>
+      <button id="mobile-close" aria-label="Close menu"
+        class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-200 text-brandDark hover:bg-gray-50 hover:border-gray-300 transition-all duration-200">
+        <i class="fas fa-xmark text-base"></i>
+      </button>
+    </div>
+
+    <!-- Nav Links List -->
+    <nav class="flex-1 px-4 py-4 overflow-y-auto">
+      <a href="/" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-house text-[#478ECE] text-sm w-5 mr-3"></i> Home
+      </a>
+
+      <!-- Services Accordion -->
+      <div class="mobile-nav-link mb-1">
+        <button id="mobile-services-toggle" class="mobile-link w-full rounded-xl flex items-center justify-between"
+          aria-expanded="false">
+          <span class="flex items-center">
+            <i class="fas fa-layer-group text-[#478ECE] text-sm w-5 mr-3"></i>
+            Services
+          </span>
+          <i class="fas fa-chevron-down text-xs text-gray-400 chevron-icon"></i>
+        </button>
+        <div id="mobile-services-list" class="pl-8 pr-2">
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">
+            Performance
+          </p>
+          <a href="google-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-google text-[#478ECE] text-xs w-4 mr-2"></i>
+            Google Ads</a>
+          <a href="meta-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-facebook-f text-[#478ECE] text-xs w-4 mr-2"></i>
+            Meta Ads</a>
+          <a href="tiktok-ads.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fab fa-tiktok text-[#478ECE] text-xs w-4 mr-2"></i>
+            TikTok Ads</a>
+          <a href="seo.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-arrow-trend-up text-[#478ECE] text-xs w-4 mr-2"></i>
+            SEO Engine</a>
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">
+            Infrastructure
+          </p>
+          <a href="web-services.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-pen-nib text-[#478ECE] text-xs w-4 mr-2"></i>
+            Website Services</a>
+          <a href="ai-voice.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-microphone text-[#478ECE] text-xs w-4 mr-2"></i>
+            AI Voice Agents</a>
+          <a href="ghl-funnels.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-filter text-[#478ECE] text-xs w-4 mr-2"></i> GHL
+            Funnels</a>
+          <a href="crm-automation.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-robot text-[#478ECE] text-xs w-4 mr-2"></i> CRM
+            Automation</a>
+          <p class="text-[9px] font-black uppercase tracking-[.3em] text-[#478ECE]/40 px-3 pt-4 pb-2">
+            Strategic
+          </p>
+          <!-- <a href="incubator.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-rocket text-[#478ECE] text-xs w-4 mr-2"></i>
+            Business Incubator</a> -->
+          <a href="social-media.html" class="mobile-link rounded-lg text-sm text-gray-600 py-2.5"><i
+              class="fas fa-hashtag text-[#478ECE] text-xs w-4 mr-2"></i>
+            Social Media MGMT</a>
+          <div class="h-3"></div>
+        </div>
+      </div>
+
+      <a href="how-it-works.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-circle-nodes text-[#478ECE] text-sm w-5 mr-3"></i>
+        How It Works
+      </a>
+      <a href="faq.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-circle-question text-[#478ECE] text-sm w-5 mr-3"></i>
+        FAQ
+      </a>
+      <a href="blog.html" class="mobile-link mobile-nav-link rounded-xl mb-1">
+        <i class="fas fa-rss text-[#478ECE] text-sm w-5 mr-3"></i> Blog
+      </a>
+    </nav>
+
+    <!-- CTA at bottom -->
+    <div class="px-4 pb-8 pt-4 border-t border-gray-100 flex-shrink-0 mobile-nav-link">
+      <a href="get-started.html"
+        class="flex items-center justify-center gap-3 w-full py-4 rounded-2xl font-bold text-[11px] tracking-[.25em] uppercase text-white"
+        style="
+            background: linear-gradient(135deg, #478ece 0%, #2b6dae 100%);
+            box-shadow: 0 12px 32px rgba(71, 142, 206, 0.35);
+            transition:
+              transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s;
+          " onmouseover="
+            this.style.transform = 'translateY(-2px)';
+            this.style.boxShadow = '0 18px 40px rgba(71,142,206,.45)';
+          " onmouseout="
+            this.style.transform = '';
+            this.style.boxShadow = '0 12px 32px rgba(71,142,206,.35)';
+          ">
+        Launch <i class="fas fa-rocket text-xs -rotate-45"></i>
+      </a>
+    </div>
+  </div>
+
+  <main style="padding-top: clamp(60px, 8vw, 80px)">
+    <!-- ═══════════════════════════════════════
+     HERO — dark, waveform visualiser
+═══════════════════════════════════════ -->
+    <section class="relative bg-brandDark overflow-hidden sp">
+      <!-- dot grid -->
+      <div class="absolute inset-0 pointer-events-none opacity-40" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.12) 1px,
+              transparent 1px
+            );
+            background-size: 28px 28px;
+          "></div>
+
+      <!-- glow blobs -->
+      <div class="absolute -top-40 -right-40 rounded-full bg-primary/[.07] blur-[130px] pointer-events-none" style="
+            width: clamp(280px, 50vw, 660px);
+            height: clamp(280px, 50vw, 660px);
+          "></div>
+      <div class="absolute bottom-0 -left-20 rounded-full bg-primary/[.04] blur-[80px] pointer-events-none" style="
+            width: clamp(180px, 30vw, 420px);
+            height: clamp(180px, 30vw, 420px);
+          "></div>
+
+      <!-- accent line -->
+      <div
+        class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent origin-left"
+        style="animation: lineH 0.9s ease 0.2s both"></div>
+
+      <div class="wrap relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 xl:gap-24 items-center">
+          <!-- LEFT copy -->
+          <div>
+            <h1 class="sr fd text-[clamp(52px,9vw,130px)] text-white mb-6" style="transition-delay: 0.07s">
+              <span class="shim-w">AI VOICE</span><br />
+              <span class="shim-w">AGENTS.</span>
+            </h1>
+
+            <p class="sr text-white/45 text-base sm:text-lg leading-relaxed max-w-lg mb-10"
+              style="transition-delay: 0.15s">
+              Inbound and outbound AI voice agents that sound human, handle
+              objections, and close deals 24/7 — integrated directly into your
+              CRM, calendar, and workflows.
+            </p>
+
+            <div class="sr flex flex-col sm:flex-row gap-4 mb-12" style="transition-delay: 0.23s">
+              <a href="get-started.html"
+                class="cta-shine inline-flex items-center justify-center gap-3 bg-primary text-white px-8 sm:px-10 py-4 sm:py-5 rounded-full font-black text-[10px] uppercase tracking-[.35em] hover:bg-brandBlue hover:shadow-xl hover:shadow-primary/30 hover:scale-105 transition-all duration-400">
+                <span class="shine"></span>
+                <span class="relative">Request Demo</span>
+                <i class="fas fa-arrow-right relative -rotate-45 text-[9px]"></i>
+              </a>
+              <a href="#capabilities" class="btn-outline">See Capabilities</a>
+            </div>
+
+            <div class="sr flex flex-wrap gap-5 sm:gap-8" style="transition-delay: 0.31s">
+              <div class="flex items-center gap-2">
+                <i class="fas fa-microphone text-primary text-sm"></i><span
+                  class="text-[10px] font-black uppercase tracking-widest text-white/30">Human-Sounding</span>
+              </div>
+              <div class="w-px h-3 bg-white/10 self-center hidden sm:block"></div>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-clock text-primary text-sm"></i><span
+                  class="text-[10px] font-black uppercase tracking-widest text-white/30">24/7 Active</span>
+              </div>
+              <div class="w-px h-3 bg-white/10 self-center hidden sm:block"></div>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-infinity text-primary text-sm"></i><span
+                  class="text-[10px] font-black uppercase tracking-widest text-white/30">Infinite Scale</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Live waveform visualiser -->
+          <div class="sr-r flex justify-center lg:justify-end" style="transition-delay: 0.2s">
+            <div class="relative w-full max-w-[520px]">
+              <!-- Main visualiser card -->
+              <div
+                class="relative bg-white/[.05] border border-white/10 rounded-[28px] sm:rounded-[36px] overflow-hidden p-6 sm:p-8">
+                <!-- Card header -->
+                <div class="flex items-center justify-between mb-6 pb-5 border-b border-white/[.07]">
+                  <div class="flex items-center gap-3">
+                    <div class="relative w-10 h-10 flex-shrink-0">
+                      <div class="ripple" style="animation-delay: 0s"></div>
+                      <div class="ripple" style="animation-delay: 1s"></div>
+                      <div class="ripple" style="animation-delay: 2s"></div>
+                      <div
+                        class="w-10 h-10 rounded-full bg-primary/20 border border-primary/35 flex items-center justify-center relative z-10">
+                        <i class="fas fa-microphone text-primary text-sm"></i>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="text-[10px] font-black uppercase tracking-widest text-white/50">
+                        Voice Agent
+                      </div>
+                      <div class="text-[9px] text-white/25 uppercase tracking-wider font-bold">
+                        Aria · Inbound
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"
+                      style="animation: pulseGreen 2s ease-out infinite"></span>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-emerald-400/70">On Call</span>
+                  </div>
+                </div>
+
+                <!-- Waveform -->
+                <div class="flex items-center justify-center gap-[3px] sm:gap-[4px] mb-6"
+                  style="height: clamp(60px, 10vw, 110px)">
+                  <!-- 36 bars with varying heights and delays -->
+                  <div class="wave-bar" style="
+                        --dur: 0.7s;
+                        --delay: 0s;
+                        height: clamp(8px, 1.5vw, 14px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.9s;
+                        --delay: 0.05s;
+                        height: clamp(18px, 3vw, 30px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.65s;
+                        --delay: 0.1s;
+                        height: clamp(28px, 5vw, 50px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 1.1s;
+                        --delay: 0.12s;
+                        height: clamp(38px, 7vw, 70px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.8s;
+                        --delay: 0.18s;
+                        height: clamp(50px, 9vw, 100px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.75s;
+                        --delay: 0.22s;
+                        height: clamp(42px, 7.5vw, 80px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 1s;
+                        --delay: 0.28s;
+                        height: clamp(55px, 9.5vw, 105px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.85s;
+                        --delay: 0.32s;
+                        height: clamp(60px, 10vw, 110px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.7s;
+                        --delay: 0.36s;
+                        height: clamp(45px, 8vw, 90px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 1.2s;
+                        --delay: 0.4s;
+                        height: clamp(52px, 9vw, 98px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.9s;
+                        --delay: 0.44s;
+                        height: clamp(35px, 6vw, 65px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.8s;
+                        --delay: 0.5s;
+                        height: clamp(48px, 8.5vw, 90px);
+                      "></div>
+                  <div class="wave-bar-sm" style="
+                        --dur: 0.75s;
+                        --delay: 0.55s;
+                        height: clamp(20px, 3.5vw, 38px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 1s;
+                        --delay: 0.6s;
+                        height: clamp(55px, 9.5vw, 105px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.85s;
+                        --delay: 0.65s;
+                        height: clamp(60px, 10vw, 110px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.7s;
+                        --delay: 0.7s;
+                        height: clamp(40px, 7vw, 78px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 1.1s;
+                        --delay: 0.74s;
+                        height: clamp(50px, 8.5vw, 95px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.9s;
+                        --delay: 0.78s;
+                        height: clamp(58px, 9.8vw, 108px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.8s;
+                        --delay: 0.82s;
+                        height: clamp(45px, 7.5vw, 82px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.75s;
+                        --delay: 0.88s;
+                        height: clamp(30px, 5vw, 55px);
+                      "></div>
+                  <div class="wave-bar-sm" style="
+                        --dur: 1s;
+                        --delay: 0.9s;
+                        height: clamp(18px, 3vw, 32px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.85s;
+                        --delay: 0.95s;
+                        height: clamp(48px, 8vw, 88px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.7s;
+                        --delay: 1s;
+                        height: clamp(55px, 9vw, 100px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 1.2s;
+                        --delay: 1.05s;
+                        height: clamp(60px, 10vw, 110px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.9s;
+                        --delay: 1.1s;
+                        height: clamp(42px, 7vw, 80px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.8s;
+                        --delay: 1.15s;
+                        height: clamp(35px, 6vw, 65px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.75s;
+                        --delay: 1.2s;
+                        height: clamp(50px, 8.5vw, 92px);
+                      "></div>
+                  <div class="wave-bar-sm" style="
+                        --dur: 1s;
+                        --delay: 1.25s;
+                        height: clamp(22px, 3.8vw, 40px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.85s;
+                        --delay: 1.3s;
+                        height: clamp(40px, 7vw, 76px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.7s;
+                        --delay: 1.35s;
+                        height: clamp(55px, 9.5vw, 105px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 1.1s;
+                        --delay: 1.4s;
+                        height: clamp(48px, 8vw, 90px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.9s;
+                        --delay: 1.45s;
+                        height: clamp(30px, 5vw, 58px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.8s;
+                        --delay: 1.5s;
+                        height: clamp(20px, 3.5vw, 36px);
+                      "></div>
+                  <div class="wave-bar" style="
+                        --dur: 0.75s;
+                        --delay: 1.55s;
+                        height: clamp(12px, 2vw, 20px);
+                      "></div>
+                  <div class="wave-bar-sm" style="
+                        --dur: 1s;
+                        --delay: 1.6s;
+                        height: clamp(8px, 1.5vw, 15px);
+                      "></div>
+                </div>
+
+                <!-- Transcript simulation -->
+                <div class="space-y-3 mb-5">
+                  <div class="flex gap-3 items-start transcript-line" style="animation-delay: 0.3s">
+                    <div
+                      class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <i class="fas fa-microphone text-primary text-[8px]"></i>
+                    </div>
+                    <div class="bg-white/[.06] rounded-xl rounded-tl-none px-3 py-2 flex-1">
+                      <div class="text-[9px] font-black uppercase tracking-widest text-primary/50 mb-1">
+                        Aria · AI Agent
+                      </div>
+                      <div class="text-xs text-white/65 leading-relaxed">
+                     Hi, this is Aria calling from FunnelPlane. Am I speaking
+                     with James? I wanted to follow up on your enquiry
+                     about our growth services.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex gap-3 items-start flex-row-reverse transcript-line" style="animation-delay: 0.9s">
+                    <div class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <i class="fas fa-user text-white/40 text-[8px]"></i>
+                    </div>
+                    <div class="bg-white/[.04] rounded-xl rounded-tr-none px-3 py-2 max-w-xs">
+                      <div class="text-[9px] font-black uppercase tracking-widest text-white/25 mb-1 text-right">
+                        Prospect
+                      </div>
+                      <div class="text-xs text-white/50 leading-relaxed text-right">
+                        Yes, that's me. I was actually just looking at the
+                        pricing page.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom status row -->
+                <div class="flex items-center justify-between pt-4 border-t border-white/[.07]">
+                  <div class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"
+                      style="animation: pulseGreen 2.5s ease-out infinite"></span>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-white/25">CRM sync active</span>
+                  </div>
+                  <div class="font-mono text-[10px] text-primary/50 font-black">
+                    0:38
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating badges -->
+              <div class="fl1 absolute -top-4 -left-4 sm:-top-5 sm:-left-5 z-20 hidden sm:block">
+                <div
+                  class="bg-white border border-gray-100 rounded-2xl px-3 py-2 shadow-2xl flex items-center gap-2.5 whitespace-nowrap">
+                  <div
+                    class="w-7 h-7 rounded-xl bg-brandLight border border-gray-100 flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-globe text-primary text-xs"></i>
+                  </div>
+                  <div>
+                    <div class="text-[8px] font-black uppercase tracking-widest text-brandDark/30">
+                      Languages
+                    </div>
+                    <div class="font-black text-sm text-brandDark">
+                      50+ Native
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="fl2 absolute -bottom-4 -right-4 sm:-bottom-5 sm:-right-5 z-20 hidden sm:block">
+                <div
+                  class="bg-brandDark border border-white/10 rounded-2xl px-3 py-2 shadow-2xl flex items-center gap-2.5 whitespace-nowrap">
+                  <div class="w-7 h-7 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-infinity text-primary text-xs"></i>
+                  </div>
+                  <div>
+                    <div class="text-[8px] font-black uppercase tracking-widest text-white/30">
+                      Concurrency
+                    </div>
+                    <div class="font-black text-sm text-white">No Limit</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     TWO USE CASES — split (white)
+═══════════════════════════════════════ -->
+    <section class="sp bg-white overflow-hidden">
+      <div class="wrap">
+        <!-- Inbound -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 xl:gap-32 items-center mb-20 sm:mb-28 lg:mb-36">
+          <div class="sr-l">
+            <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Use Case 01</span>
+            <h2 class="fd text-[clamp(36px,5.5vw,80px)] text-brandDark mb-6">
+              INBOUND<br />CALL<br /><span class="text-primary">HANDLING.</span>
+            </h2>
+            <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-6">
+              Every inbound call — answered instantly, every time. Our agents
+              qualify callers, gather context, answer questions, and book
+              meetings into your calendar without human intervention.
+            </p>
+            <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-10">
+              No more leads lost to voicemail. No more after-hours gaps. Your
+              pipeline fills itself while your team focuses on closing what
+              the agent already started.
+            </p>
+            <a href="get-started.html" class="btn-lux">Deploy Inbound Agent
+              <i class="fas fa-arrow-right text-[10px] -rotate-45"></i></a>
+          </div>
+
+          <!-- Visual: incoming call card -->
+          <div class="sr-r">
+            <div class="gcard bg-brandLight border border-gray-100 rounded-[32px] p-7 sm:p-10"
+              onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+              <!-- Call incoming screen mockup -->
+              <div class="text-[9px] font-black uppercase tracking-[.35em] text-brandDark/30 mb-5">
+                Inbound Call · Live
+              </div>
+
+              <div class="bg-brandDark rounded-[24px] p-6 sm:p-8 mb-5 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-20 pointer-events-none" style="
+                      background-image: radial-gradient(
+                        rgba(71, 142, 206, 0.12) 1px,
+                        transparent 1px
+                      );
+                      background-size: 18px 18px;
+                    "></div>
+                <div class="relative z-10 text-center">
+                  <!-- Avatar -->
+                  <div class="relative inline-flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 mb-4">
+                    <div class="absolute inset-0 rounded-full border border-primary/20"
+                      style="animation: waveRipple 2s ease-out infinite"></div>
+                    <div class="absolute inset-0 rounded-full border border-primary/15"
+                      style="animation: waveRipple 2s ease-out 0.7s infinite"></div>
+                    <div
+                      class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center relative z-10">
+                      <i class="fas fa-user text-primary text-xl sm:text-2xl"></i>
+                    </div>
+                  </div>
+                  <div class="font-black text-white text-base mb-1">
+                     +1 (770) 363-1301
+                  </div>
+                  <div class="text-[10px] font-black uppercase tracking-widest text-white/30 mb-5">
+                    Incoming Call · 0:04
+                  </div>
+                  <!-- Waveform mini -->
+                  <div class="flex items-center justify-center gap-[2px] mb-5" style="height: 28px">
+                    <div class="wave-bar" style="
+                          --dur: 0.7s;
+                          --delay: 0s;
+                          height: 8px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 0.9s;
+                          --delay: 0.06s;
+                          height: 16px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 0.8s;
+                          --delay: 0.12s;
+                          height: 24px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 1s;
+                          --delay: 0.18s;
+                          height: 20px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 0.75s;
+                          --delay: 0.24s;
+                          height: 28px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 0.85s;
+                          --delay: 0.3s;
+                          height: 22px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 0.7s;
+                          --delay: 0.36s;
+                          height: 14px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 1.1s;
+                          --delay: 0.42s;
+                          height: 26px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 0.9s;
+                          --delay: 0.48s;
+                          height: 20px;
+                          width: 2px;
+                        "></div>
+                    <div class="wave-bar" style="
+                          --dur: 0.8s;
+                          --delay: 0.54s;
+                          height: 10px;
+                          width: 2px;
+                        "></div>
+                  </div>
+                  <!-- Answer badge -->
+                  <div
+                    class="inline-flex items-center gap-2 bg-emerald-400/15 border border-emerald-400/30 rounded-full px-4 py-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"
+                      style="animation: pulseGreen 2s ease-out infinite"></span>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-emerald-400">Answered by
+                      Aria</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CRM update row -->
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-robot text-primary text-xs"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="text-[9px] font-black uppercase tracking-widest text-brandDark/30 mb-1">
+                    CRM Update
+                  </div>
+                  <div class="text-xs font-bold text-brandDark">
+                    Lead qualified → Meeting booked for Tue 3pm
+                  </div>
+                </div>
+                <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"
+                  style="animation: pulseGreen 2.5s ease-out infinite"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Outbound — reversed -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 xl:gap-32 items-center">
+          <!-- Visual: outbound dialling dashboard -->
+          <div class="sr-l order-2 lg:order-1">
+            <div class="gcard bg-brandDark rounded-[32px] p-7 sm:p-10 relative overflow-hidden"
+              onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+              <div class="absolute inset-0 opacity-25 pointer-events-none" style="
+                    background-image: radial-gradient(
+                      rgba(71, 142, 206, 0.12) 1px,
+                      transparent 1px
+                    );
+                    background-size: 18px 18px;
+                  "></div>
+              <div class="relative z-10">
+                <div class="flex items-center justify-between mb-6">
+                  <div class="text-[9px] font-black uppercase tracking-[.35em] text-white/30">
+                    Outbound Campaign · Live
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"
+                      style="animation: pulseGreen 2s ease-out infinite"></span>
+                    <span class="text-[9px] font-black uppercase tracking-widest text-emerald-400/70">Running</span>
+                  </div>
+                </div>
+
+                <!-- Dial queue -->
+                <div class="space-y-3 mb-6">
+                  <div class="flex items-center gap-3 bg-white/[.04] rounded-2xl p-3.5">
+                    <div class="w-8 h-8 rounded-xl bg-emerald-400/15 flex items-center justify-center flex-shrink-0">
+                      <i class="fas fa-phone-flip text-emerald-400 text-xs"></i>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <div class="text-xs font-black text-white truncate">
+                        Sarah Mitchell
+                      </div>
+                      <div class="text-[9px] text-white/30 font-bold">
+                        Connected · 1:24
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-[2px]" style="height: 16px">
+                      <div class="wave-bar-sm" style="
+                            --dur: 0.7s;
+                            --delay: 0s;
+                            height: 6px;
+                            width: 2px;
+                          "></div>
+                      <div class="wave-bar-sm" style="
+                            --dur: 0.9s;
+                            --delay: 0.1s;
+                            height: 12px;
+                            width: 2px;
+                          "></div>
+                      <div class="wave-bar-sm" style="
+                            --dur: 0.8s;
+                            --delay: 0.2s;
+                            height: 9px;
+                            width: 2px;
+                          "></div>
+                      <div class="wave-bar-sm" style="
+                            --dur: 1s;
+                            --delay: 0.3s;
+                            height: 14px;
+                            width: 2px;
+                          "></div>
+                      <div class="wave-bar-sm" style="
+                            --dur: 0.75s;
+                            --delay: 0.4s;
+                            height: 8px;
+                            width: 2px;
+                          "></div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3 bg-white/[.03] rounded-2xl p-3.5 opacity-60">
+                    <div class="w-8 h-8 rounded-xl bg-primary/15 flex items-center justify-center flex-shrink-0">
+                      <i class="fas fa-clock text-primary text-xs"></i>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <div class="text-xs font-black text-white/60 truncate">
+                        James Thornton
+                      </div>
+                      <div class="text-[9px] text-white/25 font-bold">
+                        Queued · est. 2 min
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3 bg-white/[.03] rounded-2xl p-3.5 opacity-40">
+                    <div class="w-8 h-8 rounded-xl bg-white/[.04] flex items-center justify-center flex-shrink-0">
+                      <i class="fas fa-clock text-white/20 text-xs"></i>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <div class="text-xs font-black text-white/40 truncate">
+                        Amanda Rivera
+                      </div>
+                      <div class="text-[9px] text-white/15 font-bold">
+                        Queued · est. 5 min
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Stats row -->
+                <div class="grid grid-cols-3 gap-3 pt-5 border-t border-white/[.08]">
+                  <div class="text-center">
+                    <div class="fd text-[clamp(20px,2.5vw,32px)] text-primary">
+                      47
+                    </div>
+                    <div class="text-[8px] font-black uppercase tracking-widest text-white/25">
+                      Called
+                    </div>
+                  </div>
+                  <div class="text-center">
+                    <div class="fd text-[clamp(20px,2.5vw,32px)] text-emerald-400">
+                      31
+                    </div>
+                    <div class="text-[8px] font-black uppercase tracking-widest text-white/25">
+                      Booked
+                    </div>
+                  </div>
+                  <div class="text-center">
+                    <div class="fd text-[clamp(20px,2.5vw,32px)] text-white">
+                      953
+                    </div>
+                    <div class="text-[8px] font-black uppercase tracking-widest text-white/25">
+                      In Queue
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sr-r order-1 lg:order-2" style="transition-delay: 0.12s">
+            <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Use Case 02</span>
+            <h2 class="fd text-[clamp(36px,5.5vw,80px)] text-brandDark mb-6">
+              OUTBOUND<br />DIALLING AT<br /><span class="text-primary">INFINITE SCALE.</span>
+            </h2>
+            <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-6">
+              Launch outbound campaigns that simultaneously dial hundreds of
+              prospects. Each call is personalised, contextually aware, and
+              guided by your exact script — without a single human dialler.
+            </p>
+            <p class="text-brandDark/45 text-sm sm:text-base leading-relaxed max-w-md mb-10">
+              Follow-up sequences, cold outreach, re-engagement campaigns —
+              all handled automatically. Your team wakes up to a full
+              calendar, not a call list.
+            </p>
+            <a href="get-started.html" class="btn-lux">Deploy Outbound Agent
+              <i class="fas fa-arrow-right text-[10px] -rotate-45"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     INTEGRATIONS — dark section
+═══════════════════════════════════════ -->
+    <section class="sp-md bg-brandDark overflow-hidden relative">
+      <div class="absolute inset-0 pointer-events-none opacity-30" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.11) 1px,
+              transparent 1px
+            );
+            background-size: 24px 24px;
+          "></div>
+      <div class="absolute -bottom-32 -left-20 rounded-full bg-primary/[.05] blur-[80px] pointer-events-none" style="
+            width: clamp(200px, 35vw, 480px);
+            height: clamp(200px, 35vw, 480px);
+          "></div>
+
+      <div class="wrap relative z-10">
+        <div class="text-center mb-14 sm:mb-20 sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Native
+            Integrations</span>
+          <h2 class="fd text-[clamp(36px,6vw,86px)] text-white">
+            PLUGS INTO<br /><span class="text-primary">EVERYTHING.</span>
+          </h2>
+          <p class="text-white/35 text-sm sm:text-base max-w-xl mx-auto mt-6 leading-relaxed">
+            Our agents connect to your existing stack in hours — not weeks. No
+            ripping and replacing, no dev sprints.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div
+            class="sr gcard bg-white/[.04] border border-white/[.07] rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:border-primary/35 hover:bg-white/[.07] transition-all"
+            onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fas fa-filter text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-white mb-2">
+              GHL
+            </h4>
+            <p class="text-white/30 text-xs leading-relaxed">
+              GoHighLevel — full pipeline & calendar sync
+            </p>
+          </div>
+
+          <div
+            class="sr gcard bg-white/[.04] border border-white/[.07] rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:border-primary/35 hover:bg-white/[.07] transition-all"
+            style="transition-delay: 0.07s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fas fa-building-columns text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-white mb-2">
+              HubSpot
+            </h4>
+            <p class="text-white/30 text-xs leading-relaxed">
+              Contacts, deals, and activity auto-logged
+            </p>
+          </div>
+
+          <div
+            class="sr gcard bg-white/[.04] border border-white/[.07] rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:border-primary/35 hover:bg-white/[.07] transition-all"
+            style="transition-delay: 0.14s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fas fa-cloud text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-white mb-2">
+              Salesforce
+            </h4>
+            <p class="text-white/30 text-xs leading-relaxed">
+              Leads, opportunities and notes updated live
+            </p>
+          </div>
+
+          <div
+            class="sr gcard bg-white/[.04] border border-white/[.07] rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:border-primary/35 hover:bg-white/[.07] transition-all"
+            style="transition-delay: 0.21s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fas fa-calendar-check text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-white mb-2">
+              Calendly
+            </h4>
+            <p class="text-white/30 text-xs leading-relaxed">
+              Meetings booked mid-call into any calendar
+            </p>
+          </div>
+
+          <div
+            class="sr gcard bg-white/[.04] border border-white/[.07] rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:border-primary/35 hover:bg-white/[.07] transition-all"
+            style="transition-delay: 0.28s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fab fa-slack text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-white mb-2">
+              Slack
+            </h4>
+            <p class="text-white/30 text-xs leading-relaxed">
+              Instant notifications on call outcomes
+            </p>
+          </div>
+
+          <div
+            class="sr gcard bg-white/[.04] border border-white/[.07] rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:border-primary/35 hover:bg-white/[.07] transition-all"
+            style="transition-delay: 0.35s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fas fa-plug text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-white mb-2">
+              Zapier
+            </h4>
+            <p class="text-white/30 text-xs leading-relaxed">
+              Connect to 5,000+ apps via Zapier hooks
+            </p>
+          </div>
+
+          <div
+            class="sr gcard bg-white/[.04] border border-white/[.07] rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:border-primary/35 hover:bg-white/[.07] transition-all"
+            style="transition-delay: 0.42s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/15 border border-primary/25 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fas fa-code-branch text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-white mb-2">
+              Webhooks
+            </h4>
+            <p class="text-white/30 text-xs leading-relaxed">
+              Native webhook support for any custom build
+            </p>
+          </div>
+
+          <div
+            class="sr gcard bg-primary/20 border border-primary/30 rounded-2xl sm:rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center group hover:bg-primary/25 transition-all"
+            style="transition-delay: 0.49s">
+            <div
+              class="w-12 h-12 rounded-2xl bg-primary/25 border border-primary/40 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+              <i class="fas fa-plus text-primary text-base"></i>
+            </div>
+            <h4 class="font-black text-xs uppercase tracking-[.15em] text-primary mb-2">
+              Custom API
+            </h4>
+            <p class="text-primary/55 text-xs leading-relaxed">
+              Custom API integration for any platform
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     DEPLOYMENT PROCESS — 6 steps (white)
+═══════════════════════════════════════ -->
+    <section class="sp bg-white overflow-hidden">
+      <div class="wrap">
+        <div class="text-center mb-14 sm:mb-20 sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">Deployment
+            Process</span>
+          <h2 class="fd text-[clamp(36px,6vw,86px)] text-brandDark">
+            FROM BRIEF TO<br /><span class="text-primary">LIVE IN DAYS.</span>
+          </h2>
+          <p class="text-brandDark/45 text-sm sm:text-base max-w-xl mx-auto mt-6 leading-relaxed">
+            No lengthy dev sprints. No six-month onboarding. Our structured
+            deployment gets your first AI voice agent live fast.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <div class="sr pcard gcard bg-brandLight border border-gray-100 rounded-3xl p-7 sm:p-8 flex flex-col gap-5"
+            onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div class="flex items-start justify-between">
+              <div
+                class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                <span class="text-primary text-[10px] font-black">01</span>
+              </div>
+              <span class="fd text-[64px] text-brandDark/[.04] leading-none select-none">01</span>
+            </div>
+            <div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-2">
+                Discovery & Brief
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                We map your exact use case — inbound, outbound, or hybrid.
+                Goals, tone, objections, workflows, and CRM are all captured
+                before a single line is written.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr pcard gcard bg-brandLight border border-gray-100 rounded-3xl p-7 sm:p-8 flex flex-col gap-5"
+            style="transition-delay: 0.07s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div class="flex items-start justify-between">
+              <div
+                class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                <span class="text-primary text-[10px] font-black">02</span>
+              </div>
+              <span class="fd text-[64px] text-brandDark/[.04] leading-none select-none">02</span>
+            </div>
+            <div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-2">
+                Script & Persona
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                We craft the agent's voice, personality, and conversation
+                flows. Every objection handled, every fallback covered — a
+                complete interaction blueprint reviewed and approved by you.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr pcard gcard bg-brandLight border border-gray-100 rounded-3xl p-7 sm:p-8 flex flex-col gap-5"
+            style="transition-delay: 0.14s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div class="flex items-start justify-between">
+              <div
+                class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                <span class="text-primary text-[10px] font-black">03</span>
+              </div>
+              <span class="fd text-[64px] text-brandDark/[.04] leading-none select-none">03</span>
+            </div>
+            <div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-2">
+                Integration Build
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                We connect the agent to your CRM, calendar, and communication
+                stack. GHL, HubSpot, Salesforce, Calendly, Zapier — all wired
+                up and tested before go-live.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr pcard gcard bg-brandLight border border-gray-100 rounded-3xl p-7 sm:p-8 flex flex-col gap-5"
+            style="transition-delay: 0.21s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div class="flex items-start justify-between">
+              <div
+                class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                <span class="text-primary text-[10px] font-black">04</span>
+              </div>
+              <span class="fd text-[64px] text-brandDark/[.04] leading-none select-none">04</span>
+            </div>
+            <div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-2">
+                Test Calls
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                We run a full battery of test scenarios — edge cases,
+                objections, transfers, multilingual. You listen in, request
+                changes, and sign off before a single real lead hears the
+                agent.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr pcard gcard bg-brandLight border border-gray-100 rounded-3xl p-7 sm:p-8 flex flex-col gap-5"
+            style="transition-delay: 0.28s" onmousemove="glow(event, this)" onmouseleave="glowOff(this)">
+            <div class="flex items-start justify-between">
+              <div
+                class="w-10 h-10 rounded-xl bg-primary/15 border border-primary/25 flex items-center justify-center flex-shrink-0">
+                <span class="text-primary text-[10px] font-black">05</span>
+              </div>
+              <span class="fd text-[64px] text-brandDark/[.04] leading-none select-none">05</span>
+            </div>
+            <div>
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-brandDark mb-2">
+                Go Live
+              </h3>
+              <p class="text-brandDark/45 text-sm leading-relaxed">
+                Agent deployed. First calls handled. Pipeline updates start
+                flowing into your CRM automatically. Your team focuses on
+                closing what the agent has already started.
+              </p>
+            </div>
+          </div>
+
+          <div class="sr pcard gcard bg-brandDark rounded-3xl p-7 sm:p-8 flex flex-col gap-5 relative overflow-hidden"
+            style="transition-delay: 0.35s">
+            <div class="absolute inset-0 pointer-events-none opacity-30" style="
+                  background-image: radial-gradient(
+                    rgba(71, 142, 206, 0.12) 1px,
+                    transparent 1px
+                  );
+                  background-size: 18px 18px;
+                "></div>
+            <div class="flex items-start justify-between relative z-10">
+              <div
+                class="w-10 h-10 rounded-xl bg-primary/25 border border-primary/40 flex items-center justify-center flex-shrink-0">
+                <span class="text-primary text-[10px] font-black">06</span>
+              </div>
+              <span class="fd text-[64px] text-primary/[.08] leading-none select-none">06</span>
+            </div>
+            <div class="relative z-10">
+              <h3 class="font-black text-sm uppercase tracking-[.18em] text-primary mb-2">
+                Optimise & Scale
+              </h3>
+              <p class="text-primary/55 text-sm leading-relaxed">
+                Weekly performance reviews — call success rates, conversation
+                drop points, objection handling. We iterate the script and
+                expand capacity as your pipeline grows.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     COMPARISON — dark
+═══════════════════════════════════════ -->
+    <section class="sp-md bg-brandDark relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none opacity-25" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.11) 1px,
+              transparent 1px
+            );
+            background-size: 22px 22px;
+          "></div>
+      <div class="wrap relative z-10">
+        <div class="text-center mb-14 sm:mb-20 sr">
+          <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60 block mb-4">AI vs
+            Traditional</span>
+          <h2 class="fd text-[clamp(36px,6vw,86px)] text-white">
+            WHY AI BEATS<br /><span class="text-primary">A HUMAN TEAM.</span>
+          </h2>
+        </div>
+
+        <div class="sr overflow-hidden rounded-[24px] sm:rounded-[32px] border border-white/[.07]">
+          <div class="grid grid-cols-3 bg-white/[.04]">
+            <div
+              class="px-5 sm:px-8 py-4 sm:py-5 text-[9px] sm:text-[10px] font-black uppercase tracking-widest text-white/30">
+              Capability
+            </div>
+            <div
+              class="px-5 sm:px-8 py-4 sm:py-5 text-[9px] sm:text-[10px] font-black uppercase tracking-widest text-primary border-l border-white/[.05] flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"
+                style="animation: pulse 2.5s ease-out infinite"></span>AI Agent
+            </div>
+            <div
+              class="px-5 sm:px-8 py-4 sm:py-5 text-[9px] sm:text-[10px] font-black uppercase tracking-widest text-white/25 border-l border-white/[.05]">
+              Human SDR
+            </div>
+          </div>
+          <div class="divide-y divide-white/[.04]">
+            <div class="crow grid grid-cols-3">
+              <div class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-semibold text-white/50">
+                Availability
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-black text-primary bg-primary/[.04] border-l border-white/[.04]">
+                24 / 7 / 365
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-medium text-white/25 border-l border-white/[.04]">
+                Business hours
+              </div>
+            </div>
+            <div class="crow grid grid-cols-3">
+              <div class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-semibold text-white/50">
+                Concurrency
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-black text-primary bg-primary/[.04] border-l border-white/[.04]">
+                Unlimited
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-medium text-white/25 border-l border-white/[.04]">
+                1 call at a time
+              </div>
+            </div>
+            <div class="crow grid grid-cols-3">
+              <div class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-semibold text-white/50">
+                Languages
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-black text-primary bg-primary/[.04] border-l border-white/[.04]">
+                50+
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-medium text-white/25 border-l border-white/[.04]">
+                1–2 typically
+              </div>
+            </div>
+            <div class="crow grid grid-cols-3">
+              <div class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-semibold text-white/50">
+                CRM Logging
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-black text-emerald-400 bg-primary/[.04] border-l border-white/[.04]">
+                Automatic
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-medium text-white/25 border-l border-white/[.04]">
+                Manual & patchy
+              </div>
+            </div>
+            <div class="crow grid grid-cols-3">
+              <div class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-semibold text-white/50">
+                Script Consistency
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-black text-primary bg-primary/[.04] border-l border-white/[.04]">
+                100% every call
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-medium text-white/25 border-l border-white/[.04]">
+                Variable
+              </div>
+            </div>
+            <div class="crow grid grid-cols-3">
+              <div class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-semibold text-white/50">
+                Cost to Scale
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-black text-emerald-400 bg-primary/[.04] border-l border-white/[.04]">
+                Near zero marginal
+              </div>
+              <div
+                class="px-5 sm:px-8 py-4 sm:py-5 text-xs sm:text-sm font-medium text-white/25 border-l border-white/[.04]">
+                Linear with hires
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     FINAL CTA
+═══════════════════════════════════════ -->
+    <section class="sp bg-white text-center overflow-hidden relative">
+      <div class="absolute inset-0 pointer-events-none" style="
+            background-image: radial-gradient(
+              rgba(71, 142, 206, 0.055) 1px,
+              transparent 1px
+            );
+            background-size: 26px 26px;
+          "></div>
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div class="rounded-full bg-primary/[.04] blur-[100px]" style="
+              width: clamp(300px, 60vw, 800px);
+              height: clamp(300px, 60vw, 800px);
+            "></div>
+      </div>
+      <div class="absolute top-8 left-8 w-7 h-7 border-l-2 border-t-2 border-primary/15 hidden sm:block"></div>
+      <div class="absolute top-8 right-8 w-7 h-7 border-r-2 border-t-2 border-primary/15 hidden sm:block"></div>
+      <div class="absolute bottom-8 left-8 w-7 h-7 border-l-2 border-b-2 border-primary/15 hidden sm:block"></div>
+      <div class="absolute bottom-8 right-8 w-7 h-7 border-r-2 border-b-2 border-primary/15 hidden sm:block"></div>
+
+      <div class="wrap relative z-10">
+        <div class="max-w-4xl mx-auto">
+          <div class="sr flex items-center justify-center gap-3 mb-10 sm:mb-14">
+            <div class="w-10 h-px bg-primary/30"></div>
+            <span class="text-[10px] font-black uppercase tracking-[.4em] text-primary/60">The Future Is Vocal</span>
+            <div class="w-10 h-px bg-primary/30"></div>
+          </div>
+
+          <h2 class="sr fd shim-d text-[clamp(44px,8vw,120px)] mb-8 sm:mb-12" style="transition-delay: 0.1s">
+            THE FUTURE<br /><span class="text-primary" style="-webkit-text-fill-color: #478ece">IS VOCAL.</span>
+          </h2>
+
+          <p class="sr text-brandDark/40 text-base sm:text-lg font-medium italic max-w-xl mx-auto mb-12 sm:mb-16"
+            style="transition-delay: 0.2s">
+            Deploy an AI voice agent that sounds human, thinks fast, and never
+            sleeps.<br class="hidden sm:block" />Request a live demo call
+            today.
+          </p>
+
+          <div class="sr flex flex-col sm:flex-row gap-4 items-center justify-center" style="transition-delay: 0.3s">
+            <a href="get-started.html"
+              class="cta-shine w-full sm:w-auto inline-flex items-center justify-center gap-4 bg-brandDark text-white px-10 sm:px-14 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:bg-primary hover:shadow-2xl hover:shadow-primary/25 hover:scale-105 transition-all duration-500">
+              <span class="shine"></span>
+              <span class="relative">Request Demo</span>
+              <i class="fas fa-arrow-right relative -rotate-45"></i>
+            </a>
+            <a href="how-it-works.html"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-3 border border-brandDark/15 text-brandDark/55 px-10 sm:px-12 py-5 sm:py-6 rounded-full font-black text-[10px] uppercase tracking-[.4em] hover:border-primary hover:text-primary transition-all duration-300">
+              See How It Works
+            </a>
+          </div>
+
+          <div class="sr mt-12 sm:mt-16 flex flex-wrap items-center justify-center gap-5 sm:gap-10"
+            style="transition-delay: 0.4s">
+            <div class="flex items-center gap-2">
+              <i class="fas fa-microphone text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">Human-Sounding</span>
+            </div>
+            <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-bolt text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">Near-Zero Latency</span>
+            </div>
+            <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-infinity text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">Infinite Concurrency</span>
+            </div>
+            <div class="w-px h-3 bg-brandDark/10 hidden sm:block"></div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-clock text-primary/35 text-xs"></i><span
+                class="text-[10px] font-bold uppercase tracking-widest text-brandDark/25">24/7 Active</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+  <footer class="bg-[#0A0D10] pt-16 pb-8 text-white font-sans relative">
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.5fr_1.5fr] gap-8 mb-12">
+        <div class="flex flex-col gap-8">
+          <div class="flex flex-col items-start gap-4">
+            <img src="assets/funnel-plane-logo.png" alt="Funnel Plane" class="h-10 sm:h-12" />
+            <p class="text-[9px] font-bold tracking-[0.4em] uppercase text-gray-300 ml-1">
+              Funnel Plane
+            </p>
+          </div>
+          <div class="flex gap-3 flex-wrap">
+            <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[110px] h-[44px]">
+              <div
+                class="text-[#3c4043] font-sans font-medium text-[11px] leading-tight flex flex-col items-start w-full">
+                <span class="flex items-center gap-1 font-bold text-[#4285F4] text-[13px]">Google</span>
+                <span>Partner</span>
+              </div>
+            </div>
+            <div class="bg-white rounded-sm px-3 py-2 flex items-center justify-center w-[110px] h-[44px]">
+              <div
+                class="text-[#3c4043] font-sans font-medium text-[10px] leading-tight flex flex-col items-start w-full">
+                <span class="flex items-center gap-1 font-bold text-[#0668E1] text-[15px]"><i
+                    class="fab fa-meta text-[#0668E1]"></i> Meta</span>
+                <span>Business Partner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+            Architecture
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li>
+              <a href="/" class="hover:text-white transition-colors">Home</a>
+            </li>
+            <li>
+              <a href="how-it-works.html" class="hover:text-white transition-colors">How It Works</a>
+            </li>
+            <li>
+              <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
+            </li>
+            <li>
+              <a href="faq.html" class="hover:text-white transition-colors">FAQ</a>
+            </li>
+            <li>
+              <a href="get-started.html" class="hover:text-white transition-colors">Get Started</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+            Performance
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li>
+              <a href="google-ads.html" class="hover:text-white transition-colors">Google Ads</a>
+            </li>
+            <li>
+              <a href="meta-ads.html" class="hover:text-white transition-colors">Meta Ads</a>
+            </li>
+            <li>
+              <a href="tiktok-ads.html" class="hover:text-white transition-colors">TikTok Ads</a>
+            </li>
+            <li>
+              <a href="seo.html" class="hover:text-white transition-colors">SEO Engine</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+            Infrastructure
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-gray-400 font-medium">
+            <li>
+              <a href="web-services.html" class="hover:text-white transition-colors">Website Services</a>
+            </li>
+            <li>
+              <a href="ai-voice.html" class="hover:text-white transition-colors" style="color: #478ece">AI Voice
+                Agents</a>
+            </li>
+            <li>
+              <a href="ghl-funnels.html" class="hover:text-white transition-colors">GHL Funnels</a>
+            </li>
+            <li>
+              <a href="crm-automation.html" class="hover:text-white transition-colors">CRM Automation</a>
+            </li>
+            <!-- <li>
+              <a href="incubator.html" class="hover:text-white transition-colors">Business Incubator</a>
+            </li> -->
+            <li>
+              <a href="social-media.html" class="hover:text-white transition-colors">Social Media Management</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-[#478ECE] text-[14px] font-bold mb-6 tracking-wide">
+            Global Command
+          </h4>
+          <ul class="space-y-4 text-[13.5px] text-[#f2f2f2] font-medium tracking-wide">
+            <li>
+              <a href="https://mail.google.com/mail/?view=cm&to=sales@funnelplane.com" target="_blank"
+                class="hover:text-[#478ECE] transition-colors">sales@funnelplane.com</a>
+            </li>
+            <li>
+              <a href="tel:+17703631301" class="hover:text-[#478ECE] transition-colors"> +1 (770) 363-1301</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="h-px w-full bg-[#478ECE]/30 mb-8"></div>
+
+      <div class="flex justify-end gap-5 mb-8 text-2xl text-white">
+        <a href="https://www.instagram.com/funnel.plane/" target="_blank"
+          class="hover:text-[#478ECE] transition-colors"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/funnel-plane" target="_blank"
+          class="hover:text-[#478ECE] transition-colors"><i class="fab fa-linkedin"></i></a>
+        <a href="https://twitter.com/funnelplane" target="_blank" class="hover:text-[#478ECE] transition-colors"><i
+            class="fab fa-x-twitter"></i></a>
+      </div>
+
+      <div class="h-px w-full bg-[#478ECE]/30 mb-6"></div>
+
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="text-gray-400 text-[12.5px] font-medium tracking-wide">
+          © 2026 Funnel Plane Inc. Engineered for Domination
+        </p>
+        <div
+          class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12.5px] text-gray-400 font-medium tracking-wide">
+          <a href="/" class="hover:text-white transition">Home</a>
+          <a href="services.html" class="hover:text-white transition">Services</a>
+          <a href="how-it-works.html" class="hover:text-white transition">How It Works</a>
+          <a href="blog.html" class="hover:text-white transition">Blog</a>
+          <a href="faq.html" class="hover:text-white transition">FAQ</a>
+          <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+          <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+     SCRIPTS
+═══════════════════════════════════════ -->
+  <script>
+    (function () {
+      /* ── Navbar scroll shadow ── */
+      const nav = document.getElementById("navbar");
+      window.addEventListener(
+        "scroll",
+        () => {
+          nav.style.boxShadow =
+            window.scrollY > 20 ? "0 4px 32px rgba(0,0,0,.08)" : "";
+        },
+        { passive: true },
+      );
+
+      /* ── Mobile menu ── */
+      const menuBtn = document.getElementById("menu-btn");
+      const menuIcon = document.getElementById("menu-icon");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const backdrop = document.getElementById("mobile-backdrop");
+      const closeBtn = document.getElementById("mobile-close");
+
+      function openMenu() {
+        mobileMenu.classList.add("open");
+        mobileMenu.setAttribute("aria-hidden", "false");
+        backdrop.classList.add("active");
+        menuBtn.setAttribute("aria-expanded", "true");
+        menuIcon.className = "fas fa-xmark";
+        menuIcon.style.fontSize = "16px";
+        menuIcon.style.color = "#0F172A";
+        document.body.style.overflow = "hidden";
+      }
+      function closeMenu() {
+        mobileMenu.classList.remove("open");
+        mobileMenu.setAttribute("aria-hidden", "true");
+        backdrop.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuIcon.className = "fas fa-bars-staggered";
+        menuIcon.style.fontSize = "16px";
+        menuIcon.style.color = "#0F172A";
+        document.body.style.overflow = "";
+      }
+      menuBtn.addEventListener("click", () =>
+        mobileMenu.classList.contains("open") ? closeMenu() : openMenu(),
+      );
+      closeBtn.addEventListener("click", closeMenu);
+      backdrop.addEventListener("click", closeMenu);
+
+      /* Services accordion */
+      const svcToggle = document.getElementById("mobile-services-toggle");
+      const svcList = document.getElementById("mobile-services-list");
+      const svcChev = svcToggle.querySelector(".chevron-icon");
+      svcToggle.addEventListener("click", () => {
+        svcList.classList.toggle("open");
+        svcChev.classList.toggle("rotated");
+        svcToggle.setAttribute(
+          "aria-expanded",
+          svcList.classList.contains("open"),
+        );
+      });
+
+      /* ── Scroll reveal ── */
+      const obs = new IntersectionObserver(
+        (entries, o) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("on");
+              o.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.07 },
+      );
+      document
+        .querySelectorAll(".sr,.sr-l,.sr-r")
+        .forEach((el) => obs.observe(el));
+
+      /* ── Card glow ── */
+      window.glow = function (e, c) {
+        const r = c.getBoundingClientRect();
+        c.style.setProperty(
+          "--mx",
+          (((e.clientX - r.left) / r.width) * 100).toFixed(1) + "%",
+        );
+        c.style.setProperty(
+          "--my",
+          (((e.clientY - r.top) / r.height) * 100).toFixed(1) + "%",
+        );
+      };
+      window.glowOff = function (c) {
+        c.style.setProperty("--mx", "50%");
+        c.style.setProperty("--my", "50%");
+      };
+
+      /* ── Transcript lines animate on scroll into view ── */
+      const txObs = new IntersectionObserver(
+        (entries, o) => {
+          entries.forEach((e) => {
+            if (!e.isIntersecting) return;
+            e.target.querySelectorAll(".transcript-line").forEach((line) => {
+              const delay = parseFloat(line.style.animationDelay || "0");
+              line.style.animationDelay = delay + "s";
+              line.style.animation = "none";
+              requestAnimationFrame(() => {
+                line.style.animation = "";
+              });
+            });
+            o.unobserve(e.target);
+          });
+        },
+        { threshold: 0.5 },
+      );
+      document.querySelectorAll(".transcript-line").forEach((l) => {
+        const parent = l.closest('.gcard, [class*="rounded"]');
+        if (parent) txObs.observe(parent);
+      });
+    })();
+  </script>
+  <script src="js/consolidated.js"></script>
+</body>
+
+</html>
